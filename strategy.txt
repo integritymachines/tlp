@@ -1,0 +1,30 @@
+Tractatus Logico-Philosophicus — Strategy
+v0.1 | 2026-11-28 | GPT-6.2
+Status: A APPROVED.
+
+AMBITION
+Establish and critically test a minimal, self-consistent axiomatic reconstruction of the Tractatus under the Least Inconsistent criterion.
+
+RATIONALE
+A formal reconstruction makes textual commitments, interpretive decisions, independence and consistency inspectable rather than leaving them implicit in commentary.
+
+SCOPE
+Propositions of the Tractatus, interpretive criteria LI/LI+, axioms, derivations, models, countermodels and formal language. Distinguish textual commitments from additional reconstruction assumptions.
+
+APPROACH
+Derive a minimal spanning system, demonstrate consistency and independence, test proposition coverage and competing interpretations, preserve an explicit ledger of interpretive decisions.
+
+ACTORS, ROLES, AUTHORITIES (ARA)
+Proposed: A governs interpretive rulings and claims; H coordinates; B constructs models and derivations; R independently checks logic and textual correspondence; S prepares publication artifacts.
+
+STOCKS, FLOWS, TRANSFORMATIONS (SFT)
+Stocks: source propositions, interpretive ledger, axiomatic system, models and appendices. Flows: text and interpretive questions to formal reconstruction to control and revision. Transformations: formalization, deduction, model and countermodel construction, textual crosswalk.
+
+PRINCIPLES
+Least inconsistency before interpretive preference; disclose narrow readings and unsupported commitments. Distinguish consistency, independence and uniqueness under the chosen criterion.
+
+CONSTRAINTS
+Fidelity to the source text; explicit interpretive alternatives and proof obligations; no amendment by silent reinterpretation.
+
+ENDPOINT
+A controlled reconstruction with independently inspected consistency, independence and coverage, suitable for scholarly communication. Revise on a better LI competitor or countermodel; publication venue remains open.
