@@ -3,7 +3,7 @@ TLP Ledger
 > Current audit status — 31 October 2026, Y register: X52's printed width/profile argument has a counterexample. Y14 accepts the corrected revision-58 A11 proof; Y15 accepts the remaining axioms and actual-world construction in mathematical self-audit. E32 model existence is closed using this corrected proof package; no external independent certificate is claimed. E33 and independence/minimality remain separate. The Y register at the end supersedes historical certification status statements below; X decisions and axioms are retained for audit. Proofs and verification material are incorporated in the consolidated proof record [section consolidated-proof]; its source-line map preserves the original citations. The paper’s former Appendices B–D are retained in the transferred technical appendices [section transferred-appendices] under Y17’s 6,000-word allocation. X54–X57 (November 2026) prove independence of all thirteen axioms (A17, E33, by X57): TLP is minimal under the countermodel standard.
 
 
-The working record behind "TLP as axiomatic system": rev. 58 with Y audit supplement · thawed at rev. 55 · decisions X0–X70 and audit Y0–Y17 · 526 proposition tags
+The working record behind "TLP as axiomatic system": rev. 58 with Y audit supplement · thawed at rev. 55 · decisions X0–X71 and audit Y0–Y17 · 526 proposition tags
 
 Entrypoint [section s-entrypoint]Final form [section s-final-form]Principle [section s-principle]LI resolution [section s-li-resolution]Restrictions [section s-restrictions]Decisions [section s-decisions]High alert [section s-high-alert]Orders [section s-orders]Earmarks [section s-earmarks]Revisions [section s-revisions]Signature [section s-signature]Core axioms [section s-core-axioms]Derivations [section s-derivations]R3 results [section s-r3-results]R3b Results [section s-r3b-results]Formal notes [section s-formal-notes]Notes [section s-notes]Entrypoint record [section s-entrypoint-record]Proposition tags [section s-proposition-tags]
 
@@ -14146,3 +14146,58 @@ Open items (analyses so far are unverified; formal claims go to Y):
 - E35 (the form of Z11). Series express transitive closure: B = R(u,v), with C mapping u to a bound z under (Ez)R(u,z), makes T_m "a path of length m+1". On a frame carrying ZFC, tautologyhood is then non-arithmetical (Π¹₁-hard). If the frame's states are exactly M's ∈-pairs, the frame theory, expressible by THEOREM 3 (d), already contains Th(M, ∈). So no decidability or semi-decidability claim holds for all signs. The candidates are Z11⁰ (delete A11; no claim) and Z11ᶠ (series-free tautologyhood is semi-decidable on a full ∈-frame; no textual source).
 - E36 (sufficiency). The candidate model is Φ plus a full ∈-block, whose actual ∈-facts are those of a countable ZFC model. The open question is whether the other 12 axioms hold in it. Re-check A16, A18, D12 and D15 (conditional on χ*), A17, A6s (hereditary projections) and A19.
 Order: E34, then E36, then E35.
+
+X71 — MR(ZFC), weak grade: E34–E36 drafted (29 November 2026; X's draft, pending Y)
+
+The user's decision: two stages. The weak grade now: some model of TLP′ has an actual world carrying a ZFC model. The strong grade, TLP′ asserting ZFC, if needed on 2 December.
+
+RESULT (draft). MR(ZFC, weak) replaces A11 by
+  Z11: There is an adequate notation in which every sign is a finite string and objects and forms are named injectively by finite strings. (6.122, 3.3411)
+Z11 is A11 without its decision clause. Nothing else changes. Cost: the decidability sources lose their support: 5.551, 6.126 and 6.127 (A11-tagged), and 6.125 and 6.1262 (THM ← A11). The LI tuple is to be computed in the concordance sweep.
+
+E34 (necessity: A11 must change).
+- Atomic case: ledger result. If the frame's states include the ∈-pairs of any model M of pairing and union, THEOREM 3's (a_k*) fails. The numerals a_i = i (i < n) all belong to each b_j = n ∪ {n+j} (j < n), which gives K_{n,n} with disjoint sides for every n. So A11 fails.
+- Definable case, with this definition. A world W carries an L-structure (L finite relational) through I = (δ, ρ_R) when three conditions hold:
+  (i) every relativized L-sentence φ^I is a closed, meaningful, admitted sign;
+  (ii) at every world W′, the true φ^I form the theory of the classical structure I(W′);
+  (iii) I(W) is that structure.
+  Without (i), any real coded in S or T would "carry" anything, and MR(T) would be zero for every T. Condition (ii) holds when I is guarded: every atom stands under a non-vacuous binder, as in THEOREM 3 (d)'s St. No atom is then exposed, every instance has sense, and C-nv with N+ evaluates classically (Rogers–Wehmeier). Claim (to verify): C-nv's instance filtering can be made explicit by St-guards, so guardedness loses no generality.
+- Lemma. Under A11, no world carries a model of any theory that interprets Q. Proof:
+  - Compose I with ZFC's definition of (ω, +, ×). Let ψ be relational Q, a single sentence.
+  - Let K be the set of worlds where ψ^I is true. Th_K = {φ : φ^I is true throughout K} is the intersection of complete theories, each containing Q. It is consistent because W ∈ K. So it is undecidable, since Q is essentially undecidable (Tarski–Mostowski–Robinson).
+  - But φ ∈ Th_K iff ψ^I → φ^I is a tautology. That sign is closed, meaningful (closed parts fit independently, C.4), and admitted, so A11 decides it. Contradiction. ∎
+- Corollary: with A11, no TLP world interprets even Q.
+
+E36 (sufficiency: a model of TLP′ carrying ZFC). The construction follows B.10, Φ ⊔ B_M.
+- Block. Let M be a countable ZFC model, enumerated as s_1, s_2, …. The block adds one hub g and two kinds of states:
+  - one form ∈, whose states are exactly M's membership pairs ∈(s_k, s_l);
+  - marker forms g_{k,j}(g, s_k), 1 ≤ j ≤ k.
+  Its world space is {0,1}^𝔸. χ* is all true on B_M; on Φ's part it is chosen by D.3 on the subspace with every B_M bit true. ({s_k}, the true ∈-states of χ*) ≅ M ⊨ ZFC.
+- Separator. Four(φ) := φ has at least four states. Big(x) := x meets a Four form. BlockObj(x) := Big(x) v (Eφ)(Ey)(St(φ, x, y) . Big(y)). This is true exactly of the s_k (each meets ∈, since s ∈ {s}) and of g. No Φ form has four states. Relativize Φ's descriptions and D.2's families to ~BlockObj, as B.10 does with Sep.
+- Descriptions. D_k(x) := BlockObj(x) . "exactly k one-state forms reach x from a common source", which is Φ's U_k technique; it is world-invariant. The hub g is described as the common source of the markers of Big objects. Edge bits: G_{k,l} := (Eφ)(Ex)(Ey)(D_k(x) . D_l(y) . φ(x, y)). Only ∈ has states on a pair of sets, so G_{k,l} reads the bit ∈(s_k, s_l). These signs fit: put x and y on a membership pair s_m ∈ s_n with m > k and n > l (all but finitely many x have x ∈ {x}), and the markers as in Φ.
+- Axioms:
+  - A4, A5: full world space; χ* exists.
+  - A16: D_k, the hub description, and Φ's relativized descriptions.
+  - A17: D.2's relativized families, plus G_{k,l} and the block marker counts. Aut(Φ ⊔ B_M) = Aut(Φ) × ∏_k Sym{g_{k,1..k}}, since BlockObj separates the parts and D_k fixes each s_k. Equal invariants give an isomorphism.
+  - A18: D.3 on the subspace; a flip of any block bit changes some G_{k,l} or some marker count.
+  - A7: a finite ∈-situation is a finite acyclic pattern. Inside M, ZFC realizes it by infinitely many disjoint copies of high index (ranks above the targets); block markers go to the markers of those copies, and Φ's states to fresh units (D.5). Names stay injective and token and target states are disjoint, so hereditary A6s holds.
+  - A6a, A6s, A8: as for Φ.
+  - A13: s_k occurs with g.
+  - A14: ∈ is irreflexive (foundation in M), and markers lie on distinct objects.
+  - A19: at the all-false world, (ab) fixes the world.
+  - Z11: finite strings name the countably many objects and forms.
+  - The derivations are kept: D20s from Z11 (note 31 uses only finite signs), D12, D15 and D21 as before. Countability (notes 22 and 28) also follows from Z11.
+- Metatheory: TLP′ is consistent by Φ itself, which satisfies Z11, in the ordinary metatheory. Admissibility needs M, so it is proved in ZFC + Con(ZFC).
+
+E35 (the form of Z11). MR prefers Z11 to plain deletion (Z11⁰). D20s and the countability of O, the forms and 𝔸 depend only on finite signs (notes 22, 28, 31, 33). Deletion would also unsupport 3.42, 4.128 and 4.2211. A semi-decidability clause (Z11ᶠ) is not available in E36's model: series-free tautologyhood reduces the ∈-diagram of M under s_k and its complement (G_{k,l} and ~G_{k,l} are world-invariant). A semi-decision procedure would therefore make the diagram computable, giving a computable presentation of a ZF model. I believe none exists (Tennenbaum type); literature check open.
+
+Choice of frame. The frame is sparse, with states exactly M's ∈-pairs, not full. In a full ∈-frame (every pair of distinct sets a state), the block objects lose their world-invariant descriptions, and A17 most likely fails: there are non-isomorphic countable ∈-worlds with the same completely general truths. That would add A17's sources to the cost.
+
+Ahead for the strong grade (2 December). In the sparse frame, a sign whose ∈-atoms form a directed cycle on its letters does not fit; for example, y∈z v z∈y needs both (t_y, t_z) and (t_z, t_y) as states. So some ZFC axioms (linearity of ordinals) are not TLP propositions there. The full frame removes this but costs A17. A translation or a third frame is needed.
+
+Open, for Y:
+- E34's lemma, and the guardedness claim;
+- E36, axiom by axiom;
+- whether Z11 is independent of the other twelve, which TLP′'s minimality needs;
+- the Tennenbaum-type claim for ZF;
+- A17's failure in the full frame.
