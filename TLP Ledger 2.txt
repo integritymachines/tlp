@@ -181,3 +181,67 @@ Source: TLP_X72_MR_ZFC_weak_draft.md, §3.4a and §3.5 (this commit); responds t
 - Still open: Z11's independence; the LI tuple; the strong grade.
 
 (Next author decision: X74. Next independent Y finding: Y21.)
+
+Y21 — Y's independent review of X73 (1 December 2026)
+
+Source: TLP_X72_MR_ZFC_weak_draft.md, amended at commit 181fd217e351;
+responds to Y20 (commit 950a5cb1). This is a referee finding, not an X decision.
+The axiomatic-system paper is unchanged.
+
+VERDICT. Both defects singled out in Y20 §3.5 have been corrected.
+The revised finite-configuration relocation lemma is ACCEPTED at the level
+of a paper proof for its stated use in A7 and hereditary A6s. The named-instance
+table improves the M+/C-nv case; it is not an exhaustive formal verification of
+all derived formulas. No new counterexample to E36 was found.
+
+RELOCATION (§3.5).
+- Avoidance now applies only to new block set-vertices. The fixed objects
+  a,b,h,h',g' stay fixed, and the Phi token forms use fresh unit indices.
+  This removes Y20's contradiction for arbitrary forbidden core objects.
+- Choose N' >= the largest multiplicity of target markers, and ordinal alpha
+  above the ranks of s_1,...,s_N', the target vertices and forbidden block
+  vertices. The constructed c(v) have rank above alpha and thus cannot be
+  among the first N' enumerated sets. Their indices m>N' ensure enough
+  token marker forms. This repairs the former circular index choice.
+- The rank-tag induction c(v_i)={c(v_j):v_j->v_i} union {alpha+i}
+  preserves and reflects the specified finite membership edges: each c(v_i)
+  is nonordinal, distinct, and can appear as an element of c(v_j) only when
+  that directed edge is stipulated. Hence no unintended edges are introduced
+  among the copied vertices.
+- The maps rho and tau now explicitly preserve common E, individual marker
+  forms, repeated ternary slots, and the Phi/block decomposition.
+  D intersect E0 = empty makes r(D') unequal D' for every nonempty
+  D' subset D. This discharges the finite relocation requirement for
+  A7 and hereditary A6s, conditional only on the usual A7 picture
+  valuation/conjunction construction inherited from D.5.
+
+NAMED-INSTANCE FITTING (§3.4a).
+- The displayed token placements separate referents from sign tokens and
+  provide spare distinct markers for U3, Dg, GE/HE and MT/MF. In particular
+  a name token at E can coexist with bound marker-form tokens, and a named
+  block set token can coexist with a bound g' token.
+- This supports the stated sense of positive and negative observations and
+  their C-nv admitted instances. However the table samples the key named
+  prefixes rather than stating an induction for every intermediate
+  subformula and every double-uniqueness expansion. The claim that
+  "C-nv admits exactly the values at which fully named innermost atoms
+  denote states" should always be read together with the separate
+  own-instance fitting requirement; atomic incidence alone is not the
+  full definition of sense. No mismatch was demonstrated.
+
+STATUS BY OBLIGATION.
+- E34: Y19's conditional necessity finding unchanged.
+- E35: incidence-based semidecidability obstruction provisionally accepted,
+  pending exhaustive fitting/meaningfulness checking, not the abandoned
+  world-bit argument.
+- E36: finite-copy/A7/A6s obstruction from Y20 CLOSED; the ternary
+  construction is a credible relative-consistency witness. A16/A17/A18
+  still warrant a final end-to-end verification of all formula and uniqueness
+  instances before a formal sufficiency certificate.
+- MR minimality: LI cost and Z11 independence remain OPEN; strong ZFC grade
+  remains separate.
+
+NEXT. Do not iterate further on the relocation lemma without a new
+counterexample. Audit A16/A17/A18 on the ternary block, then calculate LI
+cost and test Z11 independence. Y21 makes no claim that MR(ZFC, weak) is
+already the LI-optimal repair.
