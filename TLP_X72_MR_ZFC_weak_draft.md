@@ -98,30 +98,69 @@ Placements follow M+. Tokens need not equal referents (C.4).
 - **MT, MF:** x at s_m with m ≥ max(k, r)+1, u at g′, and P_j at K_{m,j}.
 - **Doubled sentences for U3_(k+2):** two distinct sets of large index.
 
-### 3.5 Relocation lemma (A7 and hereditary A6s)
+### 3.4a Named-instance fitting (X73)
 
-**Lemma.** Let E₀ ⊆ 𝔸 be finite, the support of a situation, and let Z ⊆ O be finite. Then there are:
+Y20 asked for this audit. Tokens are independent of referents (C.4). Naming a letter therefore puts the name's token where §3.4 placed that letter, and M+ then requires two things:
 
-- a finite D ⊆ 𝔸 with D ∩ E₀ = ∅;
-- a map ρ, injective on D's objects;
-- a map τ, bijective from D's forms and slots onto E₀'s;
+- names are injective;
+- each inner binder's token avoids every same-sort name token.
 
-such that the induced r: D → E₀ is a bijection that preserves incidence, shared objects and shared forms, and D's non-hub objects avoid Z.
+| Family, as its letters are named in turn | Placement |
+|---|---|
+| U3_(k+2)(x), x named | The name's token is at s_m with m ≥ k+1. u is at g′, which differs from the name's token. The P_j are at K_{m,j}. The negated sibling binds its own u and P's on K_{m,1}, …, K_{m,k+3}. |
+| Dg(u), u named | The name's token is at a set s. P and x go on an E-state or a marker with s in slot 1. Q and w go on a state with s in slots 2 and 3. |
+| GE and HE, with P, x, y named | P's name is at E; x at s_m and y at s_n, with s_m ∈^M s_n. The U3 blocks use the markers of s_m and s_n. The inner u is at g′, distinct from both set tokens. The inner P_j are at markers, distinct from E. |
+| MT and MF, with x, u, P_j named | x is at s_m, u at g′, and P_j at K_{m,j}. |
+
+**Exposed atoms.** C-nv admits exactly the values at which the fully named innermost atoms denote states:
+
+- for GE and HE, (E, s_k, s_l) with s_k ∈^M s_l;
+- for MT and MF, (K_{k,j}, g′, s_k).
+
+Wherever a family is true at χ\*, these are the successful witnesses. An empty range makes the family false; that needs no witness, only the meaningful written sign.
+
+### 3.5 Relocation lemma (X73, corrected after Y20)
+
+**Lemma.** Let E₀ ⊆ 𝔸 be finite, let Z_B be a finite set of block sets, and let N ∈ ℕ. Then there are:
+
+- a finite D ⊆ 𝔸;
+- an injective map ρ from D's token objects to O;
+- a bijection τ from D's token forms and slots onto E₀'s forms and slots.
+
+These satisfy four conditions.
+
+1. **Bijection.** The induced r: D → E₀ is a bijection. For each d ∈ D, r(d) has form τ(form d) and slot map ρ ∘ κ(d) ∘ τ⁻¹. Slot maps are preserved, including the repeated slots 2 and 3 of E-states and markers.
+2. **Disjointness.** D ∩ E₀ = ∅.
+3. **Arity and form type.** Arity is preserved, so Φ token states project to Φ states and block token states to block states. On the block, τ(E) = E, and τ maps one-state marker forms injectively to one-state marker forms. On Φ, τ is as in D.5.
+4. **Fresh block sets.** Every block set occurring in D avoids Z_B and has enumeration index greater than N.
+
+The fixed objects a, b, h, h′ and g′ are kept (ρ is the identity on them). The lemma claims no avoidance for them. For Φ leaves it claims only D.5's freshness.
 
 *Proof.*
 
-- **Φ part:** by D.5. Fresh units; a, b, h, h′ fixed; markers transported injectively.
-- **Block, E-part.**
-  - Let P be the finite pattern of E₀'s E-states, a digraph on the sets involved. P is acyclic: a directed cycle among finitely many sets of M contradicts Foundation in M.
-  - Fix a topological order v_1, …, v_n and an ordinal α of M above the ranks of every element of Z and every set in E₀. Put t_i = α + i and c(v_i) = {c(v_j) : (v_j, v_i) ∈ P} ∪ {t_i}.
-  - Then c(v_j) ∈ c(v_i) for every edge, and each c(v_i) has rank above α, so it avoids Z and the targets.
-  - c is injective. t_i ∈ c(v_j) only if i = j: no c(v_l) is an ordinal, since it contains t_l ≥ 1 but not 0.
-  - Replacing α by α + ω·q for q = 0, 1, 2, … gives infinitely many copies with pairwise disjoint objects. So one copy avoids any finite set of low enumeration indices.
-  - Token states are E(c(u), c(v), c(v)), with τ(E) = E.
-- **Block, markers.** A target marker K_{k,j}(g′, s_k, s_k) on vertex v gets a token marker K_{m,j′}(g′, c(v), c(v)), where c(v) = s_m. Choose m at least the number of markers used at v, and take j′ ↦ j injective; ρ(g′) = g′.
-- **Combined.** ρ and τ are injective on each part, and the parts are disjoint. Every token state involves a fresh object, so D ∩ E₀ = ∅. Hence no nonempty D′ ⊆ D has r(D′) = D′, and this holds for every subpicture: hereditary A6s.
+- **Φ part:** D.5. Fresh unit indices beyond the named targets give token forms disjoint from target forms, so the token and target states are disjoint.
+- **Block part, choosing the copy.**
+  - Let V be the set of block sets occurring in E₀, and P the digraph on V formed by E₀'s E-states. P is acyclic, because a directed cycle among finitely many sets of M contradicts Foundation in M.
+  - Let μ(v) be the number of v's markers used in E₀, and let N′ = max(N, μ(v) : v ∈ V).
+  - Choose an ordinal α of M above the M-ranks of s_1, …, s_N′, of every v ∈ V, and of every element of Z_B. Φ objects have no rank and play no part in this choice.
+  - In a topological order v_1, …, v_n, put t_i = α + i and c(v_i) = {c(v_j) : (v_j, v_i) ∈ P} ∪ {t_i}.
+- **Properties of the copy.**
+  - c(v_j) ∈ c(v_i) for every edge.
+  - c is injective. t_i ∈ c(v_j) only if i = j, because no c(v_l) is an ordinal: it contains t_l ≥ 1 but not 0.
+  - Each c(v) has M-rank above α. So c(v) ∉ {s_1, …, s_N′} ∪ V ∪ Z_B, and its index m(v) is greater than N′.
+- **Token states and maps.**
+  - For each edge (u, v) of P, the token state is E(c(u), c(v), c(v)), with r(E(c(u), c(v), c(v))) = E(u, v, v).
+  - For v = s_k, list its used markers K_{k,j_1}, …, K_{k,j_μ}. Take token states K_{m,i}(g′, c(v), c(v)) for i = 1, …, μ(v), where m = m(v). These exist because m+2 > μ(v). Put τ(K_{m,i}) = K_{k,j_i}.
+  - Different v have different m and different k, so τ is injective on markers.
+  - ρ(c(v)) = v and ρ(g′) = g′. g′ is not among the c(v), so ρ is injective on the block. Φ and block token objects lie in disjoint parts, so ρ is injective overall.
+  - τ is onto E₀'s forms: E (if used), the used markers, and D.5's Φ forms.
+- **Condition 2.** Every block token state contains some c(v) ∉ V, while every block target state has its set slots in V. So the block token and target states are disjoint; the Φ states are disjoint by D.5.
 
-Following D.5, the conjunction of the named literals on D represents exactly the situation. The same lemma supplies the relocations that C.2 requires for named projections. ∎
+**Consequences.**
+
+- **A7:** following D.5, the conjunction of the named literals on D represents exactly the situation.
+- **Hereditary A6s:** for every nonempty D′ ⊆ D, r(D′) ⊆ E₀ is disjoint from D′, so r(D′) ≠ D′.
+- **C.2's named-projection relocations:** apply the lemma with Z_B and N taken from the named targets. ∎
 
 ### 3.6 The other twelve axioms, and Z11
 

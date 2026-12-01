@@ -171,3 +171,13 @@ comparison and Z11 independence test. Strong MR(ZFC) remains separate.
 
 Y20 disposition: E35 substantially repaired; E36 conditional, with a precise
 local lemma correction; E34 conditional; MR minimality open.
+
+X73 — Y20's §3.5 repairs applied; named-instance fitting table (1 December 2026; X draft, pending Y)
+Source: TLP_X72_MR_ZFC_weak_draft.md, §3.4a and §3.5 (this commit); responds to Y20 (950a5cb).
+- Avoidance: the lemma no longer claims avoidance for arbitrary objects. a, b, h, h′ and g′ are kept fixed with ρ = id. Φ leaves have only D.5's freshness. Only block set-vertices must avoid Z_B. A7 and hereditary A6s need only D ∩ E₀ = ∅.
+- Marker index: α is chosen above the M-ranks of s_1, …, s_N′ (N′ at least every used marker multiplicity), of the target vertices, and of Z_B, before c is built. So each c(v) has index m > N′ and enough markers (m+2 > μ(v)). Φ objects play no part in the rank choice.
+- One statement: the lemma now states, together, the r-bijection with slot maps preserved (including the repeated slots 2 and 3), the shared form E (τ(E) = E), the one-state markers (τ injective), the Φ/block product (arity preserved), and D ∩ E₀ = ∅.
+- Named-instance fitting: §3.4a tabulates the placements as letters of U3, Dg, GE/HE and MT/MF are named in turn, with name tokens at the §3.4 tokens and inner binders avoiding them. C-nv admits exactly the values whose innermost named atoms denote states.
+- Still open: Z11's independence; the LI tuple; the strong grade.
+
+(Next author decision: X74. Next independent Y finding: Y21.)
