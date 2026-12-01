@@ -1,0 +1,69 @@
+TLP Ledger 2
+
+Continuation of TLP Ledger.txt
+Opened: 1 December 2026
+Status: ACTIVE — new X decisions and Y referee findings go here.
+
+RECORD CONTINUITY
+
+- Ledger 1: TLP Ledger.txt
+  https://github.com/integritymachines/tlp/blob/main/TLP%20Ledger.txt
+  Closed at X71 (author's MR(ZFC) weak-grade draft, 29 November 2026) and
+  Y19 (independent review, 1 December 2026). Historical entries remain
+  authoritative as records of decisions and findings at their dates;
+  unresolved draft claims are not promoted to theorems by rollover.
+
+- Y19 full report: TLP_Y19_MR_ZFC_referee_report.md
+  https://github.com/integritymachines/tlp/blob/main/TLP_Y19_MR_ZFC_referee_report.md
+
+- Current axiomatic-system paper: TLP as an axiomatic system.md
+  https://github.com/integritymachines/tlp/blob/main/TLP%20as%20an%20axiomatic%20system.md
+
+NUMBERING AND CONTROL
+
+Continue author decisions as X72, X73, ...
+Continue Y independent findings as Y20, Y21, ...
+Continue proof obligations by their existing E identifiers.
+Do not assign an X number to an independent Y audit.
+Distinguish proposed claims, proved claims, counterexamples and decisions.
+Record the commit/source and date for every substantive new entry.
+Do not edit Ledger 1 to make a new decision; append it here.
+Keep long standalone reports in separate files, indexed from this ledger.
+
+ROLLOVER STATUS — MR, Z11, ZFC (1 DECEMBER 2026)
+
+- MR (minimal repair), defined in X70, is a separate extension track beyond
+  the LI/LI+ Tractatus reconstruction.
+- X71 proposes weak MR(ZFC): replace A11 by Z11 (finite written signs and
+  injective finite names, without the A11 decision clause), retaining the
+  other twelve axioms, and construct a world carrying a countable ZFC model.
+  X71 remains a draft pending complete verification, not a result.
+- Y19 conditionally accepts the E34 obstruction under an effective
+  all-world classical interpretation of Q. This does not cover arbitrary
+  nonuniform codings in a world's truth bits.
+- Y19 finds E36 (the proposed Phi + sparse-membership-block model) open,
+  especially its A7/hereditary A6s mixed-configuration lemma and A16–A18.
+- Y19 identifies a definite error in E35: the truth-reading G_{k,l} and
+  its negation are not world-invariant under A4. An St-based incidence
+  replacement is proposed but not verified under M+ and C-nv.
+- Neither Z11 independence nor the LI-minimum property of the replacement
+  is proved. The strong MR(ZFC) grade remains separate.
+- The previous A11 audit concerned the original Phi model; this new work
+  concerns a replacement axiom and additional frames.
+
+NEXT PROOF OBLIGATIONS (carried forward; no new verdict)
+
+E36: Prove simultaneous finite-configuration relocation and A7/A6s; then
+     audit A16, A17 and A18 with meaningfulness and fitting.
+E34: Check the graph-obstruction citation and scope of definable
+     interpretations; maintain the conditional Q argument accurately.
+E35: Replace the incorrect world-invariance step, verify the St tests,
+     and apply a computability theorem with matching hypotheses.
+MR:  Calculate LI (V,R) costs; test Z11 independence and alternatives
+     before claiming that MR(ZFC, weak) is minimal.
+STRONG: Examine expressibility/assertibility of ZFC separately from
+        existence of a model within one world.
+
+NEW ENTRIES
+
+(Next author decision: X72. Next independent Y finding: Y20.)
