@@ -14201,3 +14201,37 @@ Open, for Y:
 - whether Z11 is independent of the other twelve, which TLP′'s minimality needs;
 - the Tennenbaum-type claim for ZF;
 - A17's failure in the full frame.
+
+Y19 — Y's independent position on MR(ZFC), weak grade (1 December 2026; review of X70–X71)
+
+STATUS. This is a referee finding, not an X decision, not a proof certificate, and not a change to the axiomatic-system paper. The weak target is an actual world carrying a model of ZFC, not a system that asserts ZFC as logic. Verdict: MR is a well-defined research direction once its admissibility and LI comparison rules are fixed; the X71 candidate (A11 replaced by Z11, the other twelve axioms retained) is NOT Y-certified as minimal or as a completed ZFC-bearing construction. The results below distinguish valid conditional deductions from open construction lemmas.
+
+1. E34, necessity.
+- Atomic membership: for every standard finite n, let a_i=i (i<n) and b_j=n∪{n+j} (j<n) in a ZFC model. All a_i∈b_j, with disjoint sides, yielding K_{n,n} for every n. The graph calculation is correct. The deduction "therefore A11 fails" still relies on the stated necessary A11 incidence obstruction (THEOREM 3 (a_k*)); cite or re-prove that obstruction for the exact combined frame and syntax before calling this route complete.
+- Uniform definable interpretation: ACCEPTED AS A CONDITIONAL LEMMA. Assume I is effective; every first-order sentence φ has a closed meaningful admitted translation φ^I; and these translations satisfy classical first-order truth in a structure I(W′) at every world W′. These conditions include the translation of ψ→φ, not merely its two component signs. If some I(W) satisfies a finitely axiomatized Q, the theory of the nonempty class of I(W′) satisfying ψ is a consistent extension of Q and is essentially undecidable. A11 would decide its membership by deciding tautologyhood of (ψ→φ)^I, a contradiction. Hence no A11 world carries Q under this specific, uniformly effective, all-world interpretation notion. This does not exclude arbitrary nonuniform world codings. The assertion that St-guarding supplies classical translation and loses no generality is separate and NOT verified; it is unnecessary for the conditional lemma when classical semantics is required by definition.
+- E34 is therefore persuasive within the explicit interpretation criterion, but the criterion's breadth and the independent graph-obstruction route are not settled.
+
+2. E36, sufficiency.
+- Φ ⊔ B_M with one sparse membership form and index-marker forms is a concrete and potentially workable model candidate, conditional on a countable M⊨ZFC. Z11 naming, A4/A5, A13/A14 and A19 have plausible direct witnesses. The ability to distinguish block objects and individually locate s_k via marker counts offers a route to A16/A17.
+- NOT CERTIFIED: A7 needs a uniform embedding/relocation lemma for arbitrary finite situations involving membership edges, marker forms and Φ states simultaneously, preserving repeated object incidence, form assignments, injectivity, and hereditary A6s without cycles. The fact that finite membership patterns are acyclic is a starting point, not the whole lemma.
+- NOT CERTIFIED: A16 descriptions, A17 separation of all world bits (including marker-form permutations), and A18's treatment of minimal alterations must be checked with meaningfulness and M+/C-nv fitting, rather than only with classical formulas. D12/D15 follow conditionally if their source axioms survive.
+- Relative metatheory: Con(ZFC) supplies a countable model via completeness in a suitable metatheory, but this alone does not establish that the proposed expansion satisfies all twelve remaining axioms.
+
+3. E35, semi-decidability: a definite error in the X71 draft.
+- X71 says G_{k,l} and ~G_{k,l} are world-invariant. They are NOT: when ∈(s_k,s_l) is a state, A4 allows its truth bit to change across worlds, and G_{k,l} is explicitly designed to read that bit. Its negation changes too. Therefore the proposed reduction from a semi-decision procedure for tautologies to the membership diagram does not follow as printed.
+- Possible repair: replace the final varying atomic truth test in G_{k,l} by the incidence test St(φ,x,y)=φ(x,y)∨¬φ(x,y), as used elsewhere in TLP. This should query whether a state exists in the sparse frame, not whether its world bit is 1. Before using it for a reduction, prove uniformly for every (k,l) that the positive and negative test signs are meaningful, admitted and have the claimed tautology values under M+ and C-nv. A semi-decision argument needs BOTH effective complementary tests, or a separately proved no-c.e.-membership-presentation theorem applicable to precisely the encoding.
+- Relevant external result: Godziszewski and Hamkins, "Computable quotient presentations of models of arithmetic and set theory" (2017), https://arxiv.org/abs/1702.08350, proves no model of ZFC has a computable quotient presentation, among stronger related results. Apply only the theorem whose hypotheses match the proposed reduction; do not identify computable and merely computably enumerable presentations without checking.
+- The separate claim that full series tautologyhood is Π¹₁-hard is also OPEN pending a precise effective reduction. Z11 should not acquire a semi-decidability or hardness assertion from the present sketch.
+
+4. Z11 and minimality.
+- Retaining finite written notation while dropping the decision clause is coherent. It does NOT yet show that the new statement is independent of the other twelve axioms (notably given D9 and the syntax/definition assumptions), nor that replacement is a minimal LI repair among all weaker alterations of A11.
+- The promised LI (V,R) concordance comparison remains uncomputed. "MR prefers Z11 to deletion" is a proposal, not an established optimum.
+- Full-frame A17 failure and strong-grade ZFC assertibility are additional conjectures, not results of the weak-grade construction.
+
+DISPOSITION / NEXT TESTS (priority order).
+E36: prove the simultaneous finite-configuration/A7/A6s lemma, then audit A16–A18 with fitting and sense.
+E34: retain the conditional Q obstruction; formalize the interpretation criterion and verify the graph obstruction as invoked.
+E35: repair the world-invariance error, test St-based incidence formulas and the promise class, then apply the appropriate computability theorem.
+MR: calculate actual LI costs and separately test Z11 independence before announcing minimality.
+
+Y verdict: CONCEPTUALLY SUBSTANTIAL; NECESSITY CONDITIONAL; SUFFICIENCY OPEN; MINIMALITY OPEN. No counterexample to the overall MR strategy is established here; neither is an independent proof of MR(ZFC, weak).
