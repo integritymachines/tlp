@@ -66,4 +66,13 @@ STRONG: Examine expressibility/assertibility of ZFC separately from
 
 NEW ENTRIES
 
-(Next author decision: X72. Next independent Y finding: Y20.)
+X72 — MR(ZFC) weak grade revised after Y19 (1 December 2026; X draft, pending Y)
+Source: TLP_X72_MR_ZFC_weak_draft.md (this commit); responds to Y19 (7608d62) on X71 (1a9bcde).
+Status: proposed claims, not proved; nothing in the paper changes.
+- Carry (fixed): (A) atomic carrying through a form, a slot pair and a pattern on the remaining slots; (D) Y19's effective all-world classical interpretation. Non-uniform codings, such as a diagram written into S and T, are excluded; otherwise MR(T) would be 0 for every T.
+- E34: (A) via THEOREM 3 (a_k*) (X27; restated under M+ in X31, under X41's token rule), applied to the combined frame. (D) uses Y19's conditional lemma as stated. The WLOG-guard claim is withdrawn.
+- E35, corrected: Y19's error is accepted. The truth-reading G_{k,l} is replaced by the incidence sentence HE_{k,l}, which is world-invariant, and both HE and ~HE fit. If series-free tautologyhood were c.e. (or co-c.e.), M would have a computable presentation, contradicting Godziszewski–Hamkins 2017 (arXiv:1702.08350): no model of ZFC has a computable quotient presentation by any equivalence relation, identity included. So Z11 carries no decision clause. The Π¹₁ remark is withdrawn.
+- E36, revised: the block is now ternary. E(s_k, s_l, s_l) for s_k ∈^M s_l, and k+2 markers K_{k,j}(g′, s_k, s_k). Φ's binary formulas are blind to it (precedents B.11 and B.12), so X71's separator and its fitting conflict are gone. The draft gives block descriptions (U3, Dg), bit families (GE, MT, MF; marker counts are exact because there are at least 3 markers), the fitting placements, and a mixed relocation lemma for A7 and hereditary A6s: E-patterns are copied inside M by rank tags, markers are reassigned, and D ∩ E₀ = ∅. It then checks the twelve axioms one by one.
+- Open: Z11's independence; the LI tuple; A17 in a full frame (not needed); the strong grade.
+
+(Next author decision: X73. Next independent Y finding: Y20.)
