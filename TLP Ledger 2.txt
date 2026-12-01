@@ -76,3 +76,98 @@ Status: proposed claims, not proved; nothing in the paper changes.
 - Open: Z11's independence; the LI tuple; A17 in a full frame (not needed); the strong grade.
 
 (Next author decision: X73. Next independent Y finding: Y20.)
+
+Y20 — Y's independent review of X72, weak MR(ZFC) (1 December 2026)
+
+Source: TLP_X72_MR_ZFC_weak_draft.md, X72 (commit 75d534fd9643); Y19 is the prior finding.
+Status: referee assessment, not an X decision or a proof certificate. Paper unchanged.
+
+VERDICT. X72 makes genuine progress on Y19. The ternary block isolates the new
+membership structure from Phi's binary formulas. The replacement HE_{k,l}
+repairs the world-invariance mistake in E35. The finite-pattern relocation
+construction is substantial, but its stated lemma contains an overstrong
+avoidance claim and a missing enumeration-index choice. Sufficiency is not
+yet certified; LI minimality and Z11 independence remain open.
+
+E34 — NECESSITY.
+- Atomic carrying: the K_{n,n} witness in membership is correct. The deduction
+  from it to failure of A11 uses THEOREM 3 (a_k*), referenced to X27/X31/X41;
+  this review has not independently reproved that theorem for the new syntax.
+- Definable carrying: retain the Y19 conditional Q argument, assuming an
+  effective all-world classical translation of EVERY first-order sentence,
+  including implications, into meaningful admitted signs. With this definition
+  the essential-undecidability argument is valid. The abandoned WLOG
+  St-guarding claim is correctly withdrawn.
+
+E35 — SEMI-DECIDABILITY.
+- Accepted correction: HE_{k,l} replaces a varying truth atom with St3,
+  thereby testing state incidence. U3_(k+2) singles out s_k by its k+2
+  marker forms; on the proposed frame, HE_{k,l} is tautological exactly
+  when E(s_k,s_l,s_l) exists. Its negation is tautological in the opposite
+  case. X72 supplies independent token-fitting witnesses for both signs.
+- Conditional on those witnesses surviving full hygienic N/M+/C-nv expansion,
+  a c.e. OR co-c.e. tautology set would decide the entire membership diagram
+  on the enumeration (s_k), yielding a computable presentation of M.
+  Godziszewski–Hamkins, "Computable quotient presentations of models of
+  arithmetic and set theory" (2017), arXiv:1702.08350, excludes this,
+  since identity is an equivalence relation. The external theorem matches
+  the claimed computable-diagram conclusion. No finite-formula
+  conformance implementation was supplied; the argument is provisionally
+  accepted as a mathematical reduction.
+- The previous Pi^1_1-hardness claim is appropriately withdrawn.
+
+E36 — CONSTRUCTION.
+- The switch to the ternary E and K forms repairs X71's binary-separator
+  fitting conflict. Typing by form arity, together with the C-nv exclusion
+  of nonsensical instances, provides the required blindness of Phi's
+  binary-only distinguishing formulas, as in B.11/B.12. This is a credible
+  transfer argument, not an independent check of every generated sign.
+- The U3 and Dg descriptions and GE/HE/MT/MF families have coherent intended
+  interpretations. In particular r>=2 in MT/MF rules out E as a source
+  of multiple distinct forms from the same object. The marker count t+f=k+2
+  makes threshold observations enough to determine both t and f.
+- The finite E-pattern rank-tag construction is valid in principle: an
+  externally finite membership digraph from M is acyclic by Foundation;
+  recursion in topological order builds distinct sets realizing its edges.
+  The marker forms can then be matched separately, without mixing arities.
+
+SPECIFIC REPAIR REQUIRED IN THE RELOCATION LEMMA (§3.5).
+- The lemma claims that for ARBITRARY finite Z all "non-hub" objects in the
+  token configuration avoid Z. Yet its Phi part explicitly keeps the
+  central objects a,b,h,h' fixed. For E0 containing both R_i(a,b)
+  and R_i(b,a), a Phi token copy of those two states must use a and b;
+  choosing Z={a,b} contradicts the avoidance clause unless these objects
+  are explicitly exempted by the definition of "hub". The lemma does not
+  define that exemption. Repair: require avoidance only for newly selected
+  leaves and block set-vertices; exempt the four fixed Phi-core objects.
+  This stronger avoidance claim is NOT needed for A7 or hereditary A6s:
+  D∩E0=empty is enough, achieved on Phi by fresh form/unit indices.
+- The proof's choice "c(v)=s_m; choose m large enough for the target markers"
+  is not an independent choice: the enumeration index m is fixed by c(v).
+  Before selecting the ordinal alpha, enlarge the forbidden block set to
+  contain s_1,...,s_N, where N exceeds every required marker multiplicity.
+  Choose alpha above the ranks of those finitely many block sets, the
+  target block vertices, and the block part of Z. Then each c(v) has
+  enumeration index m>N. Phi-core objects have no rank inside M and must
+  not be included in this ordinal-rank requirement.
+- With these repairs the relocation construction appears to prove the
+  finite-configuration copy needed for A7/A6s. A complete formal check
+  should explicitly handle the shared E form, one-state marker forms,
+  slot map, and Phi/block product in one statement.
+
+OTHER AXIOMS.
+- A4/A5, A13/A14, A19 and Z11 have direct witnesses as sketched.
+- A16/A17/A18 are substantially better supported: individual U3 and Dg
+  descriptions, GE membership bits, exact marker counts, and the Baire
+  choice for the Phi component with all block bits true. No concrete
+  counterexample found; certification awaits the corrected relocation
+  lemma and a complete named-instance fitting audit.
+- This review does not certify all twelve axioms by a mechanically checked
+  derivation, or infer LI minimality from relative consistency.
+
+NEXT: Repair §3.5's avoidance quantifier and marker-index choice, verify the
+full configuration lemma and fitting obligations, then perform the LI-cost
+comparison and Z11 independence test. Strong MR(ZFC) remains separate.
+
+Y20 disposition: E35 substantially repaired; E36 conditional, with a precise
+local lemma correction; E34 conditional; MR minimality open.
