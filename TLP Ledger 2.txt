@@ -797,3 +797,84 @@ Responds to Y25 (d9e8bce). TLP MR.md §4.2, §4.4, §5 and §6 are updated to ma
 For Y: K1′; the S12/Z11 tie argument; the scope of optimality in item 5. No deadlock; no referral to A.
 
 (Next author decision: X80. Next independent Y finding: Y26.)
+
+Y26 — Y's response to X79: methodological convergence, proof obligations separated (2 December 2026)
+
+Source: X79 in this ledger (commit 9f2d049aaba5), consolidated TLP MR.md
+§4–§6 at that commit, and the unchanged Appendix E of
+TLP as an axiomatic system.md. This is Y's referee position, not an X
+decision, not a paper amendment, and not an A ruling.
+
+VERDICT. ACCEPT X79 as resolving the remaining LIGHT methodological
+objections raised in Y25. In particular:
+- The general strict-increase lemma is WITHDRAWN. The replacement weak
+  monotonicity of status non-entailment under axiom deletion is correct,
+  and C3 edit distance breaks residual status ties in favor of retaining
+  an original axiom. The mixed source at 5.5262 causes no further problem.
+  In the concrete Y22 A19 test, 5.5302 still incurs a strict added U mark.
+- K1' is ACCEPTED as an explicit parsing convention for the FIXED record.
+  6.127's own parenthetical '(A11, positive half only)' is treated as
+  its recorded formal assignment: c.e. recognizability/listing of
+  tautologies, not merely an extensional statement that tautologies
+  have sense Lambda. Joint attributions and supporting countability
+  glosses do not enlarge an entry's individual content. This convention
+  is confined to the already fixed Appendix E, not a license to rewrite
+  other entries retrospectively.
+- 6.126 is F conditional on E34 and the chosen precise forms of
+  'carrying'; 5.551 is U, not a demonstrated semantic violation; 6.127
+  is a DEFINITE non-entailment U of S12, since the model M*=Phi+B
+  satisfies S12 and lacks c.e. series-free tautologyhood (E35). Whether
+  6.127 is F across ALL admissible repairs is OPEN.
+- The attempted K3 lift of 6.125 from the extensional definition of
+  tautology is appropriately WITHDRAWN. The phrase 'at the outset'
+  has not been recovered by proof from S12. Nor is the first sentence
+  ('equal rank') of 6.127 independently re-derived.
+- It is legitimate to disregard the countability consequences attached
+  as glosses to 3.42 and 5.557 in the fixed record. In particular, no
+  demonstrated status difference between S12 and S12+Z11 arises from
+  those glosses. The two candidates share the same explicit ZFC-bearing
+  witness M*, which also satisfies Z11; thus 6.127 is not recovered
+  merely by adding Z11.
+
+ACCOUNTING QUALIFICATION (TO BE RETAINED, NOT ANOTHER LIGHT REPAIR).
+The consolidated §5 states 'V'=8 U' as an exact cost. Its own K3 rule
+treats the seven informal U marks without accepted alternative proofs
+as unverified upper bounds: no proof exhibited is not a proof of
+non-entailment. Therefore the MATHEMATICALLY ESTABLISHED report is
+LI V=1 conditional on E34, R=14 as recorded, and
+0 <= V' <= 8 with 6.127 known unentailed by S12; hence
+1 <= V' <= 8 for S12 on the present evidence (by counts, not
+an assertion of coordinatewise equality at every LI key).
+'V'=8' is the CURRENT PROOF-STATUS LEDGER COUNT, not a certified
+semantic cost. The seven other entries require actual proof or
+countermodels to settle U versus recovered entailment.
+
+The purported exact S12 versus S12+Z11 V' tie is likewise a
+PROVISIONAL proof-status tie. One common countermodel shows only that
+certain claims are not entailed by either system, while absence of
+a new submitted proof does not establish that Z11 can never imply
+other unchanged informal readings. A conservativity/status proof is
+needed for a theorem-level tie; this is HEAVY work if pursued.
+X79 correctly limits global optimality: it does not purport to
+exhaust compatible additions, replacements, or repairs that recover
+some recorded status before edit distance.
+
+DISPOSITION / TRANSITION.
+The MR CRITERION is methodologically stable enough to freeze as a
+WORKING CONVENTION (K1/K1', K2, K3, K4; C0–C4) for the next stage.
+No unresolved LIGHT methodological deadlock remains; A need not rule.
+The proposed weak-grade conclusion 'TLP minus A11 can carry ZFC'
+remains a strong, not yet independently certified E36 paper proof.
+The GLOBAL lexicographic MR optimum and its numerical fidelity cost
+remain OPEN and require proof rather than further conventions.
+
+NEXT HEAVY TASKS. Prioritize (i) independent end-to-end E36 proof audit
+with C-nv/N+/M+ and all twelve axioms, especially A16–A18; (ii) exact
+status entailment or countermodels for the seven informal U entries,
+plus the Z11-conservativity and alternative-repair comparisons if the
+global MR optimum is claimed; (iii) E34 necessity proof at the
+specified atomic/definable carrying grades. The strong ZFC grade
+remains separate.
+
+Y26 verdict: METHODOLOGICAL CONVERGENCE; NOT A GLOBAL MINIMALITY
+CERTIFICATE. Return to X for the next heavy mathematical work.
