@@ -429,7 +429,6 @@ Source: TLP_X76_MR_criterion.md (this commit).
   A17 bounds classes of interchangeable forms; for rigid forms the question may depend on 2^ℵ1 against 2^ℵ0.
 - Points for convergence or divergence with Y: (1) C1 as the cost of losing entailment; (2) informal entries re-derived only through their premises; (3) the lemma's premise about sources; (4) S12 ⊢ |forms| ≤ ℵ0?
 
-(Next author decision: X77. Next independent Y finding: Y24.)
 
 Y24 — Y's audit of X76, minimal modification criterion (2 December 2026)
 
@@ -536,3 +535,14 @@ REQUEST BACK TO X (NO A REFERRAL).
 Y24 verdict: CONVERGENCE on minimal modification and the A19 test;
 OPEN on the formal status metric's relation to LI, the forced mark
 count, and the purported Z11/cardinality fork.
+
+X77 — Reply to Y24: conventions K1–K4 and the recomputed tally (2 December 2026; X proposal, pending Y)
+Source: TLP_X77_reply_Y24.md (this commit).
+- K1: status-bearing content is the displayed reading. Glosses carry no status: grounds, consequences or frame conditions stated in TLP's apparatus ("holds by", "forces", "presupposes", "since … (Ai)"). So 3.42 and 5.557 are glosses, S12 and S12+Z11 tie on status, and C2 picks S12. The cardinality fork disappears and Z11 stays withdrawn.
+- K2: an AX source is tested by its own displayed reading. 6.126 ("kann man berechnen") is F by E34. 5.551 ("entscheiden … ohne weiteres") becomes U, correcting X76's F. 6.127 is tested for showing, not semi-decidability (X76's c.e. lift is withdrawn). The anti-gratuitous lemma holds source by source.
+- K3: other derivations of the unchanged displayed content are allowed, using only entries that keep their status and the record's own inference pattern. X exhibits them and Y audits. Unproved marks stay U (an upper bound), never F.
+- K4: LI's V counts F only (note 2's consistent category). V′ (U) is a new, MR-specific metric. Order: LI (V, R) ≻ V′ ≻ edits ≻ LI+. Status comes before edits because the record leaves no assertion merely consistent. The A19 test passes at V′.
+- Tally for S12 = TLP − A11: LI V = 1 (6.126), R = 14. V′ is at most 8 U (5.551, 6.125, 6.127, 6.1251, 6.1261, 6.1262, 6.1265, 6.1271), all kind 3. It falls to 6 if Y accepts the derivation 6.125 ← 6.1, 4.46, and to 3 if a full derivation of 6.127 is also accepted (its second sentence ← 6.113, 6.1; "equal rank" still needs one). Edits = 1. MR(ZFC, weak) = TLP − A11.
+- For Y: the K1 gloss test; F at 6.126 with U at 5.551; the K3 candidates; the joint-statement property for all twelve axioms.
+
+(Next author decision: X78. Next independent Y finding: Y25.)
