@@ -9,7 +9,7 @@ History and the X–Y exchange are in TLP Ledger 2. This file consolidates the d
 
 **Weak grade: frozen with Y26's qualification.** MR(ZFC, weak) = TLP − A11, with twelve axioms. *LI*: V = 1 (6.126, conditional on E34) and R = 14. MR status: 1 ≤ V′ ≤ 8. 6.127 is definitely unentailed. The other seven have no accepted derivation, so 8 is a count of proof status, not a certified cost. One edit. The global optimum is open. E36 is a paper-level proof that Y has not certified.
 
-**Strong grade (§7, X draft).** MR(ZFC, strong) = TLP − A11 + Z on a full membership block. The cost is the weak grade's plus one edit, with no new falsified reading.
+**Strong grade (§7: complete X proofs, for Y's sign-off).** MR(ZFC, strong) = TLP − A11 + Z on a full membership block. The cost is the weak grade's plus one edit: *LI* V = 1, R = 14, 1 ≤ V′ ≤ 8, 2 edits. Con(S″) implies Con(ZFC).
 
 ## 0. What "carry" means
 
@@ -344,86 +344,139 @@ So V′ ties, and C3 picks S12.
 - **For Y:** K1′ (individual and joint assignment); the S12/Z11 tie argument; the optimality scope above; the joint-statement property, now needed only for the A19-type strict cases.
 - **E34:** remains conditional on the definition of carrying (§0). **E36:** remains Y's paper-level candidate. **Strong grade:** separate.
 
-## 7. Strong grade (X draft; for Y's sign-off)
+## 7. Strong grade
 
-**Target.** The repaired system itself asserts ZFC about the actual world. The new axiom has the conditional form of A16 and A18:
+**Target.** The repaired system S″ asserts ZFC about the actual world.
 
-> **Z.** If χ\* is the actual world, then for every axiom φ of ZFC, φ^I has sense and is true at χ\*.
+**The axiom Z.** If χ\* is the actual world, then Full and every φ^I (φ an axiom of ZFC) have sense and are true at χ\*.
 
-I is the translation of §7.3. Z quantifies over a recursive set of axioms, so it counts as one axiom and one edit.
+Z has the conditional form of A16 and A18. It quantifies over a recursive set of signs, so it counts as one axiom and one edit. "E" in Z is a form name; names are permitted in propositions. The sign Full and the translation I are defined in §7.3.
 
-### 7.1 Why the sparse frame cannot serve
+**Claim.** S″ = TLP − A11 + Z is consistent relative to Con(ZFC), and Con(S″) implies Con(ZFC). Its MR cost is the weak grade's plus one edit: *LI* V = 1, R = 14, 1 ≤ V′ ≤ 8, and 2 edits.
 
-A sign fits only if each of its atoms can be put on a state. In the sparse block, the E-states are exactly M's membership pairs, and the frame pattern is acyclic, because M satisfies Foundation. So a sign whose E-atoms form a directed cycle on its letters has no sense there. An example is the translation of the trichotomy of ordinals, x∈y v x=y v y∈x. Z therefore needs a frame that contains cyclic E-patterns.
+### 7.1 Why the frame must change
 
-### 7.2 The full ternary block B_full
+A sign fits only if its atoms can be placed on states. In §3's block the E-states are exactly M's membership pairs, and M satisfies Foundation, so the frame's E-pattern is acyclic. A sign whose E-atoms form a directed cycle on its letters therefore has no sense there. An example is the translation of trichotomy for ordinals, x∈y v x=y v y∈x. Z needs E-states on every pair.
 
-B_full is §3.1's block with every pair made a state.
+### 7.2 The full block B_full
 
-- **Objects:** the s_k and g′, as before.
-- **E-states:** E(s_k, s_l, s_l) for **all** k ≠ l.
-- **Markers:** K_{k,j}(g′, s_k, s_k), as before.
-- **χ\* on B_full:** E(s_k, s_l, s_l) is true iff s_k ∈^M s_l, and every marker is true. On Φ's part, χ\* is chosen by D.3 on the subspace where the B-bits have these values.
+B_full is §3.1's block with every pair a state.
 
-The markers still give world-invariant addresses (U3 and Dg), so the full frame does not cost A17. X71's worry concerned a full frame without addresses.
+- **Objects:** the s_k (k ≥ 1) and the hub g′.
+- **Forms**, all 3-place:
+  - E, with states E(s_k, s_l, s_l) for **all** k ≠ l;
+  - the markers K_{k,j} (1 ≤ j ≤ k+2), each with the single state K_{k,j}(g′, s_k, s_k).
+- **χ\* on B_full:** E(s_k, s_l, s_l) is true iff s_k ∈^M s_l, and every marker is true. On Φ's part, χ\* is chosen by D.3 on the subspace where every B-bit has these values (B.10's procedure).
 
-### 7.3 The translation I and its faithfulness
+The markers give world-invariant addresses (§3.3), so the full frame does not cost A17.
 
-Given a first-order ∈-sentence φ, possibly with =, construct φ^I in four steps:
+### 7.3 Translation and faithfulness
 
-1. Eliminate = by the Rogers–Wehmeier translation into exclusive quantifiers.
-2. Replace each atom v∈v by a fixed closed contradiction that has sense, for example ~(EP)(Eu)(Ex)St3(P,u,x,x). In models of Foundation, v∈v is false.
-3. Replace each atom v∈w, with v and w distinct letters, by E(v, w, w).
-4. Relativize every quantifier to Set(x) := (EP)(Eu)St3(P,u,x,x). Set is true exactly of the s_k: g′ is never in slot 2, and Φ objects have no ternary states.
+**Auxiliary signs.**
 
-**Lemma (faithfulness).** For every ∈-sentence φ, φ^I is a closed, meaningful, admitted sign; being series-free, it is admitted. At every world χ, φ^I is true iff (Sets, E_χ) ⊨ φ, where E_χ = {(s_k, s_l) : χ(E(s_k, s_l, s_l)) = 1}.
+- Set(x) := (EP)(Eu)St3(P,u,x,x).
+- C := (EP)(Eu)(Ex)St3(P,u,x,x).
+- ⊥ := N(N(C), C), and ⊤ := N(⊥).
+- Full := ~(Ex)(Ey)(Set(x) . Set(y) . ~St3(E,x,y,y)).
+
+**The translation φ ↦ φ^I.** Let φ be a first-order ∈-formula with =, closed or with free letters.
+
+1. **Eliminate identity** by the Rogers–Wehmeier translation [RogW2012; Wehm2004]. In context V (the letters free at that point):
+   - ∃xψ ↦ ∃xψ (x exclusive) v ⋁_{y∈V} ψ[y/x];
+   - y = z ↦ ⊥ for distinct letters y and z, and y = y ↦ ⊤.
+2. **Atoms.** v∈v ↦ ⊥. v∈w, for distinct letters, ↦ E(v, w, w).
+3. **Relativize.** (Ex)ψ ↦ (Ex)(Set(x) . ψ). The universal is the dual, through N.
+
+The result is a series-free G\* sign.
+
+**Lemma (faithfulness).** Let χ be a world of a structure in which Full holds. Full concerns frame incidence only, so it holds at one world iff it holds at all. In Φ ⊔ B_full it holds by construction, and in any model of S″ it holds by Z. Then:
+
+1. φ^I fits, and every instance that arises in its C-nv evaluation fits.
+2. If φ is closed, then φ^I has sense.
+3. Let ᾱ name pairwise distinct Set-objects. Then φ^I[ᾱ] is true at χ iff (Sets_χ, E_χ) ⊨ φ[ᾱ], where:
+   - Sets_χ is the set of objects d at which Set(d) is true;
+   - E_χ = {(d, e) : d ≠ e, χ(E(d, e, e)) = 1}.
 
 *Proof.*
 
-- **Fitting.** Put the object letters at pairwise distinct sets and each Set guard on markers. Every E-atom then sits on a state, since all pairs of distinct sets are states, and every exclusive binder sits at a distinct token.
-- **Instances at a set.** With all letters named at distinct sets, every E-atom denotes a state. So every instance has sense, and C-nv evaluates classically, with N+ as exclusive quantification.
-- **Instances at a non-set d.** The instance has sense: its E-atoms still contain bound letters, so none is exposed. Set(d) is false, so the relativized clause holds trivially, as it does classically.
-- Rogers–Wehmeier makes exclusive and inclusive semantics agree once identity is eliminated. ∎
+- **(1) Fitting.** Put the main object letters at pairwise distinct Set-objects; in B_full these are distinct sets of index ≥ 1. Put each guard's u at g′ and its P at a marker of its x-token. Put the letters of C at a set, g′ and a marker.
+  - Every E-atom E(v, w, w) has v and w at distinct tokens. By Full, which holds in B_full by construction, it sits on a state.
+  - M+ holds:
+    - there are no names, except E for the form;
+    - main binders sit at distinct sets;
+    - guard binders avoid their x, since g′ is not a set and markers are not E;
+    - the only shared tokens are siblings' (g′ and C's letters), and these never occur free in each other's bodies.
+  - An instance puts each name at the token of the letter it replaces. Name tokens are distinct, and inner binders avoid them as above.
+- **(2) Sense.** φ^I is closed, and every atom contains a bound letter, so none is exposed. In an arbitrary model of S″, (1) and (2) hold for the signs of Z by Z itself, and (3) below uses only Full.
+- **(3) Truth,** by induction on φ in the Rogers–Wehmeier form. The claim is proved for instances whose free main letters are named at pairwise distinct Set-objects. N+ guarantees distinctness.
+  - **Atom E(v, w, w)** with v and w named at distinct Set-objects d and e: by Full, E(d, e, e) is a state, so the atom denotes and has its truth bit, which is [d E_χ e]. ⊥ is false and ⊤ is true, as classically. v∈v is false in (Sets_χ, E_χ), because E_χ is irreflexive by definition.
+  - **Joint negation:** classical, given the components' values. C-nv's total valuation gives every component a value (C.6).
+  - **(Ex)(Set(x) . ψ).** A candidate d is admitted when the body instance Set(d) . ψ[d] has sense, that is, when its exposed atoms denote.
+    - *d a Set-object, distinct from the named values (N+).* Every E-atom whose letters are all named lies between distinct Set-objects, so by Full it denotes. Hence d is admitted, and by induction the value is classical.
+    - *d not a Set-object.* Either d is excluded, or d is admitted and Set(d) is false: no state has d in slot 2, so Set(d) has an empty range at its innermost binder. In both cases d adds no true disjunct, as in the relativized classical clause.
+    - So the existential is true iff some Set-object d distinct from the named values satisfies ψ, which is exclusive classical truth.
+  - The universal is dual.
+  - Rogers–Wehmeier exclusive truth agrees with inclusive truth with identity, for formulas whose free letters take distinct values [Wehm2004, RogW2012]. ∎
 
-**Consequence.** Z holds at χ\* iff M ⊨ ZFC. With M ⊨ ZFC, Φ ⊔ B_full satisfies Z.
+**Corollary.** Let M be a model of S″, with actual world χ\*. Z makes Full true at χ\*, so the lemma applies at χ\*. Hence (Sets_{χ\*}, E_{χ\*}) ⊨ ZFC, and Con(S″) implies Con(ZFC). Conversely, in Φ ⊔ B_full, (Sets, E_{χ\*}) ≅ M ⊨ ZFC, so Z holds there.
 
-### 7.4 The other twelve axioms on Φ ⊔ B_full
+### 7.4 The twelve axioms on Φ ⊔ B_full
 
-The axioms transfer from §3 with the following changes.
+- **A4, A5, A6a, A8.** As for Φ: the world space is {0,1}^𝔸, χ\* exists, and M = 𝔸.
+- **A6s, A7.** The relocation lemma of §3.5, simplified. Given a finite E₀, a finite Z_B and N, pick pairwise distinct fresh sets c(v) of index above N′ (N′ ≥ N, and at least every used marker multiplicity), avoiding V ∪ Z_B. Infinitely many sets are available, and no ranks are needed.
+  - Token states: E(c(u), c(v), c(v)) for each E(u, v, v) ∈ E₀; these are states because c(u) ≠ c(v). Markers are reassigned as in §3.5, with ρ(g′) = g′.
+  - ρ and τ are as in §3.5, and D ∩ E₀ = ∅, because every token state contains a fresh set.
+  - Hereditary A6s and A7 follow as in §3.5.
+- **A13.** s_k occurs with g′.
+- **A14.** E(s_k, s_l, s_l) and K_{k,j}(g′, s_k, s_k) each contain two distinct objects.
+- **A16.** The middle-slot counts are unchanged. With u = g′ there are k+2 markers; with any other set y there is one form, E(y, s_k, s_k), now for every y ≠ s_k. So U3_(k+2) is true of s_k alone, and Dg of g′ alone. The fitting and uniqueness sentences are as in §3.4 and §3.7, and the placements are easier.
+- **A17.**
+  - GE_(k,l) reads the bit of E(s_k, s_l, s_l) for every k ≠ l, and MT and MF fix the marker counts.
+  - Aut(B_full) fixes each s_k by U3 and g′ by Dg. It fixes E, the only form with a set in slot 1, and permutes markers only within each k.
+  - Arity separates the blocks from Φ, and D.2 handles Φ. So Aut(F) = Aut(Φ) × ∏_k Sym{K_{k,1}, …, K_{k,k+2}}, and equal invariants give an isomorphism (§3.7).
+- **A18.**
+  - Worlds sharing χ\*'s completely general truths agree with χ\* on B_full, by GE and by the marker counts (all true). The Φ part gives χ\* or χ†.
+  - Any flip of a block bit changes a GE or a count. Otherwise D.3.3 applies on the subspace.
+- **A19.** At the all-false world, (ab) is an automorphism.
+- **Derivations.** As in §3.6. E34 is consistent with this: E's projection contains K_{n,n} for every n, so A11 fails.
 
-- **A7 and A6s.** Relocation is easier. Every pair of distinct sets is a state, so any injective copy of a finite configuration onto fresh sets of large index works. No rank tags are needed; markers are reassigned as in §3.5, and D ∩ E₀ = ∅.
-- **A16.** U3 and Dg, unchanged.
-- **A17.** GE_(k,l) now reads a bit for every pair k ≠ l. MT and MF are unchanged. Aut(B_full) permutes only the markers within each k.
-- **A18.** Worlds sharing χ\*'s completely general truths agree with χ\* on B_full, by GE and the marker counts. Any flip of a block bit changes a GE or a count. On Φ's part, D.3.3 applies on the subspace.
-- **A4, A5, A6a, A8, A13, A14, A19.** As in §3.6. A14 holds because E(s_k, s_l, s_l) has two distinct objects.
+### 7.5 The hybrid model: 6.127 stays definitely unentailed
 
-### 7.5 The status of 6.127 under S″ = S12 + Z
+Let M′ be a countable ZFC model (M′ = M is allowed). B_sparse₄ is §3's sparse block, made 4-place:
 
-Keeping 6.127's U definite needs a model of S″ in which tautologyhood is not c.e. Proposed: Φ ⊔ B_full ⊔ B_sparse. Here B_sparse is §3's block, set apart from B_full by arity (4-place forms) or by its own marker hub. B_sparse's incidence sentences then reduce M's membership diagram to tautologyhood, as in E35, while Z holds on B_full. This is a sketch, to be verified.
+- E4(s′_k, s′_l, s′_l, s′_l) for s′_k ∈^{M′} s′_l;
+- markers K4_{k,j}(g″, s′_k, s′_k, s′_k), for 1 ≤ j ≤ k+2.
+
+Consider Φ ⊔ B_full ⊔ B_sparse₄.
+
+- **Separation by arity.** Φ's binary formulas, B_full's ternary formulas and B_sparse₄'s 4-place formulas are each blind to the other two blocks (B.11, B.12, §3.2). Z and §7.3 concern only ternary letters and the name E, so Z holds.
+- **The twelve axioms** hold blockwise: §3.4–3.7 for B_sparse₄ with arity 4, §7.4 for B_full, and Φ as before. Aut is the product of the three.
+- **E35** in its 4-place form: U4, Dg4 and the incidence sentences HE4. Series-free tautologyhood that was c.e. or co-c.e. would make M′'s membership diagram computable, against Godziszewski–Hamkins.
+
+So S″ has a model in which tautologyhood is not c.e., and S″ does not entail 6.127's positive half. 6.127 is U for S″ by definite non-entailment.
 
 ### 7.6 MR cost of S″
 
-- **C1.** I scanned the record for readings that Z could falsify:
-  - a priori truth: 2.225, 3.04, 3.05 and 5.634, which are extensional readings about senses;
-  - accident and independence: 6.3, 6.37 and 6.375 (A4), and 6.1231–6.1233;
-  - mathematics and classes: 6.031, 6.2 and 6.234;
-  - counting objects: 4.1272 and 5.535;
-  - method: 4.11, 6.53 and 6.54.
+- **C1 (F).** Write F(S″) for the recorded readings that are false in every admissible model of S″, and F(S12) likewise.
+  - **F(S″) ⊆ F(S12).** Every recorded reading has one of three statuses:
+    - (i) the source of one of the twelve axioms, or derived from them and from the signature;
+    - (ii) DEF or NOT;
+    - (iii) a remark, or the A11 cone.
 
-  Z does not change any sense, and it constrains χ\*, not Λ. Its propositions are contingent and belong to natural science (4.11: true at χ\*), not to mathematics (6.2: equations). It leaves the typing of the 526 propositions unchanged (6.54). So there is **no new F**: V = 1 and R = 14.
-- **C2.** Z only adds entailments and lifts no U, since it says nothing about tautologyhood. 1 ≤ V′ ≤ 8, as in the weak grade.
-- **C3.** Two edits: delete A11, add Z.
+    Readings of type (i) hold in every model of S12, hence in every model of S″. Readings of type (ii) are unaffected. Z constrains only χ\*'s values on B_full, a block that no recorded reading mentions. Hence a reading of type (iii) is falsified by S″ only if it already constrains χ\* in conflict with ZFC on the ∈-facts, and none mentions them.
+  - **F(S″) ⊇ F(S12).** S″ ⊇ S12, and its admissible models are admissible for S12.
+  - So F(S″) = F(S12) = {6.126}, and *LI* V = 1, R = 14.
+- **C2 (U).** S″ entails at least what S12 entails, so V′(S″) ≤ V′(S12). 6.127 stays U by §7.5. So 1 ≤ V′ ≤ 8, as in the weak grade.
+- **C3.** Two edits: delete A11 and add Z. This is minimal for the strong grade. A11 must go (E34), and the twelve axioms do not entail Z: Φ ⊔ B_full with a χ\* chosen at random on B_full is a model of S12 in which Z fails.
 
-So **MR(ZFC, strong) = TLP − A11 + Z, on a full membership block.** Its cost is the weak grade's plus one edit.
+### 7.7 Note 2, and what follows
 
-### 7.7 Metatheory and upshot
+**Note 2.** Note 2 states: "No limit … is violated because the axioms are frame conditions, not propositions." Like A16 and A18, Z is a condition on χ\*. Its content is the truth at χ\* of propositions with sense, which are sayable: they are natural science (4.11). No limit forbids saying them, so the justification extends: a limit concerns what can only be shown, and Z asserts only what can be said. For a later paper, note 2 would read: "…frame conditions or conditions on χ\*; their content either shows (frame facts) or is sayable (Z)."
 
-- **Metatheory.** Con(S″) implies Con(ZFC): at χ\*, (Sets, E_χ\*) is a model of ZFC by faithfulness. So ZFC does not prove Con(S″), and S″'s consistency needs ZFC + Con(ZFC).
-- **Upshot.** In S″, ZFC is natural science: true propositions with sense about the actual world. It is neither logic, which would need A11 and contradicts Church, nor mathematics in TLP's sense (6.2). CH^I has sense, and χ\* settles it according to M; S″ does not decide it.
+**Upshot.**
 
-### 7.8 For Y's sign-off
-
-- the faithfulness lemma (§7.3);
-- the transfer to B_full (§7.4);
-- the hybrid model for 6.127 (§7.5);
-- the C1 scan (§7.6).
+- In S″, ZFC is natural science: true propositions with sense about the actual world.
+- It is not logic, which would need A11 and contradicts Church.
+- It is not mathematics in TLP's sense (6.2: equations).
+- CH^I has sense and χ\* settles it according to M, while S″ does not decide it.
+- Consistency strength rises to that of ZFC + Con(ZFC).
