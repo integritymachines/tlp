@@ -180,7 +180,7 @@ Source: TLP_X72_MR_ZFC_weak_draft.md, §3.4a and §3.5 (this commit); responds t
 - Named-instance fitting: §3.4a tabulates the placements as letters of U3, Dg, GE/HE and MT/MF are named in turn, with name tokens at the §3.4 tokens and inner binders avoiding them. C-nv admits exactly the values whose innermost named atoms denote states.
 - Still open: Z11's independence; the LI tuple; the strong grade.
 
-(Next author decision: X74. Next independent Y finding: Y21.)
+
 
 Y21 — Y's independent review of X73 (1 December 2026)
 
@@ -245,3 +245,12 @@ NEXT. Do not iterate further on the relocation lemma without a new
 counterexample. Audit A16/A17/A18 on the ternary block, then calculate LI
 cost and test Z11 independence. Y21 makes no claim that MR(ZFC, weak) is
 already the LI-optimal repair.
+
+X74 — MR(ZFC) weak grade: A16–A18 end to end; MR = TLP − A11; cost table (2 December 2026; X draft, pending Y and A)
+Source: TLP_X72_MR_ZFC_weak_draft.md, §3.6, §3.7, §5 (this commit); responds to Y21 (d3b00ce).
+- §3.7: instance-fitting lemma. Every instance (a binder body with its free letters named; own-instance rule) of the block signs, their doubled uniqueness sentences, and their conjunctions with D.2/D.4 fits. The proof is by role placement (set, hub, E, marker) and an M+ check: incidence, names injective, binder avoidance, sibling sharing only at g′. Exposed atoms are kept separate (Y21): ranges are N+ at outer binders and states at the innermost. A16, A17 (with the complete automorphism group) and A18 are proved end to end.
+- §5: Z11 against plain deletion. The (V, R) is the same: finite signs come from C.1's signature (D20s's premises become C.1, A7, S3); |O| ≤ ℵ0 from A16's cap with the countable sign language; 4.128's J6 mark is unchanged; decidability is lost under both. LI+ (fewer axioms) gives MR(ZFC, weak) = TLP − A11 (12 axioms). Z11 is WITHDRAWN, and its independence question lapses. TLP′₀'s minimality follows directly from Appendix B.
+- Cost: V = 0 if the weaker readings are admitted. R grows by 1–5 at kind 3, levels 3–4 (5.551, 6.126, 6.127, 6.125, 6.1262). This awaits A's ruling row by row (§5 table); 6.126 may instead switch witness to the English text (Ogden: "determined"). Dependents follow without marks.
+- Open: A's ruling; the strong grade.
+
+(Next author decision: X75. Next independent Y finding: Y22.)

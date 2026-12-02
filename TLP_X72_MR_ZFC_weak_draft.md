@@ -37,7 +37,7 @@ Suppose series-free tautologyhood were c.e. Then D = {(k, l) : s_k ∈^M s_l} an
 
 Godziszewski and Hamkins (2017, arXiv:1702.08350) prove that no model of ZFC, or of much weaker set theories, has a computable quotient presentation by any equivalence relation. The identity relation is one such relation, so the hypotheses match.
 
-The same argument applies if tautologyhood were co-c.e. So in this model series-free tautologyhood is neither c.e. nor co-c.e., and Z11 can carry no residual decision clause of either kind. X71's Π¹₁-hardness remark is withdrawn as unneeded.
+The same argument applies if tautologyhood were co-c.e. So in this model series-free tautologyhood is neither c.e. nor co-c.e., and TLP′ can carry no residual decision clause of either kind. X71's Π¹₁-hardness remark is withdrawn as unneeded.
 
 ## 3. E36: revised construction
 
@@ -162,7 +162,7 @@ The fixed objects a, b, h, h′ and g′ are kept (ρ is the identity on them). 
 - **Hereditary A6s:** for every nonempty D′ ⊆ D, r(D′) ⊆ E₀ is disjoint from D′, so r(D′) ≠ D′.
 - **C.2's named-projection relocations:** apply the lemma with Z_B and N taken from the named targets. ∎
 
-### 3.6 The other twelve axioms, and Z11
+### 3.6 The other twelve axioms
 
 - **A4, A5.** The world space is {0,1}^𝔸, and χ\* exists.
 - **A6a, A8.** As for Φ.
@@ -177,14 +177,110 @@ The fixed objects a, b, h, h′ and g′ are kept (ρ is the identity on them). 
   - Equal invariants therefore give an isomorphism.
 - **A18.** Flipping any block bit changes some GE or some marker count. Since χ\* is all true on B, the worlds isomorphic to χ\* are χ\* and χ† = (ab)·χ\*. D.3.3 applies.
 - **A19.** At the all-false world, (ab) is an automorphism of the whole frame.
-- **Z11.** Names are finite strings.
-- **Derivations.** D20s follows from Z11 (note 31). D1, D2, D3, D9, D10, D12, D15 and D21 hold as before. Countability follows from Z11 (notes 22 and 28).
+- **Notation.** The model's names are finite strings, as Φ's are. This is a property of the model, not an axiom (§5).
+- **Derivations.** D20s: note 31's argument needs only finite token atoms, and C.1's finite arities supply them. Its premises become C.1, A7 and S3, in place of A11, A7 and S3. D1, D2, D3, D9, D10, D12, D15 and D21 hold as before. |O| ≤ ℵ0 follows from A16's cap, because the completely general signs are finite strings over a countable vocabulary.
 
 **Metatheory.** ZFC + Con(ZFC) yields the countable M. The construction and its verification then run in ZFC with M as a parameter. TLP′ itself is consistent by Φ, in the ordinary metatheory.
 
-## 4. Still open
+### 3.7 A16–A18 end to end (X74)
 
-- Whether Z11 is independent of the other twelve, needed for TLP′'s minimality.
-- The LI tuple: Z11 against plain deletion. Plain deletion additionally unsupports 3.42, 4.128 and 4.2211, and the D20s derivation.
-- A17 in a full membership frame. Not needed now, since the sparse frame suffices.
+**Instances.** Under C-nv a candidate d enters a binder's range when the binder's body has sense *in its own right*, with d and the body's other free letters named (C.2, own-instance rule). So every sense question that arises in evaluating a sign σ is about a sign B_z[ᾱ]: the body of some binder z of σ, with all its free letters replaced by names. These signs, together with σ itself, are the *instances* of σ.
+
+**Lemma (instance fitting).** Let σ be one of the following, alone or conjoined with D.2's families and D.4's sentences:
+
+- U3_n(x) (n ≥ 3) or Dg(u);
+- the doubled 5.5321 sentence of U3_n or of Dg;
+- GE_(k,l), HE_(k,l), ~HE_(k,l);
+- MT_(k,r) or MF_(k,r) (r ≥ 2).
+
+Then every instance of σ fits, whatever names its free letters carry.
+
+*Proof.* Each letter of σ has a role, fixed by the atoms in which it occurs:
+
+- **set role:** x and y of U3, GE, HE, MT and MF; u of Dg, and the x of Dg's first conjunct;
+- **hub role:** u of M3, MT and MF; w of Dg's second conjunct;
+- **E-role:** P of GE and HE, and of Dg's first conjunct;
+- **marker role:** the P_j of M3, MT and MF; Q of Dg's second conjunct.
+
+The placement π_σ puts each letter by its role:
+
+- set-role letters at pairwise distinct sets of index above the largest count in σ, chosen so that the required memberships hold (in GE and HE, x's token ∈^M y's; in Dg, u's token ∈^M the token of Dg's x);
+- hub-role letters at g′;
+- E-role letters at E;
+- marker-role letters at pairwise distinct markers of the set token they attach to;
+- D.2 and D.4 letters at their tokens in the D.1 table.
+
+For an instance B_z[ᾱ], each name takes the π_σ-token of the letter it replaces, and every other letter keeps its π_σ-token. M+ then holds:
+
+1. **Incidence.** Every atom's tokens form a state by construction, and naming leaves the tokens unchanged.
+2. **Names are injective.** π_σ is injective except on hub-role letters, which all sit at g′. An instance contains at most one hub-role name, because hub-role letters never occur free in one another's bodies, and the body of a hub binder contains no hub binder. Each family has at most one E-role letter. The Φ part is injective by D.1 and D.4.
+3. **Binder avoidance.**
+   - Set-role binders sit at sets distinct from every other set token.
+   - Hub-role binders sit at g′. No set token is g′, and an inner hub binder never shares an instance with a hub-role name.
+   - Marker-role binders sit at distinct markers, which differ from E.
+   - In Dg's doubled sentence, each inner x binder is moved to a superset distinct from both name tokens; infinitely many are available.
+   - Block tokens and Φ tokens lie in different parts of the frame, so binders on one side never collide with names on the other.
+4. **Siblings.** Siblings share a token only among the hub-role binders at g′, and none of these occurs free in another's body. ∎
+
+**Sense and ranges.** An instance has sense when it fits (the lemma) and its exposed atoms denote states. Fitting and the exposed-atom condition are separate requirements, as Y21 notes.
+
+- An atom is exposed only once all its letters are named, which happens only at the innermost instances.
+- At every binder that is not innermost, the range is therefore exactly the candidates N+ admits.
+- At the innermost binders, the range is exactly the candidates whose fully named atoms are states.
+
+This gives §3.3's readings at every world. No family needs a successful witness for its sense; an empty range makes an existential false.
+
+**A16.** At χ\*:
+
+- U3_(k+2) is true of s_k alone, and Dg of g′ alone. Both are world-invariant.
+- D.4's descriptions are true of exactly their Φ objects (§3.2).
+- The uniqueness sentences have sense, since they fit by the lemma (doubled case). They are true: the witness gives existence, and N+ makes the two values distinct, so a second satisfier would have to exist, and none does.
+
+**A17.** Let W₁ and W₂ agree on all completely general truths.
+
+- **Block.** For each pair with s_k ∈^M s_l, GE_(k,l) equates the bit of E(s_k, s_l, s_l). For each k, MT and MF (r ≥ 2) equate t_k and f_k, where t_k + f_k = k+2 ≥ 3. Choose π_k ∈ Sym{K_{k,1}, …, K_{k,k+2}} carrying W₁'s true markers of s_k onto W₂'s.
+- **Φ.** D.2's families keep their readings (§3.2). They give g_Φ ∈ Aut(Φ) with g_Φ·(W₁ restricted to Φ) = W₂ restricted to Φ.
+- **The isomorphism.** g = g_Φ × ∏_k π_k is a frame automorphism. Arity is preserved, and each π_k preserves slot maps, since K_{k,j} has the single state (g′, s_k, s_k). Then g·W₁ = W₂. ∎
+
+These are all the automorphisms there are: U3 fixes the sets, Dg fixes g′, E is the only form with a set in slot 1, and D.2 settles the Φ part.
+
+**A18.** χ\* is all true on B. By A17, the worlds that share χ\*'s completely general truths are the g·χ\* with g ∈ Aut(F). The block factors of g permute markers, which leaves the all-true block valuation unchanged, and the Φ factor gives χ\* or χ† = (ab)·χ\*.
+
+Let χ be a minimal alteration that changes p.
+
+- If Δ(χ) meets B, then either some E-bit flips, which changes a GE, or some marker turns false, which lowers some t_k. Either way χ's completely general truths differ from χ\*'s.
+- Otherwise Δ(χ) lies within Φ's states. There D.3.3 applies verbatim on the subspace with every B-bit true, where D.3 chose χ\* (B.10's procedure). ∎
+
+## 5. MR comparison: deletion against Z11 (X74)
+
+**The same marks.** Delete A11 and compare TLP′₀ (twelve axioms) with TLP′₁ (twelve axioms plus Z11). Z11 adds nothing that any reading in the concordance uses.
+
+- **Finite signs.** These are in the signature: a sign is a C.1 expression, and C.1's atoms have finite arity. That is all note 31's derivation of D20s needs.
+- **Countability.** |O| ≤ ℵ0 follows from A16's cap, because the completely general signs are countable. 4.128's restriction J6 keeps its mark; only its justification shifts from countable names to the countable sign language. 3.42's ℵ0 sentence is a derived remark, not part of 3.42's wording. 4.2211 does not depend on D20s, which remains derivable anyway.
+- **Decidability.** The propositions that cite A11 are the same under both. Neither TLP′₀ nor TLP′₁ supports a decidability reading of them (E35).
+
+So the two have the same (V, R). Ties go to fewer axioms (*LI+* 2), so **MR(ZFC, weak) = TLP′₀ = TLP − A11.** Z11 is withdrawn, and the question of its independence lapses.
+
+**Minimality of TLP′₀.** Appendix B's countermodel for each of the twelve satisfies the other twelve axioms of TLP, so in particular the other eleven of TLP′₀. All twelve are therefore independent.
+
+**The cost.** Deleting A11 leaves five assertions (kind 3) without their decidability readings. Each has a weaker reading that holds in TLP′₀:
+
+| Proposition | Level | Weaker reading | Mark (A's ruling) |
+|---|---|---|---|
+| 5.551 | 3 | Whatever logic settles, it settles without further ado: from the sign and the frame alone, world-independently. "entscheiden … ohne weiteres"; Ogden: "decided off-hand". | R; or no mark, if "entscheiden" plainly means "settle" |
+| 6.126 | 3 | Belonging to logic is determined by the symbol's logical properties. The English witness reads "can be determined by determining" (Ogden, already marked V2); the German "berechnen" is effective. | Choice of witness: the English text, or R |
+| 6.127 | 3 | Every tautology shows that it is one: its sense, Λ, is fixed by its sign and the frame. | No mark, or R |
+| 6.125 | 3 | A description of all logical truths can be given in advance: truth throughout Λ. It need not be effective. | No mark, or R |
+| 6.1262 | 4 | Proof is a mechanical aid that eases recognizing a tautology wherever a proof exists. | R |
+
+The dependents follow their premises without further marks: 6.1251 (← 6.125), 6.1261 (← 6.126), and 6.1265 and 6.1271 (← 6.127). Under the weaker readings these propositions become theorems of TLP′₀, so spanning is preserved.
+
+**Tuple.** V = 0 in every case, provided the weaker readings are admitted. R grows by between 1 (only 6.1262) and 5 marks, all of kind 3 at levels 3–4. The exact count waits on A's ruling for each row.
+
+If A rules a weaker reading inadmissible, that row becomes a violation of kind 3 at its level, and its dependents follow it.
+
+## 6. Still open
+
+- A's interpretive ruling on the five rows of §5.
+- A17 in a full membership frame. Not needed: the sparse frame suffices.
 - The strong grade.
