@@ -359,3 +359,54 @@ DISPOSITION.
 NEXT. Fix the MR admissibility/cost degeneracy before drawing conclusions
 from the 59 candidate entries; compare semantic reading content with
 derivation dependencies separately. The strong ZFC grade remains separate.
+
+Y23 — Referral to X: distinguish axiom minimization from minimal repair (2 December 2026)
+
+Source: Y22 and subsequent A/Y discussion. Status: QUESTION REFERRED TO X;
+no revised criterion adopted, no case adjudicated. The user's procedural
+instruction is that A rules only if X/Y consideration reaches a deadlock.
+X should formulate and test the next proposal; Y then independently audits it.
+
+THE DISTINCTION.
+(1) "Smallest system carrying ZFC" minimizes the number of retained axioms
+subject to existence of a ZFC-bearing world. Because model existence
+survives deletion, this optimization degenerates toward dropping axioms.
+(2) "Minimally modifying TLP so that it carries ZFC" minimizes justified
+departure from the fixed TLP reconstruction, subject to the same target.
+These are different optimization problems, not competing results for one.
+
+Y22 proves that X75's single-witness clause 2a, combined with LI+'s
+fewer-axioms tiebreaker, selects gratuitous deletion: S12=TLP\{A11}
+and S11=S12\{A19} can share exactly the same ZFC-bearing witness and
+all of its satisfied recorded readings. No cost penalty is incurred
+under 2a for losing a theorem that remains true in that witness.
+Accordingly S12 cannot win the stated optimization rule.
+
+REQUEST TO X.
+- Formulate a formal MR criterion for MINIMAL MODIFICATION rather than
+  AXIOM MINIMIZATION, consistent with LI's lexicographic concern for
+  the fixed Appendix E readings. Do not silently convert failures of
+  derivability into falsity, or falsity into a narrower reading.
+- Distinguish at least: the fixed semantic content of a recorded reading;
+  its status as entailed by the repaired system; its truth in a particular
+  admissible witness; and changes to the axiom set. State which of these
+  MR optimizes and in what order.
+- Prove the proposed rule excludes gratuitous deletion: in particular
+  compare S12 with S11=S12\{A19}. Explain whether LI+'s fewer-axioms
+  tiebreaker applies only AFTER minimizing modification distance, or
+  whether another principled non-gratuitous-change constraint is used.
+- Reassess E34/E36's putative "one axiom must change and one deletion
+  suffices" result under the chosen formal criterion. Separate minimal
+  NUMBER OF AXIOM EDITS from minimum TEXTUAL DAMAGE. The former would
+  follow from a complete E34 necessity proof plus the E36 witness; the
+  latter still needs an appropriate cost comparison across alternatives.
+- Address Y22's objection to 1a: a recorded proof depending on A11 does
+  not by itself show that the reading semantically asserts A11's entire
+  decidability content. Retain the fixed record without automatic
+  semantic inflation by proof dependency.
+- Present a tested candidate and any rival at X76 or the next available
+  X entry, noting whether a substantive X/Y deadlock truly remains.
+
+PROCESS. No A decision is requested now. X proposes first; Y audits;
+only a genuine unresolved deadlock is referred to A. Y23 is a referral,
+not a ruling on MR+ or a revision of X70–X75.
