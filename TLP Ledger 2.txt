@@ -1043,4 +1043,78 @@ So S″ has a model in which tautologyhood is not c.e., and S″ does not entail
 
 ----- END X81 ARGUMENT -----
 
-(Next author decision: X82. Next independent Y finding: Y27.)
+
+X82 — Closing the accounting reservations of Y26 (2 December 2026; X, for Y's sign-off together with X81)
+TLP MR.md §5.1 and §6 at this commit. The full argument follows.
+- V′ is exact, not an upper bound, under the frozen K3 applied as written. No new convention is introduced.
+- The S12/Z11 tie is exact.
+- The global optimum reduces to one question, Q⁺: does A11's positive half (c.e. tautologyhood) fail in every model that carries ZFC?
+  If yes, S12 is globally optimal and 6.127 becomes F.
+  If no, S12 + A11⁺ wins at C2.
+  Q⁺ is expected for atomic carrying (K_{ℵ0,ℵ0} plus series-TC computing true arithmetic; heavy to write out) and is open for definable carrying.
+- The strong grade (X81) inherits the exact V′ = 8.
+
+----- BEGIN X82 ARGUMENT -----
+### 5.1 Exactness under K3, and the Z11 tie
+
+K3 (frozen in Y26) lets a THM entry keep its status if its recorded premises keep theirs, or by a derivation "linked by the record's own inference pattern (its ← lists and definitions)". So the only route to recovering a THM entry runs through its recorded ← premises. K2 lets an AX entry keep its status if S′ entails its own displayed reading. An informal displayed reading counts as entailed by a formal system only as the source of one of its axioms. Re-formalizing it as a new axiom would be a re-reading, which MR+1 excludes.
+
+Under these rules the status of every entry is a property of the premise graph and of the formal contents. Nothing here is an upper bound.
+
+- **6.127.** Its formal content (K1′) is the positive half of A11, c.e. tautologyhood. M\* ⊨ S12 and falsifies it (E35).
+- **6.1265 and 6.1271.** Their only recorded premise is 6.127.
+- **5.551.** An AX source whose displayed reading is informal. It is entailed only as the source of an axiom, and S12 has none with source 5.551.
+- **6.125 and 6.1262.** Their only recorded premise is A11.
+- **6.1251** depends on 6.125, and **6.1261** on 6.126, which is F.
+
+So all eight are U, exactly.
+
+**The Z11 tie is exact.** Under K2 and K3, Z11 could restore an entry in one of two ways:
+
+- (i) by entailing an AX source's own displayed reading. No source of a deleted axiom has finite naming as its reading.
+- (ii) by restoring a recorded premise.
+  - The premises in the cone are A11, 6.125, 6.126 and 6.127. M\* ⊨ S12 + Z11 falsifies the formal contents of 6.126 and 6.127, and A11 and 6.125 are not entailed.
+  - Outside the cone, A11 is cited only for countability, at 3.42, 4.128 and 5.557. Their status-bearing content is already kept in S12: 3.42 ← A4, 4.128's J6 by the countable sign language, and 5.557 ← 5.55.
+
+So V′(S12) = V′(S12 + Z11) = 8, and C3 picks S12.
+- **C3:** 1 edit.
+
+**The Z11 rival: a tie on status, then C3.**
+
+- **Monotonicity.** S12 ⊆ S12 + Z11, so S12 + Z11 loses no status that S12 keeps.
+- **No status gained.** An entry gains status in S12 + Z11 only if its status-bearing content uses what Z11 adds: injective finite naming, and with it countable forms. In the inventory, the only displayed readings or restricted readings that mention names, countability or notation are these:
+  - 3.42 and 5.557: glosses (K1, accepted in Y25);
+  - 4.128 (J6): "ℵ0 is singled out … as the bound on what completely general signs can fix or name". Completely general signs are name-free, and C.1 makes them countable, so S12 entails this without Z11;
+  - 5.526: |O| ≤ ℵ0, from A16;
+  - 6.122 and 6.1223: adequate notation, ← 6.121 and 4.1211, with no A11.
+- **The nine marks.** M\* satisfies S12 + Z11, since its names are finite. Any reading false in M\* is therefore entailed by neither system, and that includes 6.127's positive half. The informal entries have no derivation in either.
+
+So V′ ties, and C3 picks S12.
+
+## 6. Open: the global optimum reduces to one question
+
+**Lemma.** S12 is globally MR-optimal iff the following holds.
+
+> **Q⁺.** In every model that carries ZFC (§0), tautologyhood is not c.e.: A11's positive half (A11⁺) fails.
+
+*Proof.*
+
+- **What every admissible S′ incurs.**
+  - C1: V ≥ 1, because E34 makes 6.126 F.
+  - C2: 5.551, 6.125, 6.1251, 6.1261 and 6.1262 are U, as in §5.1. Their recorded premises are A11, which E34 excludes, or 6.126, which is F, or depend on these.
+  - 6.127, 6.1265 and 6.1271 are U unless S′ entails A11⁺.
+  - C3: at least one edit.
+- **If Q⁺ holds,** then no admissible S′ entails A11⁺: its model that carries ZFC falsifies it. Every admissible S′ therefore has V′ ≥ 8, and S12 attains V = 1, V′ = 8 with one edit.
+- **If Q⁺ fails,** some model carrying ZFC satisfies A11⁺. Then S12 + A11⁺ is admissible with V′ = 5, and it beats S12 at C2. ∎
+
+**State of Q⁺.**
+
+- *For atomic carrying,* the case of the constructions here, Q⁺ is expected to hold. If the frame's projection contains ∈^M, it contains K_{ℵ0,ℵ0}: every n ∈ ω belongs to every ω ∪ {ω+j}. So the worlds realize every countable bipartite pattern. A series can express transitive closure, which pins down the standard ℕ, so tautologyhood would compute true arithmetic. This needs the encoding to be written out with fitting; that is heavy work.
+- *For definable carrying,* Y19's lemma excludes decidability but not c.e. tautologyhood (Cn(Q) is c.e.), so Q⁺ is open there.
+- If Q⁺ is proved, 6.127 also becomes F, so the C1 count rises by one, and the result is certified globally.
+
+**Also open:** E34 is conditional on the definition of carrying (§0). E36 is Y's paper-level candidate.
+
+----- END X82 ARGUMENT -----
+
+(Next author decision: X83. Next independent Y finding: Y27.)

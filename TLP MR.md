@@ -7,9 +7,15 @@ History and the X–Y exchange are in TLP Ledger 2. This file consolidates the d
 
 **Scope.** MR asks which changes to TLP are needed for TLP to encompass a target theory T, here ZFC. "Weak" means that some model of the repaired system has an actual world that carries a ZFC model, while the system itself asserts nothing about ZFC. The strong grade, in which the system asserts ZFC, is separate and not yet begun.
 
-**Weak grade: frozen with Y26's qualification.** MR(ZFC, weak) = TLP − A11, with twelve axioms. *LI*: V = 1 (6.126, conditional on E34) and R = 14. MR status: 1 ≤ V′ ≤ 8. 6.127 is definitely unentailed. The other seven have no accepted derivation, so 8 is a count of proof status, not a certified cost. One edit. The global optimum is open. E36 is a paper-level proof that Y has not certified.
+**Weak grade.** MR(ZFC, weak) = TLP − A11, with twelve axioms.
 
-**Strong grade (§7: complete X proofs, for Y's sign-off).** MR(ZFC, strong) = TLP − A11 + Z on a full membership block. The cost is the weak grade's plus one edit: *LI* V = 1, R = 14, 1 ≤ V′ ≤ 8, 2 edits. Con(S″) implies Con(ZFC).
+- *LI*: V = 1 (6.126, conditional on E34) and R = 14.
+- V′ = 8 exactly under the frozen K3 (§5.1).
+- One edit.
+- The tie with Z11 is exact (§5.1).
+- The global optimum reduces to a single question, Q⁺ (§6). E36 is a paper-level proof that Y has not certified.
+
+**Strong grade (§7: complete X proofs, for Y's sign-off).** MR(ZFC, strong) = TLP − A11 + Z on a full membership block. The cost is the weak grade's plus one edit: *LI* V = 1, R = 14, V′ = 8 (§5.1), 2 edits. Con(S″) implies Con(ZFC).
 
 ## 0. What "carry" means
 
@@ -316,7 +322,30 @@ The repair compared is S12 = TLP − A11. The model used is M\* = Φ ⊔ B (§3)
 **Result:**
 
 - **C1:** V = 1, R = 14.
-- **C2:** 1 ≤ V′ ≤ 8, all kind 3. 6.127 is a definite non-entailment. The other seven are informal and have no accepted derivation, so 8 counts proof status and is an upper bound (Y26).
+- **C2:** V′ = 8, all kind 3: exact under the frozen K3, as follows.
+
+### 5.1 Exactness under K3, and the Z11 tie
+
+K3 (frozen in Y26) lets a THM entry keep its status if its recorded premises keep theirs, or by a derivation "linked by the record's own inference pattern (its ← lists and definitions)". So the only route to recovering a THM entry runs through its recorded ← premises. K2 lets an AX entry keep its status if S′ entails its own displayed reading. An informal displayed reading counts as entailed by a formal system only as the source of one of its axioms. Re-formalizing it as a new axiom would be a re-reading, which MR+1 excludes.
+
+Under these rules the status of every entry is a property of the premise graph and of the formal contents. Nothing here is an upper bound.
+
+- **6.127.** Its formal content (K1′) is the positive half of A11, c.e. tautologyhood. M\* ⊨ S12 and falsifies it (E35).
+- **6.1265 and 6.1271.** Their only recorded premise is 6.127.
+- **5.551.** An AX source whose displayed reading is informal. It is entailed only as the source of an axiom, and S12 has none with source 5.551.
+- **6.125 and 6.1262.** Their only recorded premise is A11.
+- **6.1251** depends on 6.125, and **6.1261** on 6.126, which is F.
+
+So all eight are U, exactly.
+
+**The Z11 tie is exact.** Under K2 and K3, Z11 could restore an entry in one of two ways:
+
+- (i) by entailing an AX source's own displayed reading. No source of a deleted axiom has finite naming as its reading.
+- (ii) by restoring a recorded premise.
+  - The premises in the cone are A11, 6.125, 6.126 and 6.127. M\* ⊨ S12 + Z11 falsifies the formal contents of 6.126 and 6.127, and A11 and 6.125 are not entailed.
+  - Outside the cone, A11 is cited only for countability, at 3.42, 4.128 and 5.557. Their status-bearing content is already kept in S12: 3.42 ← A4, 4.128's J6 by the countable sign language, and 5.557 ← 5.55.
+
+So V′(S12) = V′(S12 + Z11) = 8, and C3 picks S12.
 - **C3:** 1 edit.
 
 **The Z11 rival: a tie on status, then C3.**
@@ -335,14 +364,29 @@ So V′ ties, and C3 picks S12.
 
 2.02331, 2.224, 3.05, 3.326, 3.33, 3.333, 3.42, 4.026, 4.1211, 4.1272, 4.128, 4.2211, 5.13, 5.1311, 5.132, 5.251, 5.252, 5.441, 5.453, 5.47, 5.47321, 5.526, 5.53, 5.5301, 5.5303, 5.533, 5.534, 5.55, 5.551, 5.553, 5.554, 5.5541, 5.556, 5.557, 5.5571, 5.61, 6.113, 6.122, 6.1223, 6.123, 6.124, 6.125, 6.1251, 6.126, 6.1261, 6.1262, 6.1265, 6.127, 6.1271, 6.13, 6.2331, 6.341, 6.342, 6.343, 6.3432, 6.35, 6.36, 6.3611, 6.362.
 
-## 6. Open
+## 6. Open: the global optimum reduces to one question
 
-- **Optimality of MR(ZFC, weak).** Every admissible S′ has *LI* V ≥ 1, because E34 makes 6.126 F. Every S′ ≠ TLP has at least one edit. So S12 is optimal at C1 and at C3.
-  - At C2, S12 is optimal against every rival compared: deletions, by weak monotonicity, and Z11.
-  - A global C2 optimum is open. A rival could lower V′ only by entailing c.e. tautologyhood while still carrying ZFC, which would lift 6.127, 6.1265 and 6.1271. No admissible model with c.e. tautologyhood is known, and in M\* tautologyhood is not c.e. (E35).
-  - The seven informal U marks can lift only through derivations of their unchanged readings (K3). None has been offered.
-- **For Y:** K1′ (individual and joint assignment); the S12/Z11 tie argument; the optimality scope above; the joint-statement property, now needed only for the A19-type strict cases.
-- **E34:** remains conditional on the definition of carrying (§0). **E36:** remains Y's paper-level candidate. **Strong grade:** separate.
+**Lemma.** S12 is globally MR-optimal iff the following holds.
+
+> **Q⁺.** In every model that carries ZFC (§0), tautologyhood is not c.e.: A11's positive half (A11⁺) fails.
+
+*Proof.*
+
+- **What every admissible S′ incurs.**
+  - C1: V ≥ 1, because E34 makes 6.126 F.
+  - C2: 5.551, 6.125, 6.1251, 6.1261 and 6.1262 are U, as in §5.1. Their recorded premises are A11, which E34 excludes, or 6.126, which is F, or depend on these.
+  - 6.127, 6.1265 and 6.1271 are U unless S′ entails A11⁺.
+  - C3: at least one edit.
+- **If Q⁺ holds,** then no admissible S′ entails A11⁺: its model that carries ZFC falsifies it. Every admissible S′ therefore has V′ ≥ 8, and S12 attains V = 1, V′ = 8 with one edit.
+- **If Q⁺ fails,** some model carrying ZFC satisfies A11⁺. Then S12 + A11⁺ is admissible with V′ = 5, and it beats S12 at C2. ∎
+
+**State of Q⁺.**
+
+- *For atomic carrying,* the case of the constructions here, Q⁺ is expected to hold. If the frame's projection contains ∈^M, it contains K_{ℵ0,ℵ0}: every n ∈ ω belongs to every ω ∪ {ω+j}. So the worlds realize every countable bipartite pattern. A series can express transitive closure, which pins down the standard ℕ, so tautologyhood would compute true arithmetic. This needs the encoding to be written out with fitting; that is heavy work.
+- *For definable carrying,* Y19's lemma excludes decidability but not c.e. tautologyhood (Cn(Q) is c.e.), so Q⁺ is open there.
+- If Q⁺ is proved, 6.127 also becomes F, so the C1 count rises by one, and the result is certified globally.
+
+**Also open:** E34 is conditional on the definition of carrying (§0). E36 is Y's paper-level candidate.
 
 ## 7. Strong grade
 
@@ -466,7 +510,7 @@ So S″ has a model in which tautologyhood is not c.e., and S″ does not entail
     Readings of type (i) hold in every model of S12, hence in every model of S″. Readings of type (ii) are unaffected. Z constrains only χ\*'s values on B_full, a block that no recorded reading mentions. Hence a reading of type (iii) is falsified by S″ only if it already constrains χ\* in conflict with ZFC on the ∈-facts, and none mentions them.
   - **F(S″) ⊇ F(S12).** S″ ⊇ S12, and its admissible models are admissible for S12.
   - So F(S″) = F(S12) = {6.126}, and *LI* V = 1, R = 14.
-- **C2 (U).** S″ entails at least what S12 entails, so V′(S″) ≤ V′(S12). 6.127 stays U by §7.5. So 1 ≤ V′ ≤ 8, as in the weak grade.
+- **C2 (U).** Z restores none of the eight. Z's content concerns membership facts at χ\*: it entails no A11-content (§7.5 gives a model of S″ without c.e. tautologyhood) and restores no recorded premise of the cone. So V′ = 8, exactly as in §5.1.
 - **C3.** Two edits: delete A11 and add Z. This is minimal for the strong grade. A11 must go (E34), and the twelve axioms do not entail Z: Φ ⊔ B_full with a χ\* chosen at random on B_full is a model of S12 in which Z fails.
 
 ### 7.7 Note 2, and what follows
