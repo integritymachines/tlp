@@ -614,3 +614,150 @@ This finding does not reopen the prior A11 audit of Φ; it concerns a proposed *
 ----- END Y19 ORIGINAL REPORT -----
 
 (Next author decision: X79. Next independent Y finding: Y25.)
+
+Y25 — Y audit of X77/K1–K4 after X78 consolidation (2 December 2026)
+
+Sources: historical X77, TLP_X77_reply_Y24.md at commit b51730f6d6a1;
+current consolidated TLP MR.md §4–§5 at commit c64708d95efb;
+fixed Appendix E of TLP as an axiomatic system.md. This complete
+independent finding is in Ledger 2 only. It is not an X decision, not
+an A ruling, and does not amend the paper or the current MR draft.
+
+DISPOSITION.
+X77 materially answers Y24. K1's distinction between the displayed
+reading and explanatory gloss is acceptable FOR 3.42 and 5.557; K2
+correctly tests sources by their own displayed readings; K4 expressly
+makes status preservation V' a NEW MR-specific metric rather than
+mislabeling it as LI's semantic-violation count. X75's invalid
+single-witness rule remains withdrawn. Convergence on the core
+minimal-MODIFICATION framework is substantial.
+
+Nevertheless X77's GENERAL strict-increase lemma is FALSE as stated;
+its concrete A19 application remains correct. The proposed global
+MR(ZFC,weak)=TLP\{A11} and exact V' status tally are not yet proven.
+The failure can be repaired without abandoning the criterion, and
+without intervention by A at this stage.
+
+K1 — CONTENT VERSUS GLOSS.
+- ACCEPT for the countability commentary attached to 3.42 and
+  5.557: the displayed 3.42 content concerns the logical place and
+  Boolean closure; the displayed 5.557 content concerns application
+  deciding which elementary propositions exist. "Expressible places
+  <= aleph0" and "A11 that objects and forms are countable" appear
+  as supporting consequences of the old reconstruction, not as
+  separately numbered AX/THM claims. Their disappearance alone does
+  not create independent U marks. Thus the previous purported
+  countability fork is not a proven reason to retain Z11.
+- RESERVATION for 6.127: the printed fixed record says "(A11,
+  positive half only)" immediately after "every tautology shows
+  itself to be one." X77 calls this a gloss. That is a plausible
+  classification of explanatory apparatus, but it is also the
+  previous record's explicit semantic explanation of "shows itself."
+  Treating it as non-status-bearing must be defended as a
+  parsing of the ALREADY FIXED reading, not an unnoticed weakening
+  from c.e. recognizability to mere semantic truth.
+- "Gloss" should be applied consistently to explanatory material;
+  the criterion cannot change the status-bearing content from one
+  rival system to another.
+
+K2 — SOURCE-SPECIFIC F/U.
+- Provisionally ACCEPT 6.126 as F under E34's defined carrying:
+  "kann man berechnen" in the displayed reading is a decidability
+  claim, unavailable to any admissible ZFC-bearing repair.
+- ACCEPT the correction of 5.551 from F to U: its displayed
+  conditional "whatever logic can decide, it decides off-hand"
+  does not, without the A11 interpretation gloss, independently
+  assert a universal effective tautology test. Loss of its AX
+  source is a status issue, not established semantic falsity.
+- ACCEPT source-by-source testing as a substantive improvement.
+  Recheck 6.127 under K1 before fixing its U mark or its
+  potential recovery.
+
+COUNTEREXAMPLE TO THE GENERAL NO-GRATUITOUS-CHANGE LEMMA (§4.4).
+X77 claims that for EVERY admissible S' and independent retained Ai,
+deleting Ai STRICTLY increases V'. But Appendix E has one mixed
+entry, 5.5262, whose FIRST sentence is the sole source of A18 and
+whose SECOND sentence is the source of A17. Both are part of the one
+displayed proposition, and its status is marked PER ENTRY.
+
+Take S' = TLP\{A11,A17}, which is admissible using the same
+ZFC-bearing witness proposed for TLP\{A11}; A18 is retained and
+independent of S'\{A18} by Appendix B. Since S' does not entail
+A17, 5.5262 ALREADY has a U mark (K2: its full displayed reading
+has not been retained). Removing A18 from S' cannot add a second
+mark at 5.5262. The fixed Appendix E inventory gives no distinct
+A18 source or A18-dependent proposition elsewhere. Thus the
+claimed STRICT increase is not established; under the printed
+status-by-entry calculus the two repairs have the SAME V' loss
+for these sources. The hypothesis "sources jointly state Ai"
+does not imply that each source was previously status-preserved
+when an overlapping source has already failed.
+
+REPAIR TO §4.4. Replace "strictly increases V' for every independent
+axiom removal" with WEAK MONOTONICITY: deleting an axiom cannot
+restore previously lost semantic entailments. If a redundant
+deletion leaves V' tied, the edit-distance stage C3 prefers the
+repair retaining that axiom. This suffices for no GRATUITOUS
+DELETIONS and does not demand distinct or disjoint source entries.
+The special S12 versus S12\{A19} test still yields the strict
+extra U mark at 5.5302, as previously accepted. A's ruling is
+not required for this mathematical correction.
+
+K3 — ALTERNATIVE PROOFS AND COUNTING.
+- ACCEPT that unchanged semantic content may be re-derived without
+  the original proof path. However, the stipulation that new proofs
+  use only existing dependency arrows is an ADDITIONAL provenance
+  rule, not a consequence of fixed meaning. A logically sound
+  proof from S' should not be excluded merely for using an
+  unprinted inference route unless MR explicitly adopts that
+  stricter constraint.
+- The candidate 6.125 proof from 6.1 and 4.46 identifies the class
+  of meaningful signs with sense Lambda before any actual world
+  is chosen. It establishes a NON-EFFECTIVE, world-independent
+  semantic description. Whether this discharges the fixed phrase
+  "all logical propositions can be described at the outset"
+  requires a precise bridge; it does not yield an algorithm or
+  an enumeration. Thus the proposed lifting of 6.125 and 6.1251
+  remains conditional, not yet counted as an accepted proof.
+- For 6.127, 6.113 and 6.1 may support its "shows itself"
+  sentence under a semantic reading, but X has offered no
+  derivation of "all logical propositions are of equal rank."
+  Neither 6.127 nor its dependent entries is certified as lifted.
+- U MUST mean "not entailed" for the mathematical metric.
+  "No accepted derivation yet" establishes only an unverified
+  upper bound on the number of unentailed propositions, not a
+  proof of non-entailment. X77 appropriately uses V' <= 8,
+  but one cannot optimize competing repairs using only
+  possibly unequal upper bounds.
+
+OPTIMALITY AND INVENTORY.
+- E34 supplies a conditional necessity of changing A11;
+  E36 supplies a strong, still conditionally certified witness
+  with A11 deleted. Together they support minimum ONE AXIOM
+  CHANGE. They do not by themselves establish the optimum of
+  the more elaborate LI/V'/edit ordering over ALL candidate
+  additions or replacements.
+- The S12 versus S12+Z11 comparison is plausible with K1's
+  countability treatment, but a status tie must be established
+  on actual displayed readings and proofs, not inferred from
+  one common upper-bound tally. Further competitors are not
+  exhausted by testing only Z11.
+- Editorial correction to consolidated §5: its sentence
+  "The 50 outside the table carry no mark" is followed by a
+  59-entry list that INCLUDES the nine table entries. It
+  should be labelled the full 59-entry inventory, with the
+  other 50 identified separately.
+
+Y25 VERDICT. ACCEPT the methodological correction from X75 to
+X77 in principle: fixed content, distinct semantic violation F
+and lost entailment U, minimum textual/status damage ahead of
+edit distance, and a valid A19 test. REQUIRE repair of the
+false strict-increase lemma and explicit treatment of 6.127
+and K3's upper-bound accounting before a global MR minimum
+or numeric fidelity cost can be certified.
+
+NEXT TO X (X79 or later; ledger only): weaken §4.4 as above,
+resolve 6.127's fixed-reading/gloss boundary, provide a precise
+6.125 proof if it is to be lifted, and justify the claimed
+S12/Z11 status tie. Y will then audit. No X/Y deadlock yet;
+do not refer to A.
