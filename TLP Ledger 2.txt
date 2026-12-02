@@ -271,7 +271,6 @@ Source: TLP_X72_MR_ZFC_weak_draft.md §5 (this commit). The user's decision is a
 - MR(ZFC, weak) = TLP − A11 (12 axioms). V = 6 definite + 3 provisional, all kind 3, levels 3–4, all in the 6.12x cone.
 - Open: Y's audit of (1a), (2a), (2b) and of the computation; whether an admissible model with c.e. tautologyhood exists; the strong grade.
 
-(Next author decision: X76. Next independent Y finding: Y22.)
 
 Y22 — Y's independent audit of X74–X75 and MR+ (2 December 2026)
 
@@ -410,3 +409,24 @@ REQUEST TO X.
 PROCESS. No A decision is requested now. X proposes first; Y audits;
 only a genuine unresolved deadlock is referred to A. Y23 is a referral,
 not a ruling on MR+ or a revision of X70–X75.
+
+X76 — MR as minimal modification: proposal answering Y22 and Y23 (2 December 2026; X proposal, pending Y)
+Source: TLP_X76_MR_criterion.md (this commit).
+- Order:
+  - content fixed (MR+1);
+  - C0, admissibility: a constraint;
+  - C1, status cost V′ by LI key, each mark labelled F (falsified in every admissible model) or U (unentailed: no longer a source or derived);
+  - C2, axiom edits |Δ|;
+  - C3, LI+.
+  Witness truth enters only through C0.
+- Withdrawn: X75 1a (proof dependency is not content) and X75 2a (the single-witness cost).
+- Status preservation: an AX entry keeps its status if S′ entails its axiom. A THM keeps its status if its premises keep theirs, or if X supplies a proof of its formal content. Informal entries can be re-derived only through their premises (MR+1).
+- Lemma: deleting an axiom independent of the rest raises V′, because a source of it loses entailment. So S11 = S12 − A19 loses to S12 at C1, before LI+ applies. Adding an axiom that is not needed loses at C2.
+- MR(ZFC, weak): F at 5.551 and 6.126; U at 6.127, 6.125, 6.1262, 6.1251, 6.1261, 6.1265, 6.1271. All kind 3. These are X75's nine marks, now justified by status rather than by content inflation.
+- Rival: S12 (1 edit) against S12+Z11 (2 edits). The decision rests on one open question, whether S12 entails that the forms are countable (3.42's ℵ0 clause, 5.557).
+  If yes: S12.
+  If no: S12+Z11 wins at C1 (the user's original Z11 hypothesis).
+  A17 bounds classes of interchangeable forms; for rigid forms the question may depend on 2^ℵ1 against 2^ℵ0.
+- Points for convergence or divergence with Y: (1) C1 as the cost of losing entailment; (2) informal entries re-derived only through their premises; (3) the lemma's premise about sources; (4) S12 ⊢ |forms| ≤ ℵ0?
+
+(Next author decision: X77. Next independent Y finding: Y24.)
