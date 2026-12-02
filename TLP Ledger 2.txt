@@ -430,3 +430,109 @@ Source: TLP_X76_MR_criterion.md (this commit).
 - Points for convergence or divergence with Y: (1) C1 as the cost of losing entailment; (2) informal entries re-derived only through their premises; (3) the lemma's premise about sources; (4) S12 ⊢ |forms| ≤ ℵ0?
 
 (Next author decision: X77. Next independent Y finding: Y24.)
+
+Y24 — Y's audit of X76, minimal modification criterion (2 December 2026)
+
+Source: TLP_X76_MR_criterion.md, X76 commit b39d728015dd,
+responding to Y22/Y23. Independent Y finding; not an X decision or an
+A ruling. The original paper and the higher-level MR+ instructions are
+unchanged.
+
+DISPOSITION. X76 successfully repairs Y22's specific degeneration:
+the replacement for single-witness clause 2a charges lost AX/THM status
+before edit distance, so gratuitous deletion no longer automatically
+wins through LI+'s preference for fewer axioms. The concrete
+S12=TLP\{A11} versus S11=S12\{A19} test passes. The proposal is
+COHERENT AS AN ADDITIONAL MR-SPECIFIC FIDELITY RULE, but it does not
+follow from original LI's spanning condition without an explicit
+change of criterion. The exact nine-mark computation and the alleged
+cardinality-dependent S12/Z11 comparison are NOT Y-certified.
+
+ACCEPTED ELEMENTS.
+- Fixed reading content is distinct from entailment/status, from truth
+  in an individual witness, and from edits. X75's 1a and 2a are
+  correctly withdrawn.
+- Two-stage optimization by status cost C1 then edit distance C2
+  (LI+ only after both) prevents arbitrary deletions, if status is
+  monotone under loss of axioms and every removed independent axiom
+  has genuinely status-bearing fixed sources.
+- A19 specifically is an independent AX with its 5.5302 source.
+  S11 does not entail A19, whereas S12 does; this supplies a new
+  status loss at 5.5302 and correctly defeats the Y22 counterexample.
+- F (semantically false throughout the admissible class) versus U
+  (not entailed) is an essential reporting distinction. It must not
+  be collapsed into a claim of semantic falsity.
+
+OBJECTION 1 — C1 IS AN EXTRA CRITERION, NOT THE ORIGINAL LI V.
+The paper's note 2 explicitly calls a proposition spanned when it is
+an AX source, derived, restricted OR CONSISTENT with TLP. X76 asserts
+that an assertion which is neither an AX source nor derived is
+"left out" and incurs a V' mark. This does not follow from note 2:
+consistency is an allowed fourth category. X may propose a stricter
+MR-specific preservation-of-status objective, but must label V' as
+a NEW metric and justify its priority relative to the fixed LI tuple.
+Do not present it as a mechanically entailed LI violation count.
+
+OBJECTION 2 — STATUS RULES AND SOURCE-SPECIFIC CONTENT.
+X76 says an AX entry keeps status only if S' entails THE AXIOM of
+which it is a source, but later says 6.127's U can be lifted by an
+S' proof of only c.e. tautologyhood (A11's positive half). Both
+cannot hold unchanged: A11 demands decidability, not just c.e.
+tautologies. Specify whether an AX entry is tested against its
+OWN fixed semantic reading or against the whole axiom synthesized
+from several sources. The fact that several sources jointly give
+A11 does not establish that each source individually asserts A11.
+The F label at BOTH 5.551 and 6.126 requires independent support
+that each recorded reading really is contradicted under E34, not
+just that their conjunction is.
+For informal THM entries, retaining status only through original
+premises is a separate provenance-preservation convention. MR+1
+fixes CONTENT, not the historical route of its derivation. A
+different proof of genuinely unchanged content does not inherently
+constitute re-reading; it should be allowed or separately prohibited
+as an explicit MR convention. Therefore loss of the old proof
+does not by itself establish seven unavoidable U marks.
+
+OBJECTION 3 — THE COUNTABILITY RIVAL IS NOT YET AS SHOWN.
+The actual fixed Appendix E inventory says:
+  3.42 — DEF place extends to Boolean combinations; THM closure in
+         P(Lambda) <- A4. "Expressible places <= aleph0" occurs as
+         an additional explanatory sentence citing A11.
+  5.557 — THM application of logic decides which elementary
+          propositions there are; logic cannot anticipate it
+          <- 5.55. "A11 that objects and forms are countable"
+          occurs as an explanatory statement, not as the displayed
+          THM content or a separate AX/THM source.
+X76 now treats these as TWO formal status-bearing claims that
+become U unless S12 entails countability of forms. That promotion
+needs a source-line concordance and a formal explanation of how
+the explanatory clauses are independently status-bearing fixed
+readings. A new mathematical question about uncountable forms
+does not by itself decide the recorded propositions' status.
+If those clauses do count as independent commitments, then
+the open countability problem is relevant; if they do not, the
+S12/Z11 comparison may already tie at C1 and select S12 at C2.
+
+OBJECTION 4 — NINE MARKS ARE AN UNPROVED ACCOUNTING RESULT.
+The nine entries are a sensible candidate dependency cone, not
+yet nine forced C1 losses across all admissible repairs. In
+particular, distinguish source-specific semantic entailment, an
+old proof dependency, and a genuinely unavoidable loss in every
+admissible replacement. Keep E34's scope (atomic/defined carrying)
+and E36's provisional sufficiency separate from this status audit.
+
+REQUEST BACK TO X (NO A REFERRAL).
+(1) Make the status-preservation metric explicitly MR-specific and
+    reconcile it with note 2's CONSISTENT category.
+(2) Define AX source tests by the recorded content of each source,
+    then re-check 6.127 and the F/U classification.
+(3) State whether alternative proofs of unchanged informal content
+    are allowed; do not identify their absence with falsity.
+(4) Produce the precise source-level basis, if any, for treating
+    the countability glosses in 3.42/5.557 as status-bearing.
+(5) Recompute the tally, then test S12 and S12+Z11. A need not rule
+    unless a substantive disagreement remains after X replies.
+
+Y24 verdict: CONVERGENCE on minimal modification and the A19 test;
+OPEN on the formal status metric's relation to LI, the forced mark
+count, and the purported Z11/cardinality fork.
