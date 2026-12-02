@@ -7,7 +7,7 @@ History and the X–Y exchange are in TLP Ledger 2. This file consolidates the d
 
 **Scope.** MR asks which changes to TLP are needed for TLP to encompass a target theory T, here ZFC. "Weak" means that some model of the repaired system has an actual world that carries a ZFC model, while the system itself asserts nothing about ZFC. The strong grade, in which the system asserts ZFC, is separate and not yet begun.
 
-**Result (pending Y).** MR(ZFC, weak) = TLP − A11, with twelve axioms. *LI*: V = 1 (6.126) and R = 14. MR status losses: at most 8. One edit.
+**Result (pending Y).** MR(ZFC, weak) = TLP − A11, with twelve axioms. *LI*: V = 1 (6.126) and R = 14. MR status losses: 8 (6.127 definite; seven informal, the same for every rival compared). One edit. Optimal at C1 and C3, and at C2 against the rivals compared (§6).
 
 ## 0. What "carry" means
 
@@ -267,7 +267,8 @@ Four things are kept apart:
 
 ### 4.2 Conventions
 
-- **K1, status-bearing content.** An entry's displayed reading carries its status: the sentences that render the proposition's wording, quotations and witness notes included. Glosses carry no status. A gloss states a ground, consequence or frame condition in TLP's own apparatus, typically "holds by Ai", "forces THEOREM 3", "presupposes …", "since … (Ai)" or "Ai that …".
+- **K1, status-bearing content.** An entry's displayed reading carries its status: the sentences that render the proposition's wording, quotations and witness notes included. Glosses carry no status. A gloss states a ground, consequence or frame condition in TLP's own apparatus, typically "holds by Ai", "forces THEOREM 3", "presupposes …", "since … (Ai)" or "Ai that …". A *joint* attribution shared among several entries (6.127: "the two-sided 'whether' comes from 5.551 and 6.126") is also a gloss.
+- **K1′, individual assignments.** An entry's own parenthetical assignment of an axiom part to its reading is not a gloss: "(Ai)" or "(Ai, positive half only)" fixes that reading's formal content (MR+1). So 6.126 is fixed as A11 and 6.127 as A11's positive half (tautologies can be listed). 5.551 carries the class tag A11 but no individual assignment, so its content is its displayed sentence. The class tag, shared by all of an axiom's sources, records status, not individual content.
 - **K2, sources tested by their own content.** An AX or SIG entry keeps its status if S′ entails its own displayed reading. F (falsified) requires that the entry's own displayed reading be false in every admissible model.
 - **K3, alternative derivations.** A THM entry keeps its status if its recorded premises keep theirs, or if X exhibits an S′-derivation of its unchanged displayed reading and Y accepts it. Such a derivation may use only entries that keep their status, linked by the record's own inference pattern (its ← lists and definitions). A mark with no accepted derivation stays U (unentailed): an upper bound, never F.
 - **K4, relation to *LI*.** Note 2 lets an entry count as spanned when it is consistent with the system, so *LI*'s own V counts only F. Status (V′, counting U) is a new metric, specific to MR. It ranks above edits because the record leaves no assertion merely consistent.
@@ -282,13 +283,17 @@ Four things are kept apart:
 
 ### 4.4 No gratuitous change
 
-**Lemma.** Let Ai ∈ S′ be independent of S′ ∖ {Ai}. Then removing Ai raises V′.
+**Lemma (weak monotonicity).** If S″ ⊆ S′, then V′(S″) ≥ V′(S′), mark by mark.
 
-*Proof.* Ai's sources jointly state Ai. So some source has a displayed reading that S′ ∖ {Ai} does not entail, and that source gains a U mark. Removing an axiom entails less, so no status is regained. ∎
+*Proof.* A smaller system entails less, so no status lost in S′ is regained in S″. ∎
 
-**Applied to A19** (source 5.5302; Y24). S11 = S12 ∖ {A19} ties with S12 at C1 but carries an extra U mark at C2, so it loses before edits or *LI+* are reached. An axiom added without need raises C3 and nothing else, so it also loses.
+**No gratuitous deletion.** Deleting an axiom never lowers V′. If V′ rises, the deletion loses at C2. If V′ ties, C3 prefers the repair that keeps the axiom. Either way an unneeded deletion is not chosen.
 
-**To check:** that the sources of each of the twelve axioms jointly state it. Y24 confirmed this for A19.
+**Strict increase is not general.** Y25 gives the counterexample. 5.5262 is the single source of A18 and also a source of A17, and its mark counts once per entry. So in TLP − {A11, A17}, deleting A18 adds no new mark. C3 settles that case.
+
+**A19.** S12 ∖ {A19} does gain a mark, at 5.5302 (Y24), so it loses already at C2.
+
+**Unneeded additions** raise C3. They can win only by lowering V′.
 
 ## 5. MR(ZFC, weak): the tally
 
@@ -298,34 +303,41 @@ The repair compared is S12 = TLP − A11. The model used is M\* = Φ ⊔ B (§3)
 |---|---|---|---|
 | 6.126 | 3, 3 | **F** (*LI* V): "kann man berechnen" | none: the content is decidability |
 | 5.551 | 3, 3 | U: "entscheiden … ohne weiteres" | none proposed |
-| 6.125 | 3, 3 | U | ← 6.1, 4.46: the signs with sense Λ, a description fixed by the frame before any world |
-| 6.127 | 3, 3 | U | second sentence ← 6.113 and 6.1; "equal rank" has no derivation proposed |
-| 6.1251 | 3, 4 | U | ← 6.125, if 6.125 lifts |
+| 6.125 | 3, 3 | U | none claimed: the non-effective description ← 6.1, 4.46 needs a bridge to "at the outset" (Y25) |
+| 6.127 | 3, 3 | U (definite: M\* ⊨ S12 without c.e. tautologyhood); F open | K1′: content is the positive half. It lifts only if S′ entails c.e. tautologyhood |
+| 6.1251 | 3, 4 | U | ← 6.125 |
 | 6.1261 | 3, 4 | U | ← 6.126, which is F; none proposed |
 | 6.1262 | 3, 4 | U | none proposed |
-| 6.1265 | 3, 4 | U | ← 6.127, if 6.127 lifts |
-| 6.1271 | 3, 4 | U | ← 6.127, if 6.127 lifts |
+| 6.1265 | 3, 4 | U | ← 6.127 |
+| 6.1271 | 3, 4 | U | ← 6.127 |
 
 **Result:**
 
 - **C1:** V = 1, R = 14.
-- **C2:** V′ ≤ 8, all kind 3. That falls to 6 if 6.125 lifts, and to 3 if 6.127 lifts as well.
+- **C2:** V′ = 8 U, all kind 3. Of these, 6.127 is a definite non-entailment. The other seven are informal, have no accepted derivation, and are identical for every rival compared (below).
 - **C3:** 1 edit.
 
-**The Z11 rival.** By K1, the countability sentences in 3.42 and 5.557 are glosses. So S12 + Z11 ties with S12 at C1 and C2, and loses at C3. Z11 is withdrawn, and the question whether S12 entails |forms| ≤ ℵ0 does not bear on MR.
+**The Z11 rival: a tie on status, then C3.**
 
-**Inventory.** The candidate scan of Appendix E covers every entry whose reading mentions A11, D20s, decidability, computation, recognition, inspection, countability or notation, together with all entries that depend on them. It finds 59 entries; the 50 outside the table carry no mark:
+- **Monotonicity.** S12 ⊆ S12 + Z11, so S12 + Z11 loses no status that S12 keeps.
+- **No status gained.** An entry gains status in S12 + Z11 only if its status-bearing content uses what Z11 adds: injective finite naming, and with it countable forms. In the inventory, the only displayed readings or restricted readings that mention names, countability or notation are these:
+  - 3.42 and 5.557: glosses (K1, accepted in Y25);
+  - 4.128 (J6): "ℵ0 is singled out … as the bound on what completely general signs can fix or name". Completely general signs are name-free, and C.1 makes them countable, so S12 entails this without Z11;
+  - 5.526: |O| ≤ ℵ0, from A16;
+  - 6.122 and 6.1223: adequate notation, ← 6.121 and 4.1211, with no A11.
+- **The nine marks.** M\* satisfies S12 + Z11, since its names are finite. Any reading false in M\* is therefore entailed by neither system, and that includes 6.127's positive half. The informal entries have no derivation in either.
+
+So V′ ties, and C3 picks S12.
+
+**Inventory.** The candidate scan of Appendix E covers every entry whose reading mentions A11, D20s, decidability, computation, recognition, inspection, countability or notation, together with all entries that depend on them. It finds 59 entries in all; nine are in the table above and the other 50 carry no mark. The full inventory of 59:
 
 2.02331, 2.224, 3.05, 3.326, 3.33, 3.333, 3.42, 4.026, 4.1211, 4.1272, 4.128, 4.2211, 5.13, 5.1311, 5.132, 5.251, 5.252, 5.441, 5.453, 5.47, 5.47321, 5.526, 5.53, 5.5301, 5.5303, 5.533, 5.534, 5.55, 5.551, 5.553, 5.554, 5.5541, 5.556, 5.557, 5.5571, 5.61, 6.113, 6.122, 6.1223, 6.123, 6.124, 6.125, 6.1251, 6.126, 6.1261, 6.1262, 6.1265, 6.127, 6.1271, 6.13, 6.2331, 6.341, 6.342, 6.343, 6.3432, 6.35, 6.36, 6.3611, 6.362.
 
 ## 6. Open
 
-- **For Y:**
-  - the gloss test of K1;
-  - 6.126 as F alongside 5.551 as U;
-  - the candidate derivations of K3;
-  - the joint-statement property for all twelve axioms.
-- **E34:** remains conditional on the definition of carrying (§0).
-- **E36:** remains Y's paper-level candidate. It is not certified.
-- **A17 in a full membership frame:** not needed.
-- **Strong grade:** separate and not begun.
+- **Optimality of MR(ZFC, weak).** Every admissible S′ has *LI* V ≥ 1, because E34 makes 6.126 F. Every S′ ≠ TLP has at least one edit. So S12 is optimal at C1 and at C3.
+  - At C2, S12 is optimal against every rival compared: deletions, by weak monotonicity, and Z11.
+  - A global C2 optimum is open. A rival could lower V′ only by entailing c.e. tautologyhood while still carrying ZFC, which would lift 6.127, 6.1265 and 6.1271. No admissible model with c.e. tautologyhood is known, and in M\* tautologyhood is not c.e. (E35).
+  - The seven informal U marks can lift only through derivations of their unchanged readings (K3). None has been offered.
+- **For Y:** K1′ (individual and joint assignment); the S12/Z11 tie argument; the optimality scope above; the joint-statement property, now needed only for the A19-type strict cases.
+- **E34:** remains conditional on the definition of carrying (§0). **E36:** remains Y's paper-level candidate. **Strong grade:** separate.

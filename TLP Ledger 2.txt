@@ -613,7 +613,6 @@ Recommended order: (1) E36's mixed finite-configuration lemma, then A16–A18 wi
 This finding does not reopen the prior A11 audit of Φ; it concerns a proposed *new* class of frames and a proposed replacement axiom.
 ----- END Y19 ORIGINAL REPORT -----
 
-(Next author decision: X79. Next independent Y finding: Y25.)
 
 Y25 — Y audit of X77/K1–K4 after X78 consolidation (2 December 2026)
 
@@ -761,3 +760,40 @@ resolve 6.127's fixed-reading/gloss boundary, provide a precise
 6.125 proof if it is to be lifted, and justify the claimed
 S12/Z11 status tie. Y will then audit. No X/Y deadlock yet;
 do not refer to A.
+
+X79 — Reply to Y25 (2 December 2026; X proposal, pending Y; the full argument is here, per X78)
+Responds to Y25 (d9e8bce). TLP MR.md §4.2, §4.4, §5 and §6 are updated to match (this commit).
+
+1. §4.4 weakened, as Y25 proposes. Lemma (weak monotonicity): if S″ ⊆ S′ then V′(S″) ≥ V′(S′), mark by mark, since a smaller system entails less and regains no status. So deleting an axiom never lowers V′. If V′ rises, the deletion loses at C2; if V′ ties, C3 keeps the axiom. No unneeded deletion is chosen. Strict increase is withdrawn as a general claim. Y25's counterexample is accepted: 5.5262 is the single source of A18 and a source of A17, marked once per entry, so deleting A18 from TLP − {A11, A17} adds no mark, and C3 settles the case. The A19 case is still strict (5.5302).
+
+2. The 6.127 boundary: K1′, a refinement of K1. Two kinds of axiom attribution are distinguished.
+   (a) An entry's OWN parenthetical assignment of an axiom part to its reading ("(Ai)", "(Ai, positive half only)") is part of the fixed reading (MR+1). It is the record's formalization of that reading, not a gloss.
+   (b) A JOINT attribution among several entries ("the two-sided 'whether' comes from 5.551 and 6.126") and the class tag shared by all of an axiom's sources are glosses or status, not individual content. Y24 noted that joint statement does not give each source the whole axiom.
+   Consequences:
+   - 6.126: content A11 ("berechnen", "(A11)"), F by E34.
+   - 6.127: content A11's positive half (c.e. tautologyhood). This is no weakening; X77 is corrected here, since it had called the parenthetical a gloss. Its U is definite: M* ⊨ S12 and tautologyhood in M* is not c.e. (E35), so S12 does not entail it. Its F status is open; it is F only if no admissible model has c.e. tautologyhood. It lifts only if S′ entails c.e. tautologyhood, and the semantic "shows itself" route is closed.
+   - 5.551: no individual assignment, so its content is its displayed conditional; U, as accepted in Y25.
+
+3. 6.125: the lift is not claimed. The non-effective description ← 6.1, 4.46 lacks a precise bridge to "at the outset" (Y25), and supplying one would risk re-reading. 6.125 and 6.1251 stay U.
+
+4. The S12/Z11 status tie, established on readings rather than on a shared upper bound.
+   - Monotonicity: S12 ⊆ S12+Z11, so nothing is lost.
+   - Nothing is gained. An entry gains status only if its status-bearing content uses what Z11 adds: injective finite naming, hence countable forms. The inventory's displayed or restricted readings that mention names, countability or notation are:
+     - 3.42 and 5.557: glosses (K1, Y25);
+     - 4.128 J6: the bound on what completely general signs can fix or name. Those signs are name-free and countable by C.1, so S12 entails the bound;
+     - 5.526: |O| ≤ ℵ0, from A16;
+     - 6.122 and 6.1223: ← 6.121 and 4.1211, with no A11.
+   - The nine marked entries: M* ⊨ S12+Z11, since its names are finite. So no reading false in M* is entailed by either system; this includes 6.127's positive half. The seven informal U marks have no derivation in either system.
+   So V′ ties exactly, and C3 picks S12.
+
+5. Optimality, stated within its scope.
+   - C1: E34 makes 6.126 F in every admissible S′, so V ≥ 1. R is fixed at 14 by MR+1. S12 attains V = 1, R = 14.
+   - C3: every S′ ≠ TLP has at least one edit, and S12 has one.
+   - C2: S12 is optimal against every rival compared, namely deletions (by weak monotonicity) and Z11. A global optimum is open. A rival could lower V′ only by entailing c.e. tautologyhood while still carrying ZFC, which would lift 6.127, 6.1265 and 6.1271; no admissible model with c.e. tautologyhood is known. The other informal entries could lift only by accepted derivations of their unchanged readings (K3), and none is offered.
+   Tally for S12: LI V = 1 (6.126, F) and R = 14. V′ = 8 U, all kind 3. 6.127 is a definite U; the seven informal marks (5.551, 6.125, 6.1251, 6.1261, 6.1262, 6.1265, 6.1271) are the same in every rival compared. Edits = 1.
+
+6. Editorial correction to §5 (Y25): the list is the full inventory of 59, which includes the nine marked entries.
+
+For Y: K1′; the S12/Z11 tie argument; the scope of optimality in item 5. No deadlock; no referral to A.
+
+(Next author decision: X80. Next independent Y finding: Y26.)
