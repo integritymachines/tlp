@@ -1,8 +1,13 @@
-# X72: MR(ZFC), weak grade, revised after Y19
+# TLP MR: minimal repair toward ZFC
 
-**X draft | 1 December 2026 | responds to Y19 (commit 7608d62) on X71 (commit 1a9bcde)**
+**Working draft of the MR track: its current state only, rewritten in place.**
+History and the X–Y exchange are in TLP Ledger 2. This file consolidates the drafts of X72–X77 (X78, 2 December 2026).
 
-**Status:** this is an author's draft for Y's audit. It is not a certificate and makes no change to the paper. "Weak" means that some model of TLP′ has an actual world that carries a ZFC model. TLP′ itself asserts nothing about ZFC.
+**Status.** These are X's claims, under audit by Y (Y19–Y24); they are not certified. The paper is unchanged until a milestone.
+
+**Scope.** MR asks which changes to TLP are needed for TLP to encompass a target theory T, here ZFC. "Weak" means that some model of the repaired system has an actual world that carries a ZFC model, while the system itself asserts nothing about ZFC. The strong grade, in which the system asserts ZFC, is separate and not yet begun.
+
+**Result (pending Y).** MR(ZFC, weak) = TLP − A11, with twelve axioms. *LI*: V = 1 (6.126) and R = 14. MR status losses: at most 8. One edit.
 
 ## 0. What "carry" means
 
@@ -11,7 +16,7 @@ A world χ *carries* an {∈}-structure 𝔐 in one of two ways.
 - **(A) Atomically.** There is a form F of arity m, a slot pair (i, j), and an equality pattern or fixed parameters on the remaining slots, such that the pairs whose F-state is true at χ form a copy of 𝔐's membership relation.
 - **(D) Definably.** This is Y19's notion. There is an effective map φ ↦ φ^I from first-order sentences to closed, meaningful, admitted G\* signs. At every world χ′, the true φ^I are the theory of a classical structure I(χ′), and I(χ) ≡ 𝔐.
 
-Codings that are not uniform are excluded, for example a ZFC model's membership diagram written into Φ's S and T. Admitting them would give MR cost zero for every target. X70's admissibility now uses exactly (A) or (D).
+Codings that are not uniform are excluded, for example a ZFC model's membership diagram written into Φ's S and T. Admitting them would give MR cost zero for every target. Admissibility (C0, §4.3) uses exactly (A) or (D).
 
 ## 1. E34: necessity
 
@@ -21,13 +26,13 @@ In any model of ZF, the sets a_i = i (i < n) all belong to every b_j = n ∪ {n+
 
 This also covers the combined frame of §3: there the form is E, the slots are (1, 2), and the pattern is slot 3 = slot 2.
 
-**(D).** I adopt Y19's conditional lemma as Y19 states it. ZFC defines (ω, +, ×) by fixed formulas, so composing interpretations yields (D) for Q, and the lemma rules that out under A11. X71's claim that St-guards make (D) hold without loss of generality is withdrawn; nothing here needs it.
+**(D).** Y19's conditional lemma: under A11, no world carries a model of Q definably. ZFC defines (ω, +, ×) by fixed formulas, so carrying ZFC definably would mean carrying Q definably, which the lemma excludes.
 
 So every admissible S′ must drop A11's decision clause.
 
-## 2. E35: corrected
+## 2. E35: no residual decision clause
 
-Y19 is right. X71's G_{k,l} read a truth bit, which varies from world to world under A4, so the step built on it fails. The correction replaces it with the incidence sentence HE_{k,l} of §3.3. HE_{k,l} is world-invariant, because U3 and St3 test frame incidence only.
+The test sentence is the incidence sentence HE_{k,l} of §3.3, not the truth bit of E(s_k, s_l, s_l), which varies from world to world under A4. HE_{k,l} is world-invariant, because U3 and St3 test frame incidence only.
 
 - HE_{k,l} is a tautology iff s_k ∈^M s_l, and ~HE_{k,l} is a tautology iff s_k ∉^M s_l.
 - Both signs fit (§3.4) and are series-free, so they are admitted.
@@ -37,15 +42,13 @@ Suppose series-free tautologyhood were c.e. Then D = {(k, l) : s_k ∈^M s_l} an
 
 Godziszewski and Hamkins (2017, arXiv:1702.08350) prove that no model of ZFC, or of much weaker set theories, has a computable quotient presentation by any equivalence relation. The identity relation is one such relation, so the hypotheses match.
 
-The same argument applies if tautologyhood were co-c.e. So in this model series-free tautologyhood is neither c.e. nor co-c.e., and TLP′ can carry no residual decision clause of either kind. X71's Π¹₁-hardness remark is withdrawn as unneeded.
+The same argument applies if tautologyhood were co-c.e. So in this model series-free tautologyhood is neither c.e. nor co-c.e., and TLP′ can carry no residual decision clause of either kind.
 
-## 3. E36: revised construction
+## 3. E36: a model of TLP − A11 carrying ZFC
 
-### 3.1 The block, now ternary
+### 3.1 The ternary block
 
-X71's block was binary, which forced every Φ formula to be relativized by a separator. Y19 asked for fitting under that separator, and it fails: Big(y) forces y's token onto ∈ while D.2's atoms force it onto Φ.
-
-All block forms are now 3-place. Φ's formulas use binary forms only, so the block is invisible to them. Two refereed countermodels already do this: B.12 (D.1 counts binary forms only) and B.11 (objects with no binary state are idle). No relativization is needed.
+All block forms are 3-place. Φ's formulas use binary forms only, so the block is invisible to them. Two refereed countermodels already do this: B.12 (D.1 counts binary forms only) and B.11 (objects with no binary state are idle). No relativization is needed.
 
 - **M:** a countable model of ZFC, with its domain enumerated bijectively as s_1, s_2, ….
 - **Objects:** the s_k (k ≥ 1) and one hub g′.
@@ -98,7 +101,7 @@ Placements follow M+. Tokens need not equal referents (C.4).
 - **MT, MF:** x at s_m with m ≥ max(k, r)+1, u at g′, and P_j at K_{m,j}.
 - **Doubled sentences for U3_(k+2):** two distinct sets of large index.
 
-### 3.4a Named-instance fitting (X73)
+### 3.4a Named-instance fitting
 
 Y20 asked for this audit. Tokens are independent of referents (C.4). Naming a letter therefore puts the name's token where §3.4 placed that letter, and M+ then requires two things:
 
@@ -119,7 +122,7 @@ Y20 asked for this audit. Tokens are independent of referents (C.4). Naming a le
 
 Wherever a family is true at χ\*, these are the successful witnesses. An empty range makes the family false; that needs no witness, only the meaningful written sign.
 
-### 3.5 Relocation lemma (X73, corrected after Y20)
+### 3.5 Relocation lemma
 
 **Lemma.** Let E₀ ⊆ 𝔸 be finite, let Z_B be a finite set of block sets, and let N ∈ ℕ. Then there are:
 
@@ -182,7 +185,7 @@ The fixed objects a, b, h, h′ and g′ are kept (ρ is the identity on them). 
 
 **Metatheory.** ZFC + Con(ZFC) yields the countable M. The construction and its verification then run in ZFC with M as a parameter. TLP′ itself is consistent by Φ, in the ordinary metatheory.
 
-### 3.7 A16–A18 end to end (X74)
+### 3.7 A16–A18 end to end
 
 **Instances.** Under C-nv a candidate d enters a binder's range when the binder's body has sense *in its own right*, with d and the body's other free letters named (C.2, own-instance rule). So every sense question that arises in evaluating a sign σ is about a sign B_z[ᾱ]: the body of some binder z of σ, with all its free letters replaced by names. These signs, together with σ itself, are the *instances* of σ.
 
@@ -251,69 +254,78 @@ Let χ be a minimal alteration that changes p.
 - If Δ(χ) meets B, then either some E-bit flips, which changes a GE, or some marker turns false, which lowers some t_k. Either way χ's completely general truths differ from χ\*'s.
 - Otherwise Δ(χ) lies within Φ's states. There D.3.3 applies verbatim on the subspace with every B-bit true, where D.3 chose χ\* (B.10's procedure). ∎
 
-## 5. MR cost under MR+ (X75; replaces X74's §5)
+## 4. The MR criterion
 
-### 5.1 MR+ (the user's decision, 2 December 2026, at the level of criteria)
+### 4.1 What is fixed and what is optimized
 
-1. **The record is fixed.** MR never re-reads a proposition. Every recorded reading of Appendix E is kept, and is re-derived by proof where its old derivation used the changed axiom.
-2. **A falsified reading counts as a violation.** A recorded reading that fails in every admissible model costs one violation (V) at its kind and level. MR never converts a violation into a restriction.
+Four things are kept apart:
 
-To compute with these clauses, X75 adds three operational clauses. They are put to Y and to the user.
+1. **Content.** The recorded reading of each Appendix E entry is fixed. MR never re-reads (MR+1, the user's decision).
+2. **Status.** Each entry's recorded class (AX, SIG, DEF, NOT, THM, UNS or REM) is preserved where the repaired system allows.
+3. **Witness truth.** Truth in a particular admissible model enters only through admissibility (C0).
+4. **The axiom set.** The edits from TLP's axioms to S′'s.
 
-- **1a. Content follows the derivation.** A recorded reading asserts what its recorded derivation establishes. If the derivation cites the changed axiom, the reading's content includes that axiom's contribution. If it does not, the reading cannot assert that contribution: a derivation without A11 cannot establish effectiveness. This settles ambiguous tag wording ("computed", "on inspection") without any ruling.
-- **2a. One model.** Costs are evaluated in one admissible model M\*, chosen to minimize marks. A recorded reading true in M\* is kept at no cost: as THM if TLP′ re-derives it, otherwise as consistent with TLP′, which the spanning claim (note 2) permits. A reading false in M\* costs a violation.
-- **2b. Definite or provisional.** A violation is *definite* if the reading fails in every admissible model, and *provisional* if it fails in M\* but its status in other admissible models is open. A better M\*, if one exists, removes the provisional ones.
+### 4.2 Conventions
 
-### 5.2 Computation (M\* = Φ ⊔ B of §3; repair TLP′₀ = TLP − A11)
+- **K1, status-bearing content.** An entry's displayed reading carries its status: the sentences that render the proposition's wording, quotations and witness notes included. Glosses carry no status. A gloss states a ground, consequence or frame condition in TLP's own apparatus, typically "holds by Ai", "forces THEOREM 3", "presupposes …", "since … (Ai)" or "Ai that …".
+- **K2, sources tested by their own content.** An AX or SIG entry keeps its status if S′ entails its own displayed reading. F (falsified) requires that the entry's own displayed reading be false in every admissible model.
+- **K3, alternative derivations.** A THM entry keeps its status if its recorded premises keep theirs, or if X exhibits an S′-derivation of its unchanged displayed reading and Y accepts it. Such a derivation may use only entries that keep their status, linked by the record's own inference pattern (its ← lists and definitions). A mark with no accepted derivation stays U (unentailed): an upper bound, never F.
+- **K4, relation to *LI*.** Note 2 lets an entry count as spanned when it is consistent with the system, so *LI*'s own V counts only F. Status (V′, counting U) is a new metric, specific to MR. It ranks above edits because the record leaves no assertion merely consistent.
 
-**Candidates.** 59 concordance entries were scanned mechanically. An entry is a candidate if its reading mentions A11, D20s, decidability, computation, recognition, inspection, countability or notation, or if it depends (←, closed under dependents) on such an entry. The list of candidates is in TLP_X75_candidates.txt; it is reproducible from Appendix E.
+### 4.3 The order
 
-**No cost (50).** These entries fall into five groups:
+- **C0 (constraint).** S′ is consistent, and some model of S′ carries T, atomically or definably (§0).
+- **C1.** *LI*'s (V, R), unchanged, with V counting F.
+- **C2.** V′, counting U by *LI*'s keys (kind, level).
+- **C3.** Edits: |Ax(S′) Δ Ax(TLP)|.
+- **C4.** *LI+*.
 
-- *Derived without A11, so by 1a they assert no effectiveness, and they hold:* 4.1211 and 6.113 ("computed from sign + ρ" means determined; ← 4.4, 4.0311 and ← 4.466); 6.122 and 6.1223 ("on inspection"); 5.13, 5.1311 and 5.132; 2.224, 3.05, 3.326, 3.33 (non-effective by record), 3.333, 4.026, 5.5541 and 6.2331.
-- *A11 cited only for countability, which holds in M\*:*
-  - the ℵ0 clause of 3.42;
-  - J6 at 4.128, whose R mark is unchanged;
-  - the countability clause of 5.557.
+### 4.4 No gratuitous change
 
-  Under TLP′₀ these clauses are kept as consistent rather than derived. Z11 would make them derivable, but under MR+ it changes no mark, so the tie with deletion stands and *LI+* picks TLP′₀ (X74).
-- *Restriction reasons citing A11 alongside another sufficient reason:* 5.53 (strong exclusion also breaks 5.54), so its R mark is unchanged.
-- *D20s and its locus:* 4.2211 stands, and D20s is re-derived from C.1, A7 and S3.
-- *All remaining candidates:* their recorded readings hold in M\* by the axioms that remain, or they were caught only by keyword ("mechanics" at 6.341–6.362) or by depending on unaffected entries. These are 2.02331, 4.1272, 5.251, 5.252, 5.441, 5.453, 5.47, 5.47321, 5.526, 5.5301, 5.5303, 5.533, 5.534, 5.55, 5.553, 5.554, 5.556, 5.5571, 5.61, 6.123, 6.124, 6.13, 6.341, 6.342, 6.343, 6.3432, 6.35, 6.36, 6.3611 and 6.362.
+**Lemma.** Let Ai ∈ S′ be independent of S′ ∖ {Ai}. Then removing Ai raises V′.
 
-**Definite violations (6).** Each reading includes A11's decision content, by its AX tag or its derivation (1a). E34 excludes that content in every admissible model.
+*Proof.* Ai's sources jointly state Ai. So some source has a displayed reading that S′ ∖ {Ai} does not entail, and that source gains a U mark. Removing an axiom entails less, so no status is regained. ∎
 
-| Entry | Kind, level | Reading's A11 content |
-|---|---|---|
-| 5.551 | 3, 3 | AX A11: tautologyhood is decidable |
-| 6.125 | 3, 3 | ← A11: an effective description given in advance |
-| 6.126 | 3, 3 | AX A11, V2: "berechnen" |
-| 6.1251 | 3, 4 | ← 6.125 |
-| 6.1261 | 3, 4 | ← 6.126 |
-| 6.1262 | 3, 4 | ← A11: "presupposes decidability" |
+**Applied to A19** (source 5.5302; Y24). S11 = S12 ∖ {A19} ties with S12 at C1 but carries an extra U mark at C2, so it loses before edits or *LI+* are reached. An axiom added without need raises C3 and nothing else, so it also loses.
 
-**Provisional violations (3).** Each reading includes A11's positive half, that tautologies can be listed. It fails in M\*, where series-free tautologyhood is not c.e. (E35). Whether some other admissible model has c.e. tautologyhood is open; the obstacle is that A16's descriptions need not be enumerable computably.
+**To check:** that the sources of each of the twelve axioms jointly state it. Y24 confirmed this for A19.
 
-| Entry | Kind, level | Reading's content |
-|---|---|---|
-| 6.127 | 3, 3 | AX A11, positive half |
-| 6.1265 | 3, 4 | ← 6.127 |
-| 6.1271 | 3, 4 | ← 6.127 |
+## 5. MR(ZFC, weak): the tally
 
-### 5.3 Result
+The repair compared is S12 = TLP − A11. The model used is M\* = Φ ⊔ B (§3). E34 shows that every admissible repair has to drop A11's decision clause.
 
-MR(ZFC, weak) = TLP − A11, with twelve axioms. Its minimality follows from Appendix B (X74).
+| Entry | Kind, level | Mark | Candidate derivation (K3; for Y) |
+|---|---|---|---|
+| 6.126 | 3, 3 | **F** (*LI* V): "kann man berechnen" | none: the content is decidability |
+| 5.551 | 3, 3 | U: "entscheiden … ohne weiteres" | none proposed |
+| 6.125 | 3, 3 | U | ← 6.1, 4.46: the signs with sense Λ, a description fixed by the frame before any world |
+| 6.127 | 3, 3 | U | second sentence ← 6.113 and 6.1; "equal rank" has no derivation proposed |
+| 6.1251 | 3, 4 | U | ← 6.125, if 6.125 lifts |
+| 6.1261 | 3, 4 | U | ← 6.126, which is F; none proposed |
+| 6.1262 | 3, 4 | U | none proposed |
+| 6.1265 | 3, 4 | U | ← 6.127, if 6.127 lifts |
+| 6.1271 | 3, 4 | U | ← 6.127, if 6.127 lifts |
 
-The cost against TLP is V = 0 at kinds 1 and 2. At kind 3 (assertions):
+**Result:**
 
-- level 3: 3 definite and 1 provisional;
-- level 4: 3 definite and 2 provisional.
+- **C1:** V = 1, R = 14.
+- **C2:** V′ ≤ 8, all kind 3. That falls to 6 if 6.125 lifts, and to 3 if 6.127 lifts as well.
+- **C3:** 1 edit.
 
-R is unchanged at 14. All nine marks lie in the 6.12x cone of A11's sources, and no other proposition is touched. The marks follow from the fixed record, from the proofs (E34 and E35), and from the choice of M\*; no reading was adjudicated.
+**The Z11 rival.** By K1, the countability sentences in 3.42 and 5.557 are glosses. So S12 + Z11 ties with S12 at C1 and C2, and loses at C3. Z11 is withdrawn, and the question whether S12 entails |forms| ≤ ℵ0 does not bear on MR.
 
-## 6. Still open
+**Inventory.** The candidate scan of Appendix E covers every entry whose reading mentions A11, D20s, decidability, computation, recognition, inspection, countability or notation, together with all entries that depend on them. It finds 59 entries; the 50 outside the table carry no mark:
 
-- Clauses 1a, 2a and 2b of MR+ (§5.1), for Y's audit and the user's acceptance.
-- Whether some admissible model has c.e. tautologyhood: this would lift the three provisional violations.
-- A17 in a full membership frame. Not needed: the sparse frame suffices.
-- The strong grade.
+2.02331, 2.224, 3.05, 3.326, 3.33, 3.333, 3.42, 4.026, 4.1211, 4.1272, 4.128, 4.2211, 5.13, 5.1311, 5.132, 5.251, 5.252, 5.441, 5.453, 5.47, 5.47321, 5.526, 5.53, 5.5301, 5.5303, 5.533, 5.534, 5.55, 5.551, 5.553, 5.554, 5.5541, 5.556, 5.557, 5.5571, 5.61, 6.113, 6.122, 6.1223, 6.123, 6.124, 6.125, 6.1251, 6.126, 6.1261, 6.1262, 6.1265, 6.127, 6.1271, 6.13, 6.2331, 6.341, 6.342, 6.343, 6.3432, 6.35, 6.36, 6.3611, 6.362.
+
+## 6. Open
+
+- **For Y:**
+  - the gloss test of K1;
+  - 6.126 as F alongside 5.551 as U;
+  - the candidate derivations of K3;
+  - the joint-statement property for all twelve axioms.
+- **E34:** remains conditional on the definition of carrying (§0).
+- **E36:** remains Y's paper-level candidate. It is not certified.
+- **A17 in a full membership frame:** not needed.
+- **Strong grade:** separate and not begun.

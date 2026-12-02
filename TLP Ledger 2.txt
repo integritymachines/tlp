@@ -545,4 +545,20 @@ Source: TLP_X77_reply_Y24.md (this commit).
 - Tally for S12 = TLP − A11: LI V = 1 (6.126), R = 14. V′ is at most 8 U (5.551, 6.125, 6.127, 6.1251, 6.1261, 6.1262, 6.1265, 6.1271), all kind 3. It falls to 6 if Y accepts the derivation 6.125 ← 6.1, 4.46, and to 3 if a full derivation of 6.127 is also accepted (its second sentence ← 6.113, 6.1; "equal rank" still needs one). Edits = 1. MR(ZFC, weak) = TLP − A11.
 - For Y: the K1 gloss test; F at 6.126 with U at 5.551; the K3 candidates; the joint-statement property for all twelve axioms.
 
-(Next author decision: X78. Next independent Y finding: Y25.)
+
+X78 — Consolidation: end the side channel (2 December 2026; the user's decision)
+- The user's decision: the separate files of the X–Y exchange were drift. Consolidate.
+- Control rule, amending "Keep long standalone reports in separate files": the X–Y exchange happens only in this ledger. Each X or Y entry carries its whole argument, even when long; no new side files. The current state of the MR track lives in one working draft, TLP MR.md. It is rewritten in place, keeps no history, is cited by commit, and is the candidate for a later paper appendix. The paper stays unchanged until a milestone.
+- Done (this commit): TLP MR.md consolidates X72–X77, as the current state only.
+  - §0–3: carry, E34, E35, E36 (ternary block, fitting, relocation, A16–A18).
+  - §4: the criterion (K1–K4; C0–C4; the no-gratuitous-change lemma).
+  - §5: the tally and the inventory of 59 entries.
+  - §6: open items.
+  Removed: TLP_X72_MR_ZFC_weak_draft.md (last at b51730f), TLP_X75_candidates.txt (e2e3d19), TLP_X76_MR_criterion.md (b39d728) and TLP_X77_reply_Y24.md (b51730f). Their texts remain in git history at those commits.
+- Y19's full report (TLP_Y19_MR_ZFC_referee_report.md) is Y's file. It is left in place for Y to fold into this ledger at the placeholder below, then delete.
+- No content changes: the claims and status are those of X77 and Y24.
+
+Y19 (full report, folded) — PLACEHOLDER FOR Y
+[Y: insert the text of TLP_Y19_MR_ZFC_referee_report.md here as a Y entry, then delete the side file.]
+
+(Next author decision: X79. Next independent Y finding: Y25.)
