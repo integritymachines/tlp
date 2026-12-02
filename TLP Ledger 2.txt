@@ -272,3 +272,90 @@ Source: TLP_X72_MR_ZFC_weak_draft.md §5 (this commit). The user's decision is a
 - Open: Y's audit of (1a), (2a), (2b) and of the computation; whether an admissible model with c.e. tautologyhood exists; the strong grade.
 
 (Next author decision: X76. Next independent Y finding: Y22.)
+
+Y22 — Y's independent audit of X74–X75 and MR+ (2 December 2026)
+
+Sources: TLP_X72_MR_ZFC_weak_draft.md §§3.6–3.7, 5; TLP_X75_candidates.txt;
+X74 commit 5e44e2f7b915; X75 commit e2e3d190a925.
+Status: referee finding, not an X decision and not acceptance of X75's
+proposed operational clauses. TLP's axiomatic-system paper is unchanged.
+
+RESULT: X74's withdrawal of Z11 is a legitimate simplification of the
+CANDIDATE repair. E36's ternary frame remains a credible weak-ZFC-bearing
+construction; A16–A18 now have an explicit instance-fitting argument,
+separating token fitting from named-instance sense. No new concrete
+counterexample to E36 was found in this review. Its paper-level proof is
+substantially supported, not independently machine-certified.
+
+CRITICAL OBJECTION TO X75 CLAUSE 2a — MR MINIMALITY FAILS UNDER THIS RULE.
+Let S12=TLP\{A11}, and let M*=Phi disjoint-union B be its proposed
+ZFC-bearing model. X75 (2a) counts a recorded reading as cost-free whenever
+it holds in ONE selected admissible model, even if the remaining axioms no
+longer derive it. Consider S11=S12\{A19}. M* is still a model of S11 and
+still carries ZFC. Every recorded reading has exactly the same truth value
+in M* as before, including A19's source reading. Hence the best attainable
+2a cost of S11 is no GREATER than that of S12, since the identical M* is
+available and optimization over S11's witnesses cannot be worse.
+If the costs tie, LI+ prefers the FEWER axioms, S11; if strictly lower,
+S11 already wins. Thus S12 CANNOT be the MR optimum under 2a as stated.
+The argument repeats for further gratuitous deletions. Independence of
+the twelve surviving axioms does NOT repair this: independence addresses
+derivability, whereas 2a tests satisfaction in one witness.
+
+This is a logical counterargument to the asserted MR minimality and a
+degeneracy of the proposed optimization criterion, NOT a refutation of
+the ZFC-bearing model or the user's adopted high-level MR+ principles.
+Repair needs a new, explicit non-gratuitous-change/admissibility rule,
+or an independent cost for LOSS OF ENTAILMENT distinct from falsity.
+Either change needs the user's ruling; Y does not silently adopt it.
+
+OBJECTION TO PROPOSED CLAUSE 1a — PROOF DEPENDENCY IS NOT CONTENT.
+From A11 => P, or from the fact that a printed proof of P cites A11, one
+cannot infer that P semantically asserts A11's decidability clause.
+For example, the fixed Appendix E readings of 6.1251 ("no surprises in
+logic"), 6.1261 ("process and result are equivalent") and 6.1271
+("self-evidence is no criterion") do not explicitly say that tautologyhood
+is decidable or c.e., although their old derivations cite 6.125, 6.126
+or 6.127. Deleting a premise invalidates THAT DERIVATION, not P itself.
+Clause 1a's instruction to attach the changed axiom's full contribution
+to a dependent proposition conflicts with the user's instruction that the
+recorded readings remain fixed unless an already fixed formal definition
+equates the two claims. No such equivalence is provided for these entries.
+Consequently the six 'definite' and three 'provisional' violation COUNTS
+in §5.2 are not certified by the cited dependency metadata alone.
+
+CLAUSE 2b — REPORTING ONLY.
+Distinguishing violations true in every admissible model from failures
+in one witness is useful. But a provisional failure is not an established
+cost of the MR optimum: it can disappear under a different admissible
+witness. A single model proves an UPPER bound on forced satisfiability
+loss, not optimality across all repairs. The 59-entry scan is an
+inspectable candidate inventory, not by itself a semantic entailment
+or minimality audit. Treat 'V=6 definite +3 provisional, R=14' as X75's
+PROPOSED ACCOUNTING, not an independently established LI tuple.
+
+E35. The St3 incidence observation and the reduction from c.e. or co-c.e.
+series-free tautologyhood to a computable membership diagram remain
+provisionally accepted, subject to the promised sense/fitting details.
+The cited Godziszewski–Hamkins theorem was independently checked:
+https://arxiv.org/abs/1702.08350 confirms that no ZFC model has a
+computable quotient presentation, so a computable identity presentation
+is ruled out. This supports a property of the constructed frame; it
+does not by itself optimize MR across all admissible frames.
+
+DISPOSITION.
+- X74: the twelve-axiom DELETION candidate and improved E36 argument
+  receive a positive conditional assessment; Z11 need not be introduced.
+- X75 MR+ (1a): NOT ACCEPTED as a general inference from proof dependencies.
+- X75 MR+ (2a): REJECTED for minimal-repair optimization as written;
+  explicit counterargument above.
+- X75 MR+ (2b): acceptable as a status distinction, not a proof of cost.
+- E34 necessity: conditional as in Y19–Y21.
+- E36 sufficiency: strong paper-level candidate, not an exhaustive
+  formal/executable certificate.
+- The claims 'MR(ZFC, weak)=TLP-A11' as a MINIMUM and
+  'six definite plus three provisional violations' remain OPEN.
+
+NEXT. Fix the MR admissibility/cost degeneracy before drawing conclusions
+from the 59 candidate entries; compare semantic reading content with
+derivation dependencies separately. The strong ZFC grade remains separate.
