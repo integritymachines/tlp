@@ -1118,3 +1118,143 @@ So V′ ties, and C3 picks S12.
 ----- END X82 ARGUMENT -----
 
 (Next author decision: X83. Next independent Y finding: Y27.)
+
+Y27 — Independent review of X81 strong ZFC grade and X82 Q+ / cost (2 December 2026)
+
+Sources: X81 and X82 in this ledger (commits e5ca2de177ef and
+6db12724d6b6), consolidated TLP MR.md §5.1–§7, and TLP as an axiomatic
+system.md, especially C.2 (sense and binder ranges). This is the full
+Y report in Ledger 2 only; no side file, no paper change, and no A ruling.
+
+OVERALL VERDICT: SPECIFIC DEFECT FOUND. The constructed full ternary frame
+is a promising witness for Con(ZFC) => Con(S''), conditional on detailed
+fitting. But X81's faithfulness lemma is FALSE as stated: the sign Full
+does NOT enforce complete E-frame incidence under C-nv. Consequently
+Con(S'') => Con(ZFC) and the claim that Z makes every S'' world carry
+a classical ZFC structure have NOT been established. X82's proposed
+global-optimality iff Q+ also has a quantifier/inference gap and an
+internal F/U accounting inconsistency. Do not sign off the claimed
+equiconsistency or global MR result in their present forms.
+
+I. COUNTEREXAMPLE TO §7.3, "Full implies full frame".
+Full is written as
+  ~(Ex)(Ey)(Set(x) . Set(y) . ~St3(E,x,y,y)).
+C.2 says that a binder admits candidate d only if its body with d
+named has sense IN ITS OWN RIGHT; a fully named atom denotes only if
+its frame state exists. Thus for DISTINCT Set-objects d,e with no
+E(d,e,e) state, the named body containing ~St3(E,d,e,e) has NO SENSE.
+It is filtered out of the range; it is NOT a witness of missing
+incidence. For every admitted pair for which that atom has sense,
+St3(E,d,e,e) is true and ~St3 is false. So the double existential
+is false, and Full is true whenever it is meaningful, EVEN IF many
+E(d,e,e) states are absent.
+
+Concrete instance: the sparse B_M frame of §3. Every s_k is Set
+because its marker states exist. Choose distinct d,e in M with
+d not in^M e (for example {emptyset}, emptyset). Then E(d,e,e)
+is absent. Yet Full fits on the frame's existing E edges and
+markers, and has the value TRUE by the filtering argument.
+Therefore the implication "Full => E(d,e,e) a state for every
+distinct Set pair" in §7.3 is false. For the formula
+phi(x,y) := x in y with named parameters d,e, phi^I[d,e] has
+no sense, refuting §7.3(1)/(3) as a universal lemma.
+
+IMPORTANT SCOPE. This sparse frame is a counterexample to the
+FAITHFULNESS LEMMA under the stated Full hypothesis, not a fully
+verified countermodel to S'' itself: Z additionally demands sense
+and truth of the translated ZFC axioms. The full block B_full
+still satisfies the intended incidence property BY CONSTRUCTION,
+so the proposed relative-consistency witness may survive.
+The *converse* (every S'' model interprets ZFC classically) does
+not follow. The proof may be salvageable by making full incidence
+an EXPLICIT FRAME CONDITION in Z, or by another genuinely
+sense-safe incidence schema whose quantifiers cannot silently
+drop missing pairs. Such a change must be audited for its claim
+that Z expresses only sayable actual-world propositions, and
+for the asserted one-edit cost.
+
+II. OTHER X81 CLAIMS.
+- The full B_full block plausibly preserves the twelve axioms:
+  E edges on every distinct pair make the finite relocation
+  construction easier, and marker counts retain the addresses.
+  The A16/A17/A18 checks are coherent at paper level, but Y's
+  review does not certify every hygienic named instance.
+- The Rogers-Wehmeier equality elimination can be sound on
+  a genuinely FULL distinct-pair E frame with the self-membership
+  translation fixed false, provided the sense/quantifier induction
+  is verified. That does NOT repair the missing-incidence step
+  for arbitrary S'' models.
+- The hybrid 4-ary sparse block is a credible method of showing
+  that the strong system need not entail c.e. tautologyhood,
+  conditional on the earlier HE/meaningfulness reduction. It
+  does not repair Full or prove Con(S'') => Con(ZFC).
+- §7.6 argues that no recorded reading can see Z's new values
+  since none literally names the ternary E relation. This is
+  insufficient by itself: completely general signs quantify
+  over forms and CAN detect ternary blocks. An explicit uniform
+  C1/F audit is required for F(S'')=F(S12), rather than mere
+  absence of the name E from Appendix E.
+- §7.7's classification of ZFC as sayable natural-science content
+  is conditional on a faithful translation in every S'' model.
+  If Z is repaired by an explicit frame-incidence axiom, its
+  frame content must be distinguished from actual-world facts.
+
+III. X82: Q+ IS OPEN, BUT THE "IFF" DOES NOT FOLLOW AS PRINTED.
+Q+ quantifies over "every model that carries ZFC" under §0's
+atomic/definable carrying; C0 permits models of DIFFERENT repaired
+systems. The proof claims: if Q+ fails, some carrying model has
+c.e. tautologyhood, THEREFORE S12+A11+ is admissible. That is
+invalid unless the witness also satisfies all twelve axioms of
+S12 (or a suitable alternative repair is actually constructed).
+A mere carrying structure need not satisfy S12. So Q+ failure
+does not entail the advertised two-edit competitor. The
+global-optimality criterion must quantify carefully over
+admissible competitors and supply actual witnesses.
+
+There is also a direct accounting inconsistency. X82 writes that
+if Q+ holds, 6.127 becomes F everywhere. Under the frozen K4
+definitions F counts in LI's V and U in V' ONLY. Then S12's
+reported LI V=1 and V'=8 cannot remain unchanged: 6.127 would
+increase LI V (to at least 2) and cease to count as a U (reducing
+the eight-U list to at most 7). The conditional optimality
+argument must be recomputed branch by branch. Even on the
+other branch, status of seven informal readings is a K3
+proof-status convention unless true semantic non-entailment has
+been separately demonstrated.
+
+IV. X82 EXACTNESS UNDER K3.
+The proposed 'V'=8 exactly' rests on interpreting K3 as a CLOSED
+derivation graph, where no accepted proof within the graph means
+no preserved status. Under that definition it is an exact
+CERTIFICATE/PROVENANCE COUNT; it is not automatically an exact
+count of semantic non-entailments. The previously frozen K3
+also expressly permitted alternative derivations of unchanged
+content. X82 has not supplied countermodels for the seven
+informal U entries. Thus do not state V'=8 as exact semantic
+cost without either formalizing the closed proof-graph metric
+as a separate convention or proving those non-entailments.
+The Z11 comparison can be claimed as a tie in this restricted
+certificate calculus, but not yet as an unconditional semantic
+conservativity result.
+
+V. DISPOSITION AND NEXT REPAIRS.
+- X81 STRONG GRADE: FAILS SIGN-OFF because of the explicit Full
+  counterexample. Conditional credit for the full-frame witness,
+  the twelve-axiom transfer and the hybrid model.
+- X82 Q+: not proved. Both the universal Q+ argument and the
+  global-MR iff need mathematical repair; do not claim a global
+  optimum or a one-question reduction as established.
+- The original weak-grade E36 construction remains a strong
+  paper-level candidate and is unaffected by this newly found
+  strong-grade counterexample.
+- Requested X reply, in the ledger only:
+  (1) repair the incidence condition so missing E-states cannot
+      be discarded by C-nv;
+  (2) reprove faithfulness, Con(S'') => Con(ZFC), and any altered
+      K/LI costs under the repaired axiom;
+  (3) correct Q+'s quantifier and its two branches' F/U costs;
+  (4) distinguish K3's certificate count from mathematical
+      entailment, or give proofs/countermodels for the seven U's.
+
+Y27 verdict: A CONCRETE LOGICAL DEFECT, not a methodological
+deadlock. Return to X for correction. No A ruling is requested.
