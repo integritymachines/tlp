@@ -1,0 +1,118 @@
+2.02331 · THM · D15, derived from A16 (X22). Horn 1: every object fixed by the automorphisms of the frame and χ\* is singled out by one general description. Mixed (E11): horn 2 and "Denn" are UNS: indiscernibles cannot be singled out or named apart. With D15, describable iff fixed (X20). Judgments J2, J4, J5. A de re reading of horn 1 (with 2.06) also follows from A16 (X21)  ← 5.526
+
+2.224 · THM · R · truth not recognizable from the picture alone. No picture's truth value is fixed by its own configuration. RESTRICTED: read for the picture as a token (J-tok), s and p v s fail it. Kept: the type reading, that no picture's sense fixes its truth value  ← 4.01, A4
+
+3.05 · THM · a priori knowable only if truth is recognizable from the thought itself: an "only if". Extensional [[sigma]] in {empty, Λ} excluded  ← 3.03
+
+3.326 · THM · symbol recognized by use (category = substitution class)  ← 3.262
+
+3.33 · A8 · syntax "must admit of being established without mention being thereby made of the meaning of a sign" (DE "aufstellen lassen": formulable, drawn up): settled without meaning. Effective syntax would be a strengthening, not a reading, and is not adopted
+
+3.333 · THM · occurs check: s = s -> t has no finite solution  ← 3.33
+
+3.42 · DEF · place extends to Boolean combinations. THM: closure in a fixed P(Λ)  ← A4. Expressible places are at most ℵ0, since signs are finite strings over countably many names (A11)
+
+4.026 · THM · meanings of simple signs must be given: ρ is not read off the sign  ← 3.322, 3.263
+
+4.1211 · THM · co-reference, contradiction and entailment are read off the signs (computed from sign + ρ), not asserted  ← 4.4, 4.0311
+
+4.1272 · UNS · R · "object" is a formal concept (variable name x). "There are n objects" and "there are ℵ0 objects" are nonsense. With exclusive quantifiers, "there are n objects which phi" is sayable, but the bare count has no contingent sense (S1). It shows in which exclusive-quantifier sentences are tautologies. RESTRICTED: "there are n objects which phi" is sayable where the n-fold instances fit; under X31's strict token rule it is not for Cyc in Φ. Mixed: s1 an assertion (from 4.127); s2 an assertion about expression; s3 its example (REM); the rest limits; the mark is (assertion, 4)  ← S1, 3.03, 4.126
+
+4.128 · THM · R · logical forms are anumerical: no number pre-eminent. RESTRICTED (J6): ℵ0 is singled out by A16's cap and A11's countable names as the bound on what completely general signs can fix or name (X45, X49)  ← A6a, A6s
+
+4.2211 · THM · substance does not depend on finite analysis: O and 𝔸 nonempty even if facts and states of affairs are infinitely complex. D20s's finiteness excludes the second hypothesis  ← D1, D3
+
+5.13 · THM · entailment is perceived from the structure of the propositions  ← 4.1211
+
+5.1311 · THM · in stroke notation the inner connexion is visible; inferring fa from (x).fx shows generality is in the symbol  ← 5.13
+
+5.132 · THM · R · V2 · inference is justified by the two propositions alone; laws of inference are without sense (sinnlos) and superfluous. RESTRICTED as 4.461 (null sense). V2: Ogden's "senseless" is his word for "unsinnig" (4.003, 4.1272, 6.54), against "sinnlos" ("without sense" at 4.461)  ← 5.13
+
+5.251 · THM · V2 · a function cannot be its own argument (3.333), but the result of an operation can become a basis of the same operation ("ihre eigene Basis werden"; iteration) . V2: "ihre eigene Basis" (feminine: the operation's basis) against Ogden's "its own basis" (most naturally the result's); the dropped "werden" is secondary  ← 3.333
+
+5.252 · THM · progress through a formal series (and through Russell's type hierarchy) is possible only by operations  ← 5.251
+
+5.441 · THM · apparent constants vanish: ~(Ex).~fx = (x).fx; (Ex).fx.x = a = fa  ← 5.52, 5.53
+
+5.453 · THM · R · no numbers in logic; no pre-eminent numbers (= 4.128). RESTRICTED as 4.128 (J6)  ← 4.128
+
+5.47 · THM · R · all logical operations are already in the elementary proposition: fa says the same as (Ex).fx.x = a; the one logical constant is the general form. RESTRICTED: "fa" is schematic, R(a, b) as a function of a (3.318; A14)  ← 5.441, 4.5
+
+5.47321 · THM · Occam: unnecessary elements in a symbolism mean nothing (= 3.328). It applies to the units of every sign, terms included (X51): idle binders are transparent (J-vac); hole units (H1); normal-form terms (J-norm)  ← 3.328
+
+5.526 · A16 · the world can be completely described by completely general propositions, names attached afterwards ("the world": the actual world, as worded). The first sentence is D12, derived from A17 (5.5262, sentence 2); the kind stays an assertion. Second sentence: A16, plain (X22): every object is singled out by a completely general description, so |O| <= ℵ0. "Singled out" read as both: the description is true of that object only, and "es gibt ein und nur ein x, welches ..." (5.5321) has sense (X42)
+
+5.53 · DEF · R · identity of object by identity of sign; difference by difference of signs (exclusive quantifiers; DONE: Rogers & Wehmeier). RESTRICTED: weak exclusion; strong exclusion would break 5.54 and A11 (Lemma U)  ← 4.0311
+
+5.5301 · THM · identity is not a relation between objects  ← 5.53
+
+5.5303 · THM · saying two things are identical is nonsense; saying one is identical with itself says nothing  ← 5.53
+
+5.533 · THM · the identity sign is not essential to logical notation (DONE: Rogers & Wehmeier)  ← 5.53
+
+5.534 · THM · a = a, a = b.b = c.⊃ a = c, (x).x = x, (Ex).x = a cannot be written in a correct notation  ← 5.53
+
+5.55 · THM · forms of elementary propositions cannot be given a priori: the axioms fix no form and no number of names (models with |O| = 2 and with infinite O; A13 gives |O| >= 2). Route 2 adds only that each occurring form has infinitely many instances  ← 4.128
+
+5.551 · A11 · every question which can be decided at all by logic can be decided without further trouble (1933 English: "off-hand", Lewy; R3). Forces THEOREM 3, a condition on frames: no form full on two infinite filler sets; with 5.5261, 1-place forms do not encode every finite graph; kind 3 restricts further. (The necessary conditions are (a_k\*), (b_k), (d); X27.) For full frames: O finite, or finitely many forms, all 1-place; with A13, O finite
+
+5.553 · THM · no pre-eminent number of relata (= 4.128)  ← 5.55
+
+5.554 · THM · specifying ("Angabe") any special form a priori would be arbitrary  ← 5.55
+
+5.5541 · REM · 5.55's demand for a case: "Es soll sich a priori angeben lassen" (it is supposed to be possible to specify a priori; Ogden: "decide", V1) whether a 27-termed relation sign is needed. 5.5542 asks whether the question can be put; 5.557 answers it (application decides).
+
+5.556 · THM · no hierarchy of forms of elementary propositions; we foresee only what we construct  ← 5.55
+
+5.557 · THM · the application of logic decides which elementary propositions there are ("welche"; Ogden: "what", V1); logic cannot anticipate it. Plain reading; the RESTRICTION is withdrawn. Route 2 anticipates only that each occurring form has infinitely many instances; A11 that the objects and forms are countable  ← 5.55
+
+5.5571 · THM · trying to give elementary propositions a priori yields nonsense  ← 5.557
+
+5.61 · THM · logic fills the world. "This and this there is in the world, that there is not" cannot be said: O is constant across Λ (S1), so no sense excludes an object. We cannot say what we cannot think  ← S1, 4.1272, 3.001
+
+6.113 · THM · logical propositions show their truth "in the symbol alone": [[phi]] = Λ is computed from sign + ρ. Second sentence: non-logical propositions' truth cannot be recognized from them alone. (X41, J-tok): "am Satz allein" read as a type, after "am Symbol allein" (co-plain; LI selects it): the sense alone does not fix the truth value. D6b for compounds  ← 4.466
+
+6.122 · THM · we can do without logical propositions: an adequate notation shows formal properties on inspection. A ground of J-N  ← 6.121, 4.1211
+
+6.1223 · THM · logical truths are "postulated" only as far as we postulate an adequate notation. A ground of J-N  ← 6.122
+
+6.123 · THM · laws of logic obey no further laws; one law of contradiction suffices (not one per type): all senses lie in one algebra P(Λ)  ← 4.4, 3.42
+
+6.124 · UNS · logical propositions present the scaffolding of the world; they presuppose that names have meaning and elementary propositions have sense. Which signs are tautologies depends on the form (e.g., exclusive-quantifier counts show |O|) and so shows it  ← S1, 4.1272
+
+6.125 · THM · all logical propositions can be described at the outset. Holds by A11 in both branches of THEOREM 3, for all kinds of generality  ← 6.1, A11
+
+6.1251 · THM · no surprises in logic  ← 6.125
+
+6.126 · A11 · V2 · whether a proposition belongs to logic "kann man berechnen" (can be calculated) by calculating the logical properties of the symbol (A11). Ogden: "determined by determining", V2. Proof is sign manipulation by mere sign-rules ("Zeichenregeln") without regard to sense
+
+6.1261 · THM · in logic process and result are equivalent  ← 6.126
+
+6.1262 · THM · proof in logic is only a mechanical expedient to recognize complicated tautologies. Presupposes decidability  ← A11
+
+6.1265 · THM · logic can be conceived so that every proposition is its own proof  ← 6.127
+
+6.127 · A11 · all logical propositions are of equal rank; every tautology shows itself to be one (A11, positive half only; the two-sided "whether" comes from 5.551 and 6.126). Not mixed: both sentences are assertions
+
+6.1271 · THM · the number of primitive propositions is arbitrary (one conjunction suffices); self-evidence is no criterion  ← 6.127
+
+6.13 · UNS · logic is not a theory but a reflexion of the world; logic is transcendental  ← 6.124
+
+6.2331 · THM · calculation is not an experiment  ← 6.2321
+
+6.341 · THM · mechanics as a network: the form of description is arbitrary (square, triangular, hexagonal mesh). Formally, alternative generating sets of the sense algebra (3.25)  ← 3.25
+
+6.342 · THM · that the world can be described by a given net asserts nothing; that it can be described more simply by one system says something about the world  ← 6.341
+
+6.343 · DEF · mechanics: constructing all true propositions needed for describing the world according to a single plan
+
+6.3432 · THM · mechanical description is always general (some points, never particular ones)  ← 6.343
+
+6.35 · THM · the network is purely geometrical and a priori; laws treat of the network, not of what it describes (= 3.0321: index structure vs. constraints)  ← 6.341
+
+6.36 · UNS · "there are natural laws" cannot be said; it shows itself  ← 6.35
+
+6.3611 · THM · no "passage of time": only comparisons of processes. Describing one of two mutually exclusive events needs an asymmetry (cf. 2.02331)  ← 2.02331
+
+6.362 · THM · what can be described can happen; what the law of causality is supposed ("soll") to exclude cannot be described  ← 3.02, 6.35
+

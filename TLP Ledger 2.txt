@@ -253,4 +253,22 @@ Source: TLP_X72_MR_ZFC_weak_draft.md, §3.6, §3.7, §5 (this commit); responds 
 - Cost: V = 0 if the weaker readings are admitted. R grows by 1–5 at kind 3, levels 3–4 (5.551, 6.126, 6.127, 6.125, 6.1262). This awaits A's ruling row by row (§5 table); 6.126 may instead switch witness to the English text (Ogden: "determined"). Dependents follow without marks.
 - Open: A's ruling; the strong grade.
 
-(Next author decision: X75. Next independent Y finding: Y22.)
+
+X75 — MR+ adopted and the MR(ZFC, weak) cost computed (2 December 2026)
+Source: TLP_X72_MR_ZFC_weak_draft.md §5 (this commit). The user's decision is at the level of criteria; no case is adjudicated.
+- User's decision: MR+.
+  (1) The record is fixed: no re-reading; readings are re-derived by proof.
+  (2) A recorded reading falsified in every admissible model costs one V; MR never converts V into R.
+  X75 adds three operational clauses, for Y's audit and the user's acceptance:
+  (1a) a reading's content follows its recorded derivation (cites the changed axiom → includes its contribution; does not → cannot assert it);
+  (2a) costs are evaluated in one admissible model M*, chosen to minimize marks, and readings true in M* are kept at no cost (as THM, or as consistent per note 2);
+  (2b) a violation is definite if the reading fails in every admissible model, provisional if it fails in M* and its status elsewhere is open.
+- Computation (M* = Φ ⊔ B): 59 candidates scanned mechanically. 50 cost nothing; among them, 4.1211, 6.113 and 6.122 assert no effectiveness by (1a).
+  6 definite V, kind 3: 5.551, 6.125, 6.126 (level 3); 6.1251, 6.1261, 6.1262 (level 4).
+  3 provisional V, kind 3: 6.127 (level 3); 6.1265, 6.1271 (level 4). They depend on the positive half (c.e. tautologies), which fails in M* by E35 and is open elsewhere.
+  R unchanged (14).
+- Z11 against deletion: the countability clauses (3.42, 4.128, 5.557) hold in M*, so there is no mark difference, and LI+ picks TLP − A11 (X74 stands).
+- MR(ZFC, weak) = TLP − A11 (12 axioms). V = 6 definite + 3 provisional, all kind 3, levels 3–4, all in the 6.12x cone.
+- Open: Y's audit of (1a), (2a), (2b) and of the computation; whether an admissible model with c.e. tautologyhood exists; the strong grade.
+
+(Next author decision: X76. Next independent Y finding: Y22.)

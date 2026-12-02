@@ -251,36 +251,69 @@ Let χ be a minimal alteration that changes p.
 - If Δ(χ) meets B, then either some E-bit flips, which changes a GE, or some marker turns false, which lowers some t_k. Either way χ's completely general truths differ from χ\*'s.
 - Otherwise Δ(χ) lies within Φ's states. There D.3.3 applies verbatim on the subspace with every B-bit true, where D.3 chose χ\* (B.10's procedure). ∎
 
-## 5. MR comparison: deletion against Z11 (X74)
+## 5. MR cost under MR+ (X75; replaces X74's §5)
 
-**The same marks.** Delete A11 and compare TLP′₀ (twelve axioms) with TLP′₁ (twelve axioms plus Z11). Z11 adds nothing that any reading in the concordance uses.
+### 5.1 MR+ (the user's decision, 2 December 2026, at the level of criteria)
 
-- **Finite signs.** These are in the signature: a sign is a C.1 expression, and C.1's atoms have finite arity. That is all note 31's derivation of D20s needs.
-- **Countability.** |O| ≤ ℵ0 follows from A16's cap, because the completely general signs are countable. 4.128's restriction J6 keeps its mark; only its justification shifts from countable names to the countable sign language. 3.42's ℵ0 sentence is a derived remark, not part of 3.42's wording. 4.2211 does not depend on D20s, which remains derivable anyway.
-- **Decidability.** The propositions that cite A11 are the same under both. Neither TLP′₀ nor TLP′₁ supports a decidability reading of them (E35).
+1. **The record is fixed.** MR never re-reads a proposition. Every recorded reading of Appendix E is kept, and is re-derived by proof where its old derivation used the changed axiom.
+2. **A falsified reading counts as a violation.** A recorded reading that fails in every admissible model costs one violation (V) at its kind and level. MR never converts a violation into a restriction.
 
-So the two have the same (V, R). Ties go to fewer axioms (*LI+* 2), so **MR(ZFC, weak) = TLP′₀ = TLP − A11.** Z11 is withdrawn, and the question of its independence lapses.
+To compute with these clauses, X75 adds three operational clauses. They are put to Y and to the user.
 
-**Minimality of TLP′₀.** Appendix B's countermodel for each of the twelve satisfies the other twelve axioms of TLP, so in particular the other eleven of TLP′₀. All twelve are therefore independent.
+- **1a. Content follows the derivation.** A recorded reading asserts what its recorded derivation establishes. If the derivation cites the changed axiom, the reading's content includes that axiom's contribution. If it does not, the reading cannot assert that contribution: a derivation without A11 cannot establish effectiveness. This settles ambiguous tag wording ("computed", "on inspection") without any ruling.
+- **2a. One model.** Costs are evaluated in one admissible model M\*, chosen to minimize marks. A recorded reading true in M\* is kept at no cost: as THM if TLP′ re-derives it, otherwise as consistent with TLP′, which the spanning claim (note 2) permits. A reading false in M\* costs a violation.
+- **2b. Definite or provisional.** A violation is *definite* if the reading fails in every admissible model, and *provisional* if it fails in M\* but its status in other admissible models is open. A better M\*, if one exists, removes the provisional ones.
 
-**The cost.** Deleting A11 leaves five assertions (kind 3) without their decidability readings. Each has a weaker reading that holds in TLP′₀:
+### 5.2 Computation (M\* = Φ ⊔ B of §3; repair TLP′₀ = TLP − A11)
 
-| Proposition | Level | Weaker reading | Mark (A's ruling) |
-|---|---|---|---|
-| 5.551 | 3 | Whatever logic settles, it settles without further ado: from the sign and the frame alone, world-independently. "entscheiden … ohne weiteres"; Ogden: "decided off-hand". | R; or no mark, if "entscheiden" plainly means "settle" |
-| 6.126 | 3 | Belonging to logic is determined by the symbol's logical properties. The English witness reads "can be determined by determining" (Ogden, already marked V2); the German "berechnen" is effective. | Choice of witness: the English text, or R |
-| 6.127 | 3 | Every tautology shows that it is one: its sense, Λ, is fixed by its sign and the frame. | No mark, or R |
-| 6.125 | 3 | A description of all logical truths can be given in advance: truth throughout Λ. It need not be effective. | No mark, or R |
-| 6.1262 | 4 | Proof is a mechanical aid that eases recognizing a tautology wherever a proof exists. | R |
+**Candidates.** 59 concordance entries were scanned mechanically. An entry is a candidate if its reading mentions A11, D20s, decidability, computation, recognition, inspection, countability or notation, or if it depends (←, closed under dependents) on such an entry. The list of candidates is in TLP_X75_candidates.txt; it is reproducible from Appendix E.
 
-The dependents follow their premises without further marks: 6.1251 (← 6.125), 6.1261 (← 6.126), and 6.1265 and 6.1271 (← 6.127). Under the weaker readings these propositions become theorems of TLP′₀, so spanning is preserved.
+**No cost (50).** These entries fall into five groups:
 
-**Tuple.** V = 0 in every case, provided the weaker readings are admitted. R grows by between 1 (only 6.1262) and 5 marks, all of kind 3 at levels 3–4. The exact count waits on A's ruling for each row.
+- *Derived without A11, so by 1a they assert no effectiveness, and they hold:* 4.1211 and 6.113 ("computed from sign + ρ" means determined; ← 4.4, 4.0311 and ← 4.466); 6.122 and 6.1223 ("on inspection"); 5.13, 5.1311 and 5.132; 2.224, 3.05, 3.326, 3.33 (non-effective by record), 3.333, 4.026, 5.5541 and 6.2331.
+- *A11 cited only for countability, which holds in M\*:*
+  - the ℵ0 clause of 3.42;
+  - J6 at 4.128, whose R mark is unchanged;
+  - the countability clause of 5.557.
 
-If A rules a weaker reading inadmissible, that row becomes a violation of kind 3 at its level, and its dependents follow it.
+  Under TLP′₀ these clauses are kept as consistent rather than derived. Z11 would make them derivable, but under MR+ it changes no mark, so the tie with deletion stands and *LI+* picks TLP′₀ (X74).
+- *Restriction reasons citing A11 alongside another sufficient reason:* 5.53 (strong exclusion also breaks 5.54), so its R mark is unchanged.
+- *D20s and its locus:* 4.2211 stands, and D20s is re-derived from C.1, A7 and S3.
+- *All remaining candidates:* their recorded readings hold in M\* by the axioms that remain, or they were caught only by keyword ("mechanics" at 6.341–6.362) or by depending on unaffected entries. These are 2.02331, 4.1272, 5.251, 5.252, 5.441, 5.453, 5.47, 5.47321, 5.526, 5.5301, 5.5303, 5.533, 5.534, 5.55, 5.553, 5.554, 5.556, 5.5571, 5.61, 6.123, 6.124, 6.13, 6.341, 6.342, 6.343, 6.3432, 6.35, 6.36, 6.3611 and 6.362.
+
+**Definite violations (6).** Each reading includes A11's decision content, by its AX tag or its derivation (1a). E34 excludes that content in every admissible model.
+
+| Entry | Kind, level | Reading's A11 content |
+|---|---|---|
+| 5.551 | 3, 3 | AX A11: tautologyhood is decidable |
+| 6.125 | 3, 3 | ← A11: an effective description given in advance |
+| 6.126 | 3, 3 | AX A11, V2: "berechnen" |
+| 6.1251 | 3, 4 | ← 6.125 |
+| 6.1261 | 3, 4 | ← 6.126 |
+| 6.1262 | 3, 4 | ← A11: "presupposes decidability" |
+
+**Provisional violations (3).** Each reading includes A11's positive half, that tautologies can be listed. It fails in M\*, where series-free tautologyhood is not c.e. (E35). Whether some other admissible model has c.e. tautologyhood is open; the obstacle is that A16's descriptions need not be enumerable computably.
+
+| Entry | Kind, level | Reading's content |
+|---|---|---|
+| 6.127 | 3, 3 | AX A11, positive half |
+| 6.1265 | 3, 4 | ← 6.127 |
+| 6.1271 | 3, 4 | ← 6.127 |
+
+### 5.3 Result
+
+MR(ZFC, weak) = TLP − A11, with twelve axioms. Its minimality follows from Appendix B (X74).
+
+The cost against TLP is V = 0 at kinds 1 and 2. At kind 3 (assertions):
+
+- level 3: 3 definite and 1 provisional;
+- level 4: 3 definite and 2 provisional.
+
+R is unchanged at 14. All nine marks lie in the 6.12x cone of A11's sources, and no other proposition is touched. The marks follow from the fixed record, from the proofs (E34 and E35), and from the choice of M\*; no reading was adjudicated.
 
 ## 6. Still open
 
-- A's interpretive ruling on the five rows of §5.
+- Clauses 1a, 2a and 2b of MR+ (§5.1), for Y's audit and the user's acceptance.
+- Whether some admissible model has c.e. tautologyhood: this would lift the three provisional violations.
 - A17 in a full membership frame. Not needed: the sparse frame suffices.
 - The strong grade.
