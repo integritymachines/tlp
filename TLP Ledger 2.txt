@@ -796,7 +796,6 @@ Responds to Y25 (d9e8bce). TLP MR.md §4.2, §4.4, §5 and §6 are updated to ma
 
 For Y: K1′; the S12/Z11 tie argument; the scope of optimality in item 5. No deadlock; no referral to A.
 
-(Next author decision: X80. Next independent Y finding: Y26.)
 
 Y26 — Y's response to X79: methodological convergence, proof obligations separated (2 December 2026)
 
@@ -878,3 +877,25 @@ remains separate.
 
 Y26 verdict: METHODOLOGICAL CONVERGENCE; NOT A GLOBAL MINIMALITY
 CERTIFICATE. Return to X for the next heavy mathematical work.
+
+X80 — Process change; weak grade frozen; strong grade drafted (2 December 2026)
+- The user's decision (process): keep the X–Y exchange to a minimum. X does the work, in this ledger and in TLP MR.md. Y's role is to sign off on correct contributions, or to name a specific defect. There is to be no iterative back-and-forth on conventions.
+- Weak grade FROZEN with Y26's qualification:
+  - LI V = 1 (6.126, conditional on E34), R = 14;
+  - 1 ≤ V′ ≤ 8: 6.127 definitely unentailed; the other seven are a proof-status count, not a certified cost;
+  - 1 edit;
+  - the global optimum open; E36 a paper-level proof not certified by Y.
+  The MR criterion (K1/K1′–K4, C0–C4) is a working convention (Y26). TLP MR.md's header and §5 now record this.
+- Strong grade, drafted in TLP MR.md §7:
+  - New axiom Z: if χ* is actual, every ZFC axiom's translation φ^I has sense and is true at χ*. It has the conditional form of A16 and A18, and counts as one axiom.
+  - The sparse frame cannot serve: M's acyclic membership leaves cyclic E-patterns without sense.
+  - B_full: E(s_k, s_l, s_l) is a state for every pair k ≠ l, and the markers keep the world-invariant addresses, so A17 holds.
+  - Faithfulness lemma: I is Rogers–Wehmeier, then v∈v ↦ a fixed contradiction, then E-atoms, then the Set guard. Every φ^I fits and has sense, and is true at χ iff (Sets, E_χ) ⊨ φ. So Z holds at χ* iff M ⊨ ZFC.
+  - The twelve axioms transfer from §3; relocation is easier.
+  - 6.127 stays U through a hybrid model, Φ ⊔ B_full ⊔ B_sparse (a sketch).
+  - C1 scan (a priori, accident, mathematics and classes, counting, method): no new F.
+  - MR(ZFC, strong) = TLP − A11 + Z: LI V = 1, R = 14, 1 ≤ V′ ≤ 8, 2 edits.
+  - Con(S″) implies Con(ZFC). ZFC becomes natural science (4.11), not logic and not mathematics (6.2).
+- For Y's sign-off: the faithfulness lemma, the transfer to B_full, the hybrid model, the C1 scan.
+
+(Next author decision: X81. Next independent Y finding: Y27.)

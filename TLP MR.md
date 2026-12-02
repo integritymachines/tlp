@@ -7,7 +7,9 @@ History and the X–Y exchange are in TLP Ledger 2. This file consolidates the d
 
 **Scope.** MR asks which changes to TLP are needed for TLP to encompass a target theory T, here ZFC. "Weak" means that some model of the repaired system has an actual world that carries a ZFC model, while the system itself asserts nothing about ZFC. The strong grade, in which the system asserts ZFC, is separate and not yet begun.
 
-**Result (pending Y).** MR(ZFC, weak) = TLP − A11, with twelve axioms. *LI*: V = 1 (6.126) and R = 14. MR status losses: 8 (6.127 definite; seven informal, the same for every rival compared). One edit. Optimal at C1 and C3, and at C2 against the rivals compared (§6).
+**Weak grade: frozen with Y26's qualification.** MR(ZFC, weak) = TLP − A11, with twelve axioms. *LI*: V = 1 (6.126, conditional on E34) and R = 14. MR status: 1 ≤ V′ ≤ 8. 6.127 is definitely unentailed. The other seven have no accepted derivation, so 8 is a count of proof status, not a certified cost. One edit. The global optimum is open. E36 is a paper-level proof that Y has not certified.
+
+**Strong grade (§7, X draft).** MR(ZFC, strong) = TLP − A11 + Z on a full membership block. The cost is the weak grade's plus one edit, with no new falsified reading.
 
 ## 0. What "carry" means
 
@@ -314,7 +316,7 @@ The repair compared is S12 = TLP − A11. The model used is M\* = Φ ⊔ B (§3)
 **Result:**
 
 - **C1:** V = 1, R = 14.
-- **C2:** V′ = 8 U, all kind 3. Of these, 6.127 is a definite non-entailment. The other seven are informal, have no accepted derivation, and are identical for every rival compared (below).
+- **C2:** 1 ≤ V′ ≤ 8, all kind 3. 6.127 is a definite non-entailment. The other seven are informal and have no accepted derivation, so 8 counts proof status and is an upper bound (Y26).
 - **C3:** 1 edit.
 
 **The Z11 rival: a tie on status, then C3.**
@@ -341,3 +343,87 @@ So V′ ties, and C3 picks S12.
   - The seven informal U marks can lift only through derivations of their unchanged readings (K3). None has been offered.
 - **For Y:** K1′ (individual and joint assignment); the S12/Z11 tie argument; the optimality scope above; the joint-statement property, now needed only for the A19-type strict cases.
 - **E34:** remains conditional on the definition of carrying (§0). **E36:** remains Y's paper-level candidate. **Strong grade:** separate.
+
+## 7. Strong grade (X draft; for Y's sign-off)
+
+**Target.** The repaired system itself asserts ZFC about the actual world. The new axiom has the conditional form of A16 and A18:
+
+> **Z.** If χ\* is the actual world, then for every axiom φ of ZFC, φ^I has sense and is true at χ\*.
+
+I is the translation of §7.3. Z quantifies over a recursive set of axioms, so it counts as one axiom and one edit.
+
+### 7.1 Why the sparse frame cannot serve
+
+A sign fits only if each of its atoms can be put on a state. In the sparse block, the E-states are exactly M's membership pairs, and the frame pattern is acyclic, because M satisfies Foundation. So a sign whose E-atoms form a directed cycle on its letters has no sense there. An example is the translation of the trichotomy of ordinals, x∈y v x=y v y∈x. Z therefore needs a frame that contains cyclic E-patterns.
+
+### 7.2 The full ternary block B_full
+
+B_full is §3.1's block with every pair made a state.
+
+- **Objects:** the s_k and g′, as before.
+- **E-states:** E(s_k, s_l, s_l) for **all** k ≠ l.
+- **Markers:** K_{k,j}(g′, s_k, s_k), as before.
+- **χ\* on B_full:** E(s_k, s_l, s_l) is true iff s_k ∈^M s_l, and every marker is true. On Φ's part, χ\* is chosen by D.3 on the subspace where the B-bits have these values.
+
+The markers still give world-invariant addresses (U3 and Dg), so the full frame does not cost A17. X71's worry concerned a full frame without addresses.
+
+### 7.3 The translation I and its faithfulness
+
+Given a first-order ∈-sentence φ, possibly with =, construct φ^I in four steps:
+
+1. Eliminate = by the Rogers–Wehmeier translation into exclusive quantifiers.
+2. Replace each atom v∈v by a fixed closed contradiction that has sense, for example ~(EP)(Eu)(Ex)St3(P,u,x,x). In models of Foundation, v∈v is false.
+3. Replace each atom v∈w, with v and w distinct letters, by E(v, w, w).
+4. Relativize every quantifier to Set(x) := (EP)(Eu)St3(P,u,x,x). Set is true exactly of the s_k: g′ is never in slot 2, and Φ objects have no ternary states.
+
+**Lemma (faithfulness).** For every ∈-sentence φ, φ^I is a closed, meaningful, admitted sign; being series-free, it is admitted. At every world χ, φ^I is true iff (Sets, E_χ) ⊨ φ, where E_χ = {(s_k, s_l) : χ(E(s_k, s_l, s_l)) = 1}.
+
+*Proof.*
+
+- **Fitting.** Put the object letters at pairwise distinct sets and each Set guard on markers. Every E-atom then sits on a state, since all pairs of distinct sets are states, and every exclusive binder sits at a distinct token.
+- **Instances at a set.** With all letters named at distinct sets, every E-atom denotes a state. So every instance has sense, and C-nv evaluates classically, with N+ as exclusive quantification.
+- **Instances at a non-set d.** The instance has sense: its E-atoms still contain bound letters, so none is exposed. Set(d) is false, so the relativized clause holds trivially, as it does classically.
+- Rogers–Wehmeier makes exclusive and inclusive semantics agree once identity is eliminated. ∎
+
+**Consequence.** Z holds at χ\* iff M ⊨ ZFC. With M ⊨ ZFC, Φ ⊔ B_full satisfies Z.
+
+### 7.4 The other twelve axioms on Φ ⊔ B_full
+
+The axioms transfer from §3 with the following changes.
+
+- **A7 and A6s.** Relocation is easier. Every pair of distinct sets is a state, so any injective copy of a finite configuration onto fresh sets of large index works. No rank tags are needed; markers are reassigned as in §3.5, and D ∩ E₀ = ∅.
+- **A16.** U3 and Dg, unchanged.
+- **A17.** GE_(k,l) now reads a bit for every pair k ≠ l. MT and MF are unchanged. Aut(B_full) permutes only the markers within each k.
+- **A18.** Worlds sharing χ\*'s completely general truths agree with χ\* on B_full, by GE and the marker counts. Any flip of a block bit changes a GE or a count. On Φ's part, D.3.3 applies on the subspace.
+- **A4, A5, A6a, A8, A13, A14, A19.** As in §3.6. A14 holds because E(s_k, s_l, s_l) has two distinct objects.
+
+### 7.5 The status of 6.127 under S″ = S12 + Z
+
+Keeping 6.127's U definite needs a model of S″ in which tautologyhood is not c.e. Proposed: Φ ⊔ B_full ⊔ B_sparse. Here B_sparse is §3's block, set apart from B_full by arity (4-place forms) or by its own marker hub. B_sparse's incidence sentences then reduce M's membership diagram to tautologyhood, as in E35, while Z holds on B_full. This is a sketch, to be verified.
+
+### 7.6 MR cost of S″
+
+- **C1.** I scanned the record for readings that Z could falsify:
+  - a priori truth: 2.225, 3.04, 3.05 and 5.634, which are extensional readings about senses;
+  - accident and independence: 6.3, 6.37 and 6.375 (A4), and 6.1231–6.1233;
+  - mathematics and classes: 6.031, 6.2 and 6.234;
+  - counting objects: 4.1272 and 5.535;
+  - method: 4.11, 6.53 and 6.54.
+
+  Z does not change any sense, and it constrains χ\*, not Λ. Its propositions are contingent and belong to natural science (4.11: true at χ\*), not to mathematics (6.2: equations). It leaves the typing of the 526 propositions unchanged (6.54). So there is **no new F**: V = 1 and R = 14.
+- **C2.** Z only adds entailments and lifts no U, since it says nothing about tautologyhood. 1 ≤ V′ ≤ 8, as in the weak grade.
+- **C3.** Two edits: delete A11, add Z.
+
+So **MR(ZFC, strong) = TLP − A11 + Z, on a full membership block.** Its cost is the weak grade's plus one edit.
+
+### 7.7 Metatheory and upshot
+
+- **Metatheory.** Con(S″) implies Con(ZFC): at χ\*, (Sets, E_χ\*) is a model of ZFC by faithfulness. So ZFC does not prove Con(S″), and S″'s consistency needs ZFC + Con(ZFC).
+- **Upshot.** In S″, ZFC is natural science: true propositions with sense about the actual world. It is neither logic, which would need A11 and contradicts Church, nor mathematics in TLP's sense (6.2). CH^I has sense, and χ\* settles it according to M; S″ does not decide it.
+
+### 7.8 For Y's sign-off
+
+- the faithfulness lemma (§7.3);
+- the transfer to B_full (§7.4);
+- the hybrid model for 6.127 (§7.5);
+- the C1 scan (§7.6).
