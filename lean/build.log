@@ -1,0 +1,1073 @@
+warning: could not check for elan self-update: failed to fetch https://github.com/leanprover/elan/releases/latest: HTTP status 403
+info: downloading https://releases.lean-lang.org/lean4/v4.33.0/lean-4.33.0-linux.tar.zst
+info: installing /root/.elan/toolchains/leanprover--lean4---v4.33.0
+Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+info: tlp_baseline: no previous manifest, creating one from scratch
+info: leanprover-community/mathlib: cloning https://github.com/leanprover-community/mathlib4
+info: leanprover-community/mathlib: checking out revision 'db584cd6d46c92f209a44c0f1c829460d327499d'
+info: toolchain not updated; already up-to-date
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'b7eb3304aeae834b12dda98993a37f6a41f6f0bb'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '5f4d51b81cbd3f6b32b156bfad9056621a040404'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '16f02aa7642864af59f1ff0e384a015994db9118'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '4be2e3d5087eeb272cf5a8853b8f9dd025ef5957'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '3448c0bcc5ce01b2d1546e483ec3620e32df3d0e'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '92c15be17b7caf78c2ad767ec40f89052d908d81'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '4488d40d070b9700d4d5a6aa342f0d40c31b2a2d'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '6130a47896ce867c6a4a55373441e59e565bad0f'
+info: mathlib: running post-update hooks
+✔ [2/11] Built Cache.Cli (260ms)
+✔ [5/12] Built Cache.Lean (348ms)
+✔ [7/27] Built Cache.Infra (358ms)
+✔ [8/27] Built Batteries.Tactic.OpenPrivate (747ms)
+✔ [9/27] Built Cache.Cli:c.o (97ms)
+✔ [10/27] Built Cache.Lean:c.o (127ms)
+✔ [11/27] Built Cache.Infra:c.o (160ms)
+✔ [12/27] Built Batteries.Tactic.OpenPrivate:c.o (1.1s)
+✔ [13/27] Built Cache.IO (1.3s)
+✔ [14/27] Built Cache.Hashing (700ms)
+✔ [15/27] Built Cache.Hashing:c.o (381ms)
+✔ [16/27] Built Cache.IO:c.o (1.5s)
+✔ [17/27] Built Cache.Requests (1.7s)
+✔ [18/27] Built Cache.Marker (506ms)
+✔ [19/27] Built Cache.Marker:c.o (94ms)
+✔ [20/27] Built Cache.Query (531ms)
+✔ [21/27] Built Cache.Query:c.o (240ms)
+✔ [22/27] Built Cache.Warning (527ms)
+✔ [23/27] Built Cache.Warning:c.o (204ms)
+✔ [24/27] Built Cache.Requests:c.o (2.3s)
+✔ [25/27] Built Cache.Main (907ms)
+✔ [26/27] Built Cache.Main:c.o (920ms)
+✔ [27/27] Built cache:exe (961ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 8690 file(s) from leanprover-community/mathlib4 cache at https://lakecache.blob.core.windows.net/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/8690 = 0%, 54 KB/s], Decompressed: 0[KDownloaded: 43 file(s) [attempted 43/8690 = 0%, 44 KB/s], Decompressed: 3[KDownloaded: 106 file(s) [attempted 106/8690 = 1%, 711 KB/s], Decompressed: 21[KDownloaded: 181 file(s) [attempted 181/8690 = 2%, 1354 KB/s], Decompressed: 21[KDownloaded: 252 file(s) [attempted 252/8690 = 2%, 788 KB/s], Decompressed: 60[KDownloaded: 325 file(s) [attempted 325/8690 = 3%, 1686 KB/s], Decompressed: 60[KDownloaded: 407 file(s) [attempted 407/8690 = 4%, 346 KB/s], Decompressed: 60[KDownloaded: 484 file(s) [attempted 484/8690 = 5%, 228 KB/s], Decompressed: 60[KDownloaded: 562 file(s) [attempted 562/8690 = 6%, 250 KB/s], Decompressed: 60[KDownloaded: 641 file(s) [attempted 641/8690 = 7%, 1223 KB/s], Decompressed: 60[KDownloaded: 721 file(s) [attempted 721/8690 = 8%, 553 KB/s], Decompressed: 60[KDownloaded: 803 file(s) [attempted 803/8690 = 9%, 607 KB/s], Decompressed: 60[KDownloaded: 881 file(s) [attempted 881/8690 = 10%, 209 KB/s], Decompressed: 203[KDownloaded: 968 file(s) [attempted 968/8690 = 11%, 345 KB/s], Decompressed: 203[KDownloaded: 1047 file(s) [attempted 1047/8690 = 12%, 1775 KB/s], Decompressed: 203[KDownloaded: 1129 file(s) [attempted 1129/8690 = 12%, 362 KB/s], Decompressed: 203[KDownloaded: 1211 file(s) [attempted 1211/8690 = 13%, 226 KB/s], Decompressed: 203[KDownloaded: 1293 file(s) [attempted 1293/8690 = 14%, 2098 KB/s], Decompressed: 203[KDownloaded: 1375 file(s) [attempted 1375/8690 = 15%, 287 KB/s], Decompressed: 203[KDownloaded: 1457 file(s) [attempted 1457/8690 = 16%, 228 KB/s], Decompressed: 203[KDownloaded: 1539 file(s) [attempted 1539/8690 = 17%, 343 KB/s], Decompressed: 203[KDownloaded: 1624 file(s) [attempted 1624/8690 = 18%, 950 KB/s], Decompressed: 203[KDownloaded: 1701 file(s) [attempted 1701/8690 = 19%, 3301 KB/s], Decompressed: 203[KDownloaded: 1771 file(s) [attempted 1771/8690 = 20%, 760 KB/s], Decompressed: 203[KDownloaded: 1844 file(s) [attempted 1844/8690 = 21%, 74 KB/s], Decompressed: 203[KDownloaded: 1921 file(s) [attempted 1921/8690 = 22%, 471 KB/s], Decompressed: 203[KDownloaded: 1996 file(s) [attempted 1996/8690 = 22%, 846 KB/s], Decompressed: 203[KDownloaded: 2078 file(s) [attempted 2078/8690 = 23%, 621 KB/s], Decompressed: 203[KDownloaded: 2160 file(s) [attempted 2160/8690 = 24%, 2250 KB/s], Decompressed: 203[KDownloaded: 2242 file(s) [attempted 2242/8690 = 25%, 202 KB/s], Decompressed: 203[KDownloaded: 2320 file(s) [attempted 2320/8690 = 26%, 752 KB/s], Decompressed: 203[KDownloaded: 2399 file(s) [attempted 2399/8690 = 27%, 453 KB/s], Decompressed: 203[KDownloaded: 2474 file(s) [attempted 2474/8690 = 28%, 967 KB/s], Decompressed: 203[KDownloaded: 2552 file(s) [attempted 2552/8690 = 29%, 332 KB/s], Decompressed: 203[KDownloaded: 2641 file(s) [attempted 2641/8690 = 30%, 2128 KB/s], Decompressed: 203[KDownloaded: 2718 file(s) [attempted 2718/8690 = 31%, 3009 KB/s], Decompressed: 203[KDownloaded: 2800 file(s) [attempted 2800/8690 = 32%, 626 KB/s], Decompressed: 203[KDownloaded: 2877 file(s) [attempted 2877/8690 = 33%, 1341 KB/s], Decompressed: 203[KDownloaded: 2952 file(s) [attempted 2952/8690 = 33%, 1437 KB/s], Decompressed: 203[KDownloaded: 3027 file(s) [attempted 3027/8690 = 34%, 233 KB/s], Decompressed: 203[KDownloaded: 3109 file(s) [attempted 3109/8690 = 35%, 2503 KB/s], Decompressed: 203[KDownloaded: 3191 file(s) [attempted 3191/8690 = 36%, 437 KB/s], Decompressed: 203[KDownloaded: 3271 file(s) [attempted 3271/8690 = 37%, 500 KB/s], Decompressed: 203[KDownloaded: 3353 file(s) [attempted 3353/8690 = 38%, 438 KB/s], Decompressed: 203[KDownloaded: 3396 file(s) [attempted 3396/8690 = 39%, 106 KB/s], Decompressed: 864[KDownloaded: 3477 file(s) [attempted 3477/8690 = 40%, 245 KB/s], Decompressed: 864[KDownloaded: 3566 file(s) [attempted 3566/8690 = 41%, 1151 KB/s], Decompressed: 864[KDownloaded: 3646 file(s) [attempted 3646/8690 = 41%, 761 KB/s], Decompressed: 864[KDownloaded: 3728 file(s) [attempted 3728/8690 = 42%, 300 KB/s], Decompressed: 864[KDownloaded: 3805 file(s) [attempted 3805/8690 = 43%, 213 KB/s], Decompressed: 864[KDownloaded: 3885 file(s) [attempted 3885/8690 = 44%, 263 KB/s], Decompressed: 864[KDownloaded: 3972 file(s) [attempted 3972/8690 = 45%, 215 KB/s], Decompressed: 864[KDownloaded: 4054 file(s) [attempted 4054/8690 = 46%, 50 KB/s], Decompressed: 864[KDownloaded: 4133 file(s) [attempted 4133/8690 = 47%, 79 KB/s], Decompressed: 864[KDownloaded: 4211 file(s) [attempted 4211/8690 = 48%, 175 KB/s], Decompressed: 864[KDownloaded: 4269 file(s) [attempted 4269/8690 = 49%, 502 KB/s], Decompressed: 864[KDownloaded: 4354 file(s) [attempted 4354/8690 = 50%, 721 KB/s], Decompressed: 864[KDownloaded: 4452 file(s) [attempted 4452/8690 = 51%, 1184 KB/s], Decompressed: 864[KDownloaded: 4532 file(s) [attempted 4532/8690 = 52%, 283 KB/s], Decompressed: 864[KDownloaded: 4614 file(s) [attempted 4614/8690 = 53%, 492 KB/s], Decompressed: 864[KDownloaded: 4693 file(s) [attempted 4693/8690 = 54%, 159 KB/s], Decompressed: 864[KDownloaded: 4775 file(s) [attempted 4775/8690 = 54%, 860 KB/s], Decompressed: 864[KDownloaded: 4855 file(s) [attempted 4855/8690 = 55%, 931 KB/s], Decompressed: 864[KDownloaded: 4916 file(s) [attempted 4916/8690 = 56%, 1482 KB/s], Decompressed: 864[KDownloaded: 5000 file(s) [attempted 5000/8690 = 57%, 235 KB/s], Decompressed: 864[KDownloaded: 5085 file(s) [attempted 5085/8690 = 58%, 858 KB/s], Decompressed: 864[KDownloaded: 5164 file(s) [attempted 5164/8690 = 59%, 338 KB/s], Decompressed: 864[KDownloaded: 5244 file(s) [attempted 5244/8690 = 60%, 2043 KB/s], Decompressed: 864[KDownloaded: 5324 file(s) [attempted 5324/8690 = 61%, 638 KB/s], Decompressed: 864[KDownloaded: 5401 file(s) [attempted 5401/8690 = 62%, 94 KB/s], Decompressed: 864[KDownloaded: 5478 file(s) [attempted 5478/8690 = 63%, 3882 KB/s], Decompressed: 864[KDownloaded: 5560 file(s) [attempted 5560/8690 = 63%, 783 KB/s], Decompressed: 864[KDownloaded: 5642 file(s) [attempted 5642/8690 = 64%, 1156 KB/s], Decompressed: 864[KDownloaded: 5722 file(s) [attempted 5722/8690 = 65%, 905 KB/s], Decompressed: 864[KDownloaded: 5795 file(s) [attempted 5795/8690 = 66%, 306 KB/s], Decompressed: 864[KDownloaded: 5879 file(s) [attempted 5879/8690 = 67%, 409 KB/s], Decompressed: 864[KDownloaded: 5956 file(s) [attempted 5956/8690 = 68%, 310 KB/s], Decompressed: 864[KDownloaded: 6027 file(s) [attempted 6027/8690 = 69%, 686 KB/s], Decompressed: 864[KDownloaded: 6099 file(s) [attempted 6099/8690 = 70%, 235 KB/s], Decompressed: 864[KDownloaded: 6179 file(s) [attempted 6179/8690 = 71%, 350 KB/s], Decompressed: 864[KDownloaded: 6261 file(s) [attempted 6261/8690 = 72%, 344 KB/s], Decompressed: 864[KDownloaded: 6336 file(s) [attempted 6336/8690 = 72%, 1457 KB/s], Decompressed: 864[KDownloaded: 6416 file(s) [attempted 6416/8690 = 73%, 246 KB/s], Decompressed: 864[KDownloaded: 6477 file(s) [attempted 6477/8690 = 74%, 1136 KB/s], Decompressed: 864[KDownloaded: 6563 file(s) [attempted 6563/8690 = 75%, 945 KB/s], Decompressed: 864[KDownloaded: 6648 file(s) [attempted 6648/8690 = 76%, 291 KB/s], Decompressed: 864[KDownloaded: 6727 file(s) [attempted 6727/8690 = 77%, 724 KB/s], Decompressed: 864[KDownloaded: 6808 file(s) [attempted 6808/8690 = 78%, 1000 KB/s], Decompressed: 864[KDownloaded: 6889 file(s) [attempted 6889/8690 = 79%, 1735 KB/s], Decompressed: 864[KDownloaded: 6962 file(s) [attempted 6962/8690 = 80%, 656 KB/s], Decompressed: 864[KDownloaded: 7048 file(s) [attempted 7048/8690 = 81%, 509 KB/s], Decompressed: 864[KDownloaded: 7127 file(s) [attempted 7127/8690 = 82%, 644 KB/s], Decompressed: 864[KDownloaded: 7203 file(s) [attempted 7203/8690 = 82%, 218 KB/s], Decompressed: 864[KDownloaded: 7250 file(s) [attempted 7250/8690 = 83%, 378 KB/s], Decompressed: 864[KDownloaded: 7327 file(s) [attempted 7327/8690 = 84%, 3471 KB/s], Decompressed: 864[KDownloaded: 7379 file(s) [attempted 7379/8690 = 84%, 93 KB/s], Decompressed: 864[KDownloaded: 7444 file(s) [attempted 7444/8690 = 85%, 3254 KB/s], Decompressed: 864[KDownloaded: 7503 file(s) [attempted 7503/8690 = 86%, 591 KB/s], Decompressed: 864[KDownloaded: 7601 file(s) [attempted 7601/8690 = 87%, 894 KB/s], Decompressed: 864[KDownloaded: 7695 file(s) [attempted 7695/8690 = 88%, 1368 KB/s], Decompressed: 864[KDownloaded: 7770 file(s) [attempted 7770/8690 = 89%, 238 KB/s], Decompressed: 864[KDownloaded: 7859 file(s) [attempted 7859/8690 = 90%, 87 KB/s], Decompressed: 864[KDownloaded: 7939 file(s) [attempted 7939/8690 = 91%, 221 KB/s], Decompressed: 864[KDownloaded: 8019 file(s) [attempted 8019/8690 = 92%, 170 KB/s], Decompressed: 864[KDownloaded: 8091 file(s) [attempted 8091/8690 = 93%, 1049 KB/s], Decompressed: 864[KDownloaded: 8166 file(s) [attempted 8166/8690 = 93%, 1052 KB/s], Decompressed: 864[KDownloaded: 8244 file(s) [attempted 8244/8690 = 94%, 999 KB/s], Decompressed: 864[KDownloaded: 8328 file(s) [attempted 8328/8690 = 95%, 271 KB/s], Decompressed: 864[KDownloaded: 8401 file(s) [attempted 8401/8690 = 96%, 108 KB/s], Decompressed: 864[KDownloaded: 8478 file(s) [attempted 8478/8690 = 97%, 179 KB/s], Decompressed: 864[KDownloaded: 8558 file(s) [attempted 8558/8690 = 98%, 261 KB/s], Decompressed: 864[KDownloaded: 8628 file(s) [attempted 8628/8690 = 99%, 531 KB/s], Decompressed: 864[KDownloaded: 8689 file(s) [attempted 8689/8690 = 99%, 798 KB/s], Decompressed: 864[KDownloaded: 8690 file(s) [attempted 8690/8690 = 100%, 798 KB/s], Decompressed: 864[K
+Decompressed 8690 file(s)
+Already decompressed 8690 file(s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8690 file(s)
+CACHE_OK
+✖ [8706/8707] Building TLP (31s)
+trace: .> LEAN_PATH=/home/claude/leanbuild/.lake/packages/Cli/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/batteries/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/Qq/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/aesop/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/importGraph/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/plausible/.lake/build/lib/lean:/home/claude/leanbuild/.lake/packages/mathlib/.lake/build/lib/lean:/home/claude/leanbuild/.lake/build/lib/lean /root/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean /home/claude/leanbuild/TLP.lean -o /home/claude/leanbuild/.lake/build/lib/lean/TLP.olean -i /home/claude/leanbuild/.lake/build/lib/lean/TLP.ilean -c /home/claude/leanbuild/.lake/build/ir/TLP.c --setup /home/claude/leanbuild/.lake/build/ir/TLP.setup.json --json
+error: TLP.lean:110:47: Dependent elimination failed: Failed to solve equation
+  F.5 b = F.5 a
+error: TLP.lean:111:68: Dependent elimination failed: Failed to solve equation
+  F.5 b = F.5 a
+error: TLP.lean:165:12: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (emb.mapSlot (M.formOf d₂)).symm (⋯ ▸ h₁ ▸ p)
+in the target expression
+  (fun q => Option.map (⇑emb.mapObj) (M.κ d₁ ((emb.mapSlot (M.formOf d₁)).symm q))) (h₁ ▸ p) =
+    (fun q => Option.map (⇑emb.mapObj) (M.κ d₂ ((emb.mapSlot (M.formOf d₂)).symm q))) (⋯ ▸ h₁ ▸ p)
+
+M : Frame
+F : Frame
+emb : M.Emb F
+d₁ d₂ : M.State
+hForm : M.formOf d₁ = M.formOf d₂
+hκ : ∀ (p : M.Slot (M.formOf d₁)), M.κ d₁ p = M.κ d₂ (hForm ▸ p)
+h₁ : F.formOf (emb.mapState d₁) = emb.mapForm (M.formOf d₁)
+hk₁ :
+  ∀ (p : F.Slot (F.formOf (emb.mapState d₁))),
+    F.κ (emb.mapState d₁) p = (fun q => Option.map (⇑emb.mapObj) (M.κ d₁ ((emb.mapSlot (M.formOf d₁)).symm q))) (h₁ ▸ p)
+h₂ : F.formOf (emb.mapState d₂) = emb.mapForm (M.formOf d₂)
+hk₂ :
+  ∀ (p : F.Slot (F.formOf (emb.mapState d₂))),
+    F.κ (emb.mapState d₂) p = (fun q => Option.map (⇑emb.mapObj) (M.κ d₂ ((emb.mapSlot (M.formOf d₂)).symm q))) (h₂ ▸ p)
+hF : F.formOf (emb.mapState d₁) = F.formOf (emb.mapState d₂)
+p : F.Slot (F.formOf (emb.mapState d₁))
+hArg : h₂ ▸ hF ▸ p = ⋯ ▸ h₁ ▸ p
+⊢ (fun q => Option.map (⇑emb.mapObj) (M.κ d₁ ((emb.mapSlot (M.formOf d₁)).symm q))) (h₁ ▸ p) =
+    (fun q => Option.map (⇑emb.mapObj) (M.κ d₂ ((emb.mapSlot (M.formOf d₂)).symm q))) (⋯ ▸ h₁ ▸ p)
+warning: TLP.lean:173:35: Variable name `o` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _o
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: TLP.lean:180:43: Tactic `generalize` failed: result is not type correct
+  ∀ (x : Option F.Obj),
+    F.κ a ((Equiv.refl (F.Slot (F.formOf a))) p) = mapOptionMem x ⋯ fun x => ↑((Equiv.refl ↑(F.objsOf a)) x)
+
+F : Frame
+a : F.State
+p : F.Slot (F.formOf a)
+⊢ F.κ a ((Equiv.refl (F.Slot (F.formOf a))) p) = mapOptionMem (F.κ a p) ⋯ fun x => ↑((Equiv.refl ↑(F.objsOf a)) x)
+error: TLP.lean:191:10: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => F₂.κ b q = mapOptionMem _a ⋯ fun x => ↑(eO x)
+Error: Application type mismatch: The argument
+  _proof_1 F₁ a (eS.symm q)
+has type
+  ∀ (o : F₁.Obj), F₁.κ a (eS.symm q) = some o → ∃ p, F₁.κ a p = some o
+but is expected to have type
+  ∀ (a_1 : F₁.Obj), _a = some a_1 → a_1 ∈ F₁.objsOf a
+in the application
+  mapOptionMem _a ⋯
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+case none
+F₁ F₂ : Frame
+a : F₁.State
+b : F₂.State
+eS : F₁.Slot (F₁.formOf a) ≃ F₂.Slot (F₂.formOf b)
+eO : ↑(F₁.objsOf a) ≃ ↑(F₂.objsOf b)
+hk : ∀ (p : F₁.Slot (F₁.formOf a)), F₂.κ b (eS p) = mapOptionMem (F₁.κ a p) ⋯ fun x => ↑(eO x)
+q : F₂.Slot (F₂.formOf b)
+hp : F₂.κ b q = mapOptionMem (F₁.κ a (eS.symm q)) ⋯ fun x => ↑(eO x)
+ha : F₁.κ a (eS.symm q) = none
+⊢ none = mapOptionMem (F₂.κ b q) ⋯ fun x => ↑(eO.symm x)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    _proof_1 F₁ a (eS.symm q)
+  has type
+    ∀ (o : F₁.Obj), F₁.κ a (eS.symm q) = some o → ∃ p, F₁.κ a p = some o
+  but is expected to have type
+    ∀ (a_1 : F₁.Obj), F₁.κ a (eS.symm q) = some a_1 → a_1 ∈ F₁.objsOf a
+  in the application
+    mapOptionMem (F₁.κ a (eS.symm q)) ⋯
+error: TLP.lean:193:10: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => F₂.κ b q = mapOptionMem _a ⋯ fun x => ↑(eO x)
+Error: Application type mismatch: The argument
+  _proof_1 F₁ a (eS.symm q)
+has type
+  ∀ (o : F₁.Obj), F₁.κ a (eS.symm q) = some o → ∃ p, F₁.κ a p = some o
+but is expected to have type
+  ∀ (a_1 : F₁.Obj), _a = some a_1 → a_1 ∈ F₁.objsOf a
+in the application
+  mapOptionMem _a ⋯
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+case some
+F₁ F₂ : Frame
+a : F₁.State
+b : F₂.State
+eS : F₁.Slot (F₁.formOf a) ≃ F₂.Slot (F₂.formOf b)
+eO : ↑(F₁.objsOf a) ≃ ↑(F₂.objsOf b)
+hk : ∀ (p : F₁.Slot (F₁.formOf a)), F₂.κ b (eS p) = mapOptionMem (F₁.κ a p) ⋯ fun x => ↑(eO x)
+q : F₂.Slot (F₂.formOf b)
+hp : F₂.κ b q = mapOptionMem (F₁.κ a (eS.symm q)) ⋯ fun x => ↑(eO x)
+o : F₁.Obj
+ha : F₁.κ a (eS.symm q) = some o
+⊢ some o = mapOptionMem (F₂.κ b q) ⋯ fun x => ↑(eO.symm x)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    _proof_1 F₁ a (eS.symm q)
+  has type
+    ∀ (o : F₁.Obj), F₁.κ a (eS.symm q) = some o → ∃ p, F₁.κ a p = some o
+  but is expected to have type
+    ∀ (a_1 : F₁.Obj), F₁.κ a (eS.symm q) = some a_1 → a_1 ∈ F₁.objsOf a
+  in the application
+    mapOptionMem (F₁.κ a (eS.symm q)) ⋯
+error: TLP.lean:210:2: Tactic `generalize` failed: result is not type correct
+  ∀ (x : Option F₁.Obj),
+    (mapOptionMem (F₂.κ b (eS₁ p)) ⋯ fun x => ↑(eO₂ x)) = mapOptionMem x ⋯ fun x => ↑((eO₁.trans eO₂) x)
+
+F₁ F₂ F₃ : Frame
+a : F₁.State
+b : F₂.State
+c : F₃.State
+eS₁ : F₁.Slot (F₁.formOf a) ≃ F₂.Slot (F₂.formOf b)
+eO₁ : ↑(F₁.objsOf a) ≃ ↑(F₂.objsOf b)
+hk₁ : ∀ (p : F₁.Slot (F₁.formOf a)), F₂.κ b (eS₁ p) = mapOptionMem (F₁.κ a p) ⋯ fun x => ↑(eO₁ x)
+eS₂ : F₂.Slot (F₂.formOf b) ≃ F₃.Slot (F₃.formOf c)
+eO₂ : ↑(F₂.objsOf b) ≃ ↑(F₃.objsOf c)
+hk₂ : ∀ (p : F₂.Slot (F₂.formOf b)), F₃.κ c (eS₂ p) = mapOptionMem (F₂.κ b p) ⋯ fun x => ↑(eO₂ x)
+p : F₁.Slot (F₁.formOf a)
+hb : F₂.κ b (eS₁ p) = mapOptionMem (F₁.κ a p) ⋯ fun x => ↑(eO₁ x)
+⊢ (mapOptionMem (F₂.κ b (eS₁ p)) ⋯ fun x => ↑(eO₂ x)) = mapOptionMem (F₁.κ a p) ⋯ fun x => ↑((eO₁.trans eO₂) x)
+error: TLP.lean:225:40: Tactic `rewrite` failed: motive is not type correct:
+  fun _a => mapOptionMem _a pf✝ φ = some (φ x)
+Error: Application type mismatch: The argument
+  pf✝
+has type
+  ∀ (a_1 : F₁.Obj), F₁.κ a p = some a_1 → a_1 ∈ F₁.objsOf a
+but is expected to have type
+  ∀ (a_1 : F₁.Obj), _a = some a_1 → a_1 ∈ F₁.objsOf a
+in the application
+  mapOptionMem _a pf✝
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+F₁ F₂ : Frame
+a : F₁.State
+b : F₂.State
+eS : F₁.Slot (F₁.formOf a) ≃ F₂.Slot (F₂.formOf b)
+φ : ↑(F₁.objsOf a) → F₂.Obj
+hφ : Function.Injective φ
+hκ : ∀ (p : F₁.Slot (F₁.formOf a)), F₂.κ b (eS p) = mapOptionMem (F₁.κ a p) ⋯ φ
+x : ↑(F₁.objsOf a)
+p : F₁.Slot (F₁.formOf a)
+hp : F₁.κ a p = some ↑x
+pf✝ : ∀ (a_1 : F₁.Obj), F₁.κ a p = some a_1 → a_1 ∈ F₁.objsOf a
+⊢ mapOptionMem (F₁.κ a p) pf✝ φ = some (φ x)
+warning: TLP.lean:241:44: Variable name `o` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _o
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TLP.lean:268:34: Variable name `o` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _o
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: TLP.lean:302:54: Application type mismatch: The argument
+  P.ρ_inj hxy
+has type
+  ⟨↑x, ⋯⟩ = ⟨↑y, ⋯⟩
+but is expected to have type
+  x = y
+in the application
+  congrArg Subtype.val (P.ρ_inj hxy)
+error: TLP.lean:307:2: Tactic `generalize` failed: result is not type correct
+  ∀ (x : Option M.Obj), mapOptionMem x ⋯ P.ρ = mapOptionMem x ⋯ fun x => P.ρ ⟨↑x, ⋯⟩
+
+M F : Frame
+P : Picture M F
+d : ↥P.D
+f : ↑(M.tokForms P.D) := ⟨M.formOf ↑d, ⋯⟩
+hForm : F.formOf (P.r d) = P.τForm ⟨M.formOf ↑d, ⋯⟩
+hκ : ∀ (p : F.Slot (F.formOf (P.r d))), F.κ (P.r d) p = Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d (hForm ▸ p)
+p : F.Slot (F.formOf (P.r d))
+⊢ mapOptionMem (M.κ (↑d) ((P.τSlot ⟨M.formOf ↑d, ⋯⟩).symm (hForm ▸ p))) ⋯ P.ρ =
+    mapOptionMem (M.κ (↑d) ((P.τSlot f).symm (hForm ▸ p))) ⋯ fun x => P.ρ ⟨↑x, ⋯⟩
+error: TLP.lean:335:2: unexpected token 'Π'; expected command
+error: TLP.lean:346:18: unexpected token 'Π'; expected ','
+error: TLP.lean:348:29: unexpected identifier; expected command
+error: TLP.lean:395:35: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:396:20: Tactic `rcases` failed: `x✝ : ?m.5` is not an inductive datatype
+error: TLP.lean:400:35: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:402:36: Tactic `rcases` failed: `x✝ : ?m.6` is not an inductive datatype
+error: TLP.lean:412:35: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:414:22: Tactic `rcases` failed: `x✝ : ?m.9` is not an inductive datatype
+error: TLP.lean:418:10: unexpected token 'Π'; expected ','
+error: TLP.lean:421:35: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:424:36: Tactic `rcases` failed: `x✝ : ?m.25` is not an inductive datatype
+error: TLP.lean:440:21: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:440:41: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:441:8: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:441:28: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:437:36: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:449:11: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:449:36: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:450:15: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:451:10: Invalid field `lang`: The environment does not contain `TLP.TLPStructure.lang`, so it is not possible to project the field `lang` from an expression
+  S
+of type `TLPStructure`
+error: TLP.lean:446:36: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:455:37: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:457:36: Tactic `rcases` failed: `x✝ : ?m.5` is not an inductive datatype
+error: TLP.lean:473:56: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:489:8: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    mapOptionMem (S.M.κ (↑d₁) _a) ⋯ P.ρ =
+      mapOptionMem (S.M.κ (↑d₂) ((P.τSlot ⟨S.M.formOf ↑d₂, ⋯⟩).symm (hf ▸ (P.τSlot f₁) s))) ⋯ P.ρ
+Error: Application type mismatch: The argument
+  Frame.projSlotMap._proof_2 P.D P.τForm P.τSlot d₁ ((P.τSlot f₁) s)
+has type
+  ∀ (o : S.M.Obj),
+    S.M.κ (↑d₁) ((P.τSlot ⟨S.M.formOf ↑d₁, ⋯⟩).symm ((P.τSlot f₁) s)) = some o → ∃ a ∈ P.D, o ∈ S.M.objsOf a
+but is expected to have type
+  ∀ (a : S.M.Obj), S.M.κ (↑d₁) _a = some a → a ∈ S.M.tokObjs P.D
+in the application
+  mapOptionMem (S.M.κ (↑d₁) _a) ⋯
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+x✝ : Sort u_1
+IsTLPModel : x✝
+S : TLPStructure
+h : sorry
+emb : S.M.Emb S.F
+P : Picture S.M S.F
+d₁ d₂ : ↥P.D
+hr : P.r d₁ = P.r d₂
+hc₁ : S.F.HasSlotMap (P.r d₁) (P.τForm ⟨S.M.formOf ↑d₁, ⋯⟩) (Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₁)
+hc₂ : S.F.HasSlotMap (P.r d₁) (P.τForm ⟨S.M.formOf ↑d₂, ⋯⟩) (Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₂)
+hf : P.τForm ⟨S.M.formOf ↑d₁, ⋯⟩ = P.τForm ⟨S.M.formOf ↑d₂, ⋯⟩
+hq :
+  ∀ (q : S.F.Slot (P.τForm ⟨S.M.formOf ↑d₁, ⋯⟩)),
+    Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₁ q = Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₂ (hf ▸ q)
+f₁ : ↑(S.M.tokForms P.D) := ⟨S.M.formOf ↑d₁, ⋯⟩
+f₂ : ↑(S.M.tokForms P.D) := ⟨S.M.formOf ↑d₂, ⋯⟩
+hf' : f₁ = f₂
+hForm : S.M.formOf ↑d₁ = S.M.formOf ↑d₂
+s : S.M.Slot (S.M.formOf ↑d₁)
+hstep :
+  mapOptionMem (S.M.κ (↑d₁) ((P.τSlot ⟨S.M.formOf ↑d₁, ⋯⟩).symm ((P.τSlot f₁) s))) ⋯ P.ρ =
+    mapOptionMem (S.M.κ (↑d₂) ((P.τSlot ⟨S.M.formOf ↑d₂, ⋯⟩).symm (hf ▸ (P.τSlot f₁) s))) ⋯ P.ρ
+⊢ S.M.κ (↑d₁) s = S.M.κ (↑d₂) (hForm ▸ s)
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    Frame.projSlotMap._proof_2 P.D P.τForm P.τSlot d₁ ((P.τSlot f₁) s)
+  has type
+    ∀ (o : S.M.Obj),
+      S.M.κ (↑d₁) ((P.τSlot ⟨S.M.formOf ↑d₁, ⋯⟩).symm ((P.τSlot f₁) s)) = some o → ∃ a ∈ P.D, o ∈ S.M.objsOf a
+  but is expected to have type
+    ∀ (a : S.M.Obj), S.M.κ (↑d₁) ((P.τSlot ⟨S.M.formOf ↑d₁, ⋯⟩).symm ((P.τSlot f₁) s)) = some a → a ∈ S.M.tokObjs P.D
+  in the application
+    mapOptionMem (S.M.κ (↑d₁) ((P.τSlot ⟨S.M.formOf ↑d₁, ⋯⟩).symm ((P.τSlot f₁) s))) ⋯
+error: TLP.lean:475:30: unsolved goals
+x✝ : Sort u_1
+IsTLPModel : x✝
+S : TLPStructure
+h : sorry
+emb : S.M.Emb S.F
+P : Picture S.M S.F
+d₁ d₂ : ↥P.D
+hr : P.r d₁ = P.r d₂
+hc₁ : S.F.HasSlotMap (P.r d₁) (P.τForm ⟨S.M.formOf ↑d₁, ⋯⟩) (Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₁)
+hc₂ : S.F.HasSlotMap (P.r d₁) (P.τForm ⟨S.M.formOf ↑d₂, ⋯⟩) (Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₂)
+hf : P.τForm ⟨S.M.formOf ↑d₁, ⋯⟩ = P.τForm ⟨S.M.formOf ↑d₂, ⋯⟩
+hq :
+  ∀ (q : S.F.Slot (P.τForm ⟨S.M.formOf ↑d₁, ⋯⟩)),
+    Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₁ q = Frame.projSlotMap P.D P.ρ P.τForm P.τSlot d₂ (hf ▸ q)
+f₁ : ↑(S.M.tokForms P.D) := ⟨S.M.formOf ↑d₁, ⋯⟩
+f₂ : ↑(S.M.tokForms P.D) := ⟨S.M.formOf ↑d₂, ⋯⟩
+hf' : f₁ = f₂
+hForm : S.M.formOf ↑d₁ = S.M.formOf ↑d₂
+hSameM : S.M.SameSlotMap ↑d₁ ↑d₂
+⊢ d₁ = d₂
+error: TLP.lean:494:36: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:499:44: Tactic `rcases` failed: `x✝ : ?m.24` is not an inductive datatype
+warning: TLP.lean:539:0: automatically included section variable(s) unused in theorem `TLP.Syntax.iter_subset_iter_succ`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: TLP.lean:545:0: automatically included section variable(s) unused in theorem `TLP.Syntax.iter_subset_univ`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: TLP.lean:560:61: Invalid rewrite argument: The pattern to be substituted is a metavariable (`?f (?f^[?n] ?x)`) in this equality
+  ?f (?f^[?n] ?x) = ?f^[Nat.succ ?n] ?x
+warning: TLP.lean:568:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+error: TLP.lean:593:6: Invalid rewrite argument: The pattern to be substituted is a metavariable (`?f (?f^[?n] ?x)`) in this equality
+  ?f (?f^[?n] ?x) = ?f^[Nat.succ ?n] ?x
+warning: TLP.lean:595:0: automatically included section variable(s) unused in theorem `TLP.Syntax.finLfp_subset_of_prefixpoint`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: TLP.lean:670:11: None of the deriving handlers for class `DecidableEq` applied to `Expr`
+error: TLP.lean:676:23: Unknown constant `TLP.Syntax.Expr.freeWordsList`
+warning: TLP.lean:762:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: TLP.lean:771:14: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: TLP.lean:762:2: Unused tactic linter: `all_goals omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: TLP.lean:769:4: Unused tactic linter: `all_goals simp_wf` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: TLP.lean:771:4: Unused tactic linter: `all_goals omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: TLP.lean:786:58: This simp argument is unused:
+  Bool.not_eq_true'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mapCompatible, List.all_eq_true, Bool.or_eq_true, imp_iff_not_or]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: TLP.lean:825:39: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [closureStep, mem_mapsStep_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: TLP.lean:845:17: Unknown constant `HasSubset.Subset.rfl`
+error: TLP.lean:930:76: Application type mismatch: The argument
+  hg
+has type
+  ρ g ∈ Finset.image ρ gens
+but is expected to have type
+  g ∈ gens
+in the application
+  gens_subset_leastClosure gens maps hg
+error: TLP.lean:996:11: None of the deriving handlers for class `DecidableEq` applied to `DefExpr`
+error: TLP.lean:1169:8: Invalid field `isName`: The environment does not contain `TLP.Syntax.Word.isName`, so it is not possible to project the field `isName` from an expression
+  p.1
+of type `Word`
+error: TLP.lean:1169:38: Invalid field `isName`: The environment does not contain `TLP.Syntax.Word.isName`, so it is not possible to project the field `isName` from an expression
+  a
+of type `Word`
+error: TLP.lean:1257:17: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  e
+of type `Expr`
+error: TLP.lean:1251:27: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  body
+of type `Expr`
+error: TLP.lean:1253:24: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  b
+of type `Expr`
+error: TLP.lean:1253:39: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  c
+of type `Expr`
+error: TLP.lean:1269:17: Invalid field `boundHoles`: The environment does not contain `TLP.Syntax.Expr.boundHoles`, so it is not possible to project the field `boundHoles` from an expression
+  e
+of type `Expr`
+error: TLP.lean:1263:27: Invalid field `boundHoles`: The environment does not contain `TLP.Syntax.Expr.boundHoles`, so it is not possible to project the field `boundHoles` from an expression
+  body
+of type `Expr`
+error: TLP.lean:1265:34: Invalid field `boundHoles`: The environment does not contain `TLP.Syntax.Expr.boundHoles`, so it is not possible to project the field `boundHoles` from an expression
+  b
+of type `Expr`
+error: TLP.lean:1265:49: Invalid field `boundHoles`: The environment does not contain `TLP.Syntax.Expr.boundHoles`, so it is not possible to project the field `boundHoles` from an expression
+  c
+of type `Expr`
+warning: TLP.lean:1279:6: `Ordinal.lsub` has been deprecated: write `⨆ i, f i + 1` instead.
+error: TLP.lean:1300:2: Type mismatch
+  add_le_add_right (listMaxRank_mono hρ es) 1
+has type
+  1 + exprRank.listMaxRank ρ₁ es ≤ 1 + exprRank.listMaxRank ρ₂ es
+but is expected to have type
+  exprRank ρ₁ (Expr.jointNeg es) ≤ exprRank ρ₂ (Expr.jointNeg es)
+error: TLP.lean:1301:2: Type mismatch
+  add_le_add_right (exprRank_mono hρ body) 1
+has type
+  1 + exprRank ρ₁ body ≤ 1 + exprRank ρ₂ body
+but is expected to have type
+  exprRank ρ₁ (Expr.absNeg z✝ body) ≤ exprRank ρ₂ (Expr.absNeg z✝ body)
+warning: TLP.lean:1305:10: `Ordinal.lsub_le_iff` has been deprecated: lsub is deprecated
+warning: TLP.lean:1318:34: `Ordinal.lt_lsub` has been deprecated: lsub is deprecated
+error: TLP.lean:1326:25: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  e
+of type `Expr`
+error: TLP.lean:1353:0: unsolved goals
+ρ₁ ρ₂ : HoleId → Ordinal.{0}
+x✝¹ : Expr
+x✝ : ∀ x ∈ sorry, ρ₁ x = ρ₂ x
+e : Expr
+es : List Expr
+h : ∀ x ∈ Expr.freeHoles.freeHolesList (e :: es), ρ₁ x = ρ₂ x
+⊢ exprRank.listMaxRank ρ₁ (e :: es) = exprRank.listMaxRank ρ₂ (e :: es)
+warning: TLP.lean:1380:62: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.iterate_succ_apply', exprRank_renameVar]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: TLP.lean:1426:14: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b - c ≥ 1
+where
+ a := ↑e.shapeSize
+ b := ↑e✝.shapeSize
+ c := ↑(Expr.shapeSize.shapeList es)
+error: TLP.lean:1426:14: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  a ≥ 0
+  a - b - c ≥ 1
+where
+ a := ↑(Expr.shapeSize.shapeList es)
+ b := ↑e.shapeSize
+ c := ↑(Expr.shapeSize.shapeList es✝)
+error: TLP.lean:1412:12: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑e.shapeSize
+ b := ↑body.shapeSize
+error: TLP.lean:1412:12: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  d ≥ 0
+  a ≥ 0
+  a - d - f ≥ 1
+where
+ a := ↑e.shapeSize
+ d := ↑b.shapeSize
+ f := ↑c.shapeSize
+warning: TLP.lean:1407:62: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.iterate_succ_apply', exprRank_freshenBinders]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: TLP.lean:1465:48: Unknown constant `Option.bind_eq_some`
+error: TLP.lean:1465:69: Unknown constant `Option.map_eq_some'`
+error: TLP.lean:1466:20: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some es' =
+    match applyWordMap rw e, fun e' => Option.map (fun x => e' :: x) (applyWordMap.applyWordMapList rw es) with
+    | none, x => none
+    | some a, f => f a
+at case `Eq.refl`
+error: TLP.lean:1433:31: Unknown constant `Option.map_eq_some'`
+error: TLP.lean:1434:20: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some e' =
+    match applyWordMap.applyWordMapList rw es with
+    | some x => some (Expr.jointNeg x)
+    | none => none
+at case `Eq.refl`
+error: TLP.lean:1438:31: Unknown constant `Option.map_eq_some'`
+error: TLP.lean:1439:20: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some e' =
+    match applyWordMap (fun w => if w = Word.var z then Word.var z else rw w) body with
+    | some x => some (Expr.absNeg z x)
+    | none => none
+at case `Eq.refl`
+error: TLP.lean:1443:31: Unknown constant `Option.map_eq_some'`
+error: TLP.lean:1444:20: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some e' =
+    match transportMap rw μ with
+    | some x_1 => some (Expr.hole x x_1)
+    | none => none
+at case `Eq.refl`
+error: TLP.lean:1447:31: Unknown constant `Option.bind_eq_some`
+error: TLP.lean:1447:52: Unknown constant `Option.map_eq_some'`
+error: TLP.lean:1448:20: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some e' =
+    match applyWordMap rw b, fun b' => Option.map (fun c' => b'.series x c') (applyWordMap rw c) with
+    | none, x => none
+    | some a, f => f a
+at case `Eq.refl`
+warning: TLP.lean:1489:62: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.iterate_succ_apply', exprRank_dropVacuous]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: TLP.lean:1502:22: Unknown constant `Option.map_eq_some'`
+error: TLP.lean:1503:16: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some e' =
+    match applyWordMap (fun w => if w = Word.var z then Word.name n else w) e with
+    | some x => some (dropVacuous x)
+    | none => none
+at case `Eq.refl`
+error: TLP.lean:1508:17: Invalid field `boundHoles`: The environment does not contain `TLP.Syntax.Expr.boundHoles`, so it is not possible to project the field `boundHoles` from an expression
+  e
+of type `Expr`
+error: TLP.lean:1508:35: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  filler
+of type `Expr`
+error: TLP.lean:1585:60: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  filler
+of type `Expr`
+error: TLP.lean:1582:0: unsolved goals
+x✝⁸ : HoleId
+filler✝ : Expr
+offset✝ : ℕ
+x✝⁷ : Expr
+x✝⁶ : HoleId → Ordinal.{0}
+x✝⁵ : Expr
+x✝⁴ : Disjoint sorry sorry
+x✝³ : substHole.go x✝⁸ filler✝ offset✝ x✝⁷ = some x✝⁵
+x : HoleId
+filler : Expr
+offset : ℕ
+x✝² : HoleId → Ordinal.{0}
+x✝¹ : List Expr
+x✝ : Disjoint (Expr.boundHoles.boundHolesList []) sorry
+h : substHole.goList x filler offset [] = some x✝¹
+⊢ exprRank.listMaxRank x✝² x✝¹ ≤ exprRank.listMaxRank (Function.update x✝² x (exprRank x✝² filler)) []
+
+x✝⁵ : HoleId
+filler✝ : Expr
+offset✝ : ℕ
+x✝⁴ : Expr
+x✝³ : HoleId → Ordinal.{0}
+x✝² : Expr
+x✝¹ : Disjoint sorry sorry
+x✝ : substHole.go x✝⁵ filler✝ offset✝ x✝⁴ = some x✝²
+x : HoleId
+filler : Expr
+offset : ℕ
+e : Expr
+es : List Expr
+ρ : HoleId → Ordinal.{0}
+es' : List Expr
+hDisj : Disjoint (Expr.boundHoles.boundHolesList (e :: es)) sorry
+h : substHole.goList x filler offset (e :: es) = some es'
+⊢ exprRank.listMaxRank ρ es' ≤ exprRank.listMaxRank (Function.update ρ x (exprRank ρ filler)) (e :: es)
+error: TLP.lean:1600:63: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  tm
+of type `Expr`
+error: TLP.lean:1613:31: Unknown constant `Option.bind_eq_some`
+error: TLP.lean:1614:24: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  some tk =
+    match seriesTerm base x step k, fun tm => substHole x tm step with
+    | none, x => none
+    | some a, f => f a
+at case `Eq.refl`
+warning: TLP.lean:1627:39: `Ordinal.lt_lsub` has been deprecated: lsub is deprecated
+error: TLP.lean:1694:83: Invalid field `freeHoles`: The environment does not contain `TLP.Syntax.Expr.freeHoles`, so it is not possible to project the field `freeHoles` from an expression
+  tm
+of type `Expr`
+error: TLP.lean:1698:33: Unknown identifier `exprRank_seriesTerm_lt`
+error: TLP.lean:1644:10: failed to synthesize instance of type class
+  Decidable
+    (∃ fm os st,
+      (match f, hle with
+        | Word.name n, hle => NF.denoteForm n = some fm
+        | Word.var v, hle => False) ∧
+        ∃ (hlen : args.length = os.length),
+          (∀ (i : Fin args.length),
+              match args[i] with
+              | Word.name n => NF.denoteObj n = some os[↑i]
+              | Word.var v => False) ∧
+            HasAtomicState NF fm os st ∧ χ st = true)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: TLP.lean:1715:15: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  F.formOf b = F.formOf a
+
+F : Frame
+a b : F.State
+p : F.Slot (F.formOf a)
+k : F.Slot (F.formOf a) → Option F.Obj
+hka : ∀ (p : F.Slot (F.formOf a)), F.κ a p = k (⋯ ▸ p)
+hfb : F.formOf b = F.formOf a
+hkb : ∀ (p : F.Slot (F.formOf b)), F.κ b p = k (hfb ▸ p)
+⊢ hfb ▸ ⋯ ▸ p = ⋯ ▸ p
+error: TLP.lean:1723:36: Function expected at
+  IsTLPModel
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  S
+
+Hint: The identifier `IsTLPModel` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: TLP.lean:1734:20: Tactic `rcases` failed: `x✝ : ?m.76` is not an inductive datatype
+error: TLP.lean:2028:16: failed to synthesize instance of type class
+  OfNat (PhiFrame.Slot (PhiFrame.formOf s₁)) 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  PhiFrame.Slot (PhiFrame.formOf s₁)
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: TLP.lean:2029:16: failed to synthesize instance of type class
+  OfNat (PhiFrame.Slot (PhiFrame.formOf s₁)) 1
+numerals are polymorphic in Lean, but the numeral `1` cannot be used in a context where the expected type is
+  PhiFrame.Slot (PhiFrame.formOf s₁)
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: TLP.lean:2026:83: unsolved goals
+case rAB.rBA
+i✝ : ℕ
+hForm : PhiFrame.formOf (PhiState.rAB i✝) = PhiFrame.formOf (PhiState.rBA i✝)
+hκ :
+  ∀ (p : PhiFrame.Slot (PhiFrame.formOf (PhiState.rAB i✝))),
+    PhiFrame.κ (PhiState.rAB i✝) p = PhiFrame.κ (PhiState.rBA i✝) (hForm ▸ p)
+h0 h1 :
+  (match PhiState.rAB i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)) =
+    match PhiState.rBA i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)
+⊢ False
+
+case rAB.rHO
+i✝ : ℕ
+hForm : PhiFrame.formOf (PhiState.rAB i✝) = PhiFrame.formOf (PhiState.rHO i✝)
+hκ :
+  ∀ (p : PhiFrame.Slot (PhiFrame.formOf (PhiState.rAB i✝))),
+    PhiFrame.κ (PhiState.rAB i✝) p = PhiFrame.κ (PhiState.rHO i✝) (hForm ▸ p)
+h0 h1 :
+  (match PhiState.rAB i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)) =
+    match PhiState.rHO i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)
+⊢ False
+
+case rBA.rAB
+i✝ : ℕ
+hForm : PhiFrame.formOf (PhiState.rBA i✝) = PhiFrame.formOf (PhiState.rAB i✝)
+hκ :
+  ∀ (p : PhiFrame.Slot (PhiFrame.formOf (PhiState.rBA i✝))),
+    PhiFrame.κ (PhiState.rBA i✝) p = PhiFrame.κ (PhiState.rAB i✝) (hForm ▸ p)
+h0 h1 :
+  (match PhiState.rBA i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)) =
+    match PhiState.rAB i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)
+⊢ False
+
+case rBA.rHO
+i✝ : ℕ
+hForm : PhiFrame.formOf (PhiState.rBA i✝) = PhiFrame.formOf (PhiState.rHO i✝)
+hκ :
+  ∀ (p : PhiFrame.Slot (PhiFrame.formOf (PhiState.rBA i✝))),
+    PhiFrame.κ (PhiState.rBA i✝) p = PhiFrame.κ (PhiState.rHO i✝) (hForm ▸ p)
+h0 h1 :
+  (match PhiState.rBA i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)) =
+    match PhiState.rHO i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)
+⊢ False
+
+case rHO.rAB
+i✝ : ℕ
+hForm : PhiFrame.formOf (PhiState.rHO i✝) = PhiFrame.formOf (PhiState.rAB i✝)
+hκ :
+  ∀ (p : PhiFrame.Slot (PhiFrame.formOf (PhiState.rHO i✝))),
+    PhiFrame.κ (PhiState.rHO i✝) p = PhiFrame.κ (PhiState.rAB i✝) (hForm ▸ p)
+h0 h1 :
+  (match PhiState.rHO i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)) =
+    match PhiState.rAB i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)
+⊢ False
+
+case rHO.rBA
+i✝ : ℕ
+hForm : PhiFrame.formOf (PhiState.rHO i✝) = PhiFrame.formOf (PhiState.rBA i✝)
+hκ :
+  ∀ (p : PhiFrame.Slot (PhiFrame.formOf (PhiState.rHO i✝))),
+    PhiFrame.κ (PhiState.rHO i✝) p = PhiFrame.κ (PhiState.rBA i✝) (hForm ▸ p)
+h0 h1 :
+  (match PhiState.rHO i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)) =
+    match PhiState.rBA i✝, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)
+⊢ False
+
+case mHO.mHO
+i✝¹ : ℕ
+j✝¹ : Fin (i✝¹ + 1)
+i✝ : ℕ
+j✝ : Fin (i✝ + 1)
+hForm✝ : PhiFrame.formOf (PhiState.mHO i✝¹ j✝¹) = PhiFrame.formOf (PhiState.mHO i✝ j✝)
+hκ :
+  ∀ (p : PhiFrame.Slot (PhiFrame.formOf (PhiState.mHO i✝¹ j✝¹))),
+    PhiFrame.κ (PhiState.mHO i✝¹ j✝¹) p = PhiFrame.κ (PhiState.mHO i✝ j✝) (hForm✝ ▸ p)
+h0 h1 :
+  (match PhiState.mHO i✝¹ j✝¹, sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)) =
+    match PhiState.mHO i✝ j✝, hForm✝ ▸ sorry () with
+    | PhiState.rAB i, ⟨0, isLt⟩ => some PhiObj.a
+    | PhiState.rAB i, ⟨1, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨0, isLt⟩ => some PhiObj.b
+    | PhiState.rBA i, ⟨1, isLt⟩ => some PhiObj.a
+    | PhiState.rHO i, ⟨0, isLt⟩ => some PhiObj.h
+    | PhiState.rHO i, ⟨1, isLt⟩ => some (PhiObj.o i)
+    | PhiState.mHO i j, ⟨0, isLt⟩ => some PhiObj.h'
+    | PhiState.mHO i j, ⟨1, isLt⟩ => some (PhiObj.o i)
+hForm : i✝¹ = i✝ ∧ j✝¹ ≍ j✝
+⊢ i✝¹ = i✝ ∧ j✝¹ ≍ j✝
+warning: TLP.lean:2081:36: This simp argument is unused:
+  PhiObj.o.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Option.some.injEq] at h₁ h₂
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: TLP.lean:2095:15: unsolved goals
+case marker
+i : ℕ
+j : Fin (i + 1)
+hMod : (2 * Nat.pair i ↑j + 1) % 2 ≠ 0
+hDiv : (2 * Nat.pair i ↑j + 1) / 2 = Nat.pair i ↑j
+⊢ ⟨↑j, ⋯⟩ ≍ j
+warning: TLP.lean:2099:12: This simp argument is unused:
+  hMod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hDiv, Nat.unpair_pair, j.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: TLP.lean:2104:56: unused name: hmod₂'
+warning: TLP.lean:2104:63: unused name: hlt₁
+warning: TLP.lean:2104:68: unused name: hlt₂'
+error: TLP.lean:2110:14: Dependent elimination failed: Failed to solve equation
+  id₁.div 2 = id₂.div 2
+error: TLP.lean:2113:21: Unknown identifier `hs₂'`
+error: TLP.lean:2102:83: unsolved goals
+case pos
+f : PhiForm
+id₁ : ℕ
+s₁ : SortKind
+hs₁ : s₁ = SortKind.form 2
+hmod₁ : ¬id₁ % 2 = 0
+h₁ :
+  (if h : (Nat.unpair (id₁ / 2)).2 < (Nat.unpair (id₁ / 2)).1 + 1 then
+      some (PhiForm.marker (Nat.unpair (id₁ / 2)).1 ⟨(Nat.unpair (id₁ / 2)).2, h⟩)
+    else none) =
+    some f
+id₂ : ℕ
+s₂ : SortKind
+hlt₂ : s₂ = SortKind.form 2
+hs₂' : id₂ % 2 = 0
+h₂ : some (PhiForm.R (id₂ / 2)) = some f
+⊢ { id := id₁, sort := s₁ } = { id := id₂, sort := s₂ }
+
+case neg
+f : PhiForm
+id₁ : ℕ
+s₁ : SortKind
+hs₁ : s₁ = SortKind.form 2
+hmod₁ : ¬id₁ % 2 = 0
+h₁ :
+  (if h : (Nat.unpair (id₁ / 2)).2 < (Nat.unpair (id₁ / 2)).1 + 1 then
+      some (PhiForm.marker (Nat.unpair (id₁ / 2)).1 ⟨(Nat.unpair (id₁ / 2)).2, h⟩)
+    else none) =
+    some f
+id₂ : ℕ
+s₂ : SortKind
+hlt₂ : s₂ = SortKind.form 2
+hs₂' : ¬id₂ % 2 = 0
+h₂ :
+  (if h : (Nat.unpair (id₂ / 2)).2 < (Nat.unpair (id₂ / 2)).1 + 1 then
+      some (PhiForm.marker (Nat.unpair (id₂ / 2)).1 ⟨(Nat.unpair (id₂ / 2)).2, h⟩)
+    else none) =
+    some f
+⊢ { id := id₁, sort := s₁ } = { id := id₂, sort := s₂ }
+error: TLP.lean:2133:34: unsolved goals
+case neg
+n : Name
+f : PhiFrame.Form
+hs : n.sort = SortKind.form 2
+h✝ : ¬n.id % 2 = 0
+h :
+  (have p := Nat.unpair (n.id / 2);
+    if h : p.2 < p.1 + 1 then some (PhiForm.marker p.1 ⟨p.2, h⟩) else none) =
+    some f
+⊢ n.sort = SortKind.form 2
+error: TLP.lean:2150:18: failed to synthesize instance of type class
+  OfNat (PhiFrame.Slot (PhiFrame.formOf st)) 0
+numerals are polymorphic in Lean, but the numeral `0` cannot be used in a context where the expected type is
+  PhiFrame.Slot (PhiFrame.formOf st)
+due to the absence of the instance above
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+error: TLP.lean:2151:18: maximum number of errors (100; from option `maxErrors`) reached, exiting
+error: Lean exited with code 1
+Some required targets logged failures:
+- TLP
+error: build failed
+EXIT 1

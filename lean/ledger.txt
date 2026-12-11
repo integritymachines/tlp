@@ -1,0 +1,136 @@
+TLP Lean Ledger
+
+Scope: the Lean formalization in lean/ (and its source, root tlp.lean)
+Opened: 11 December 2026
+Status: ACTIVE
+
+CONTROL
+
+Append only. Number entries L0, L1, ...
+Each entry records date, author, commit, toolchain and the hash of the
+file it concerns.
+Keep three kinds of claim apart: kernel-checked (a clean build plus
+#print axioms), elaborated with errors, and static (read, not compiled).
+Line numbers refer to lean/TLP.lean unless stated otherwise.
+
+
+L0 — Baseline record (11 December 2026)
+
+- c1fcb88 adds root tlp.lean (7,268 lines, single file, Lean 4 + Mathlib).
+  Its commit message ("Update print statement from 'Hello' to 'Goodbye'")
+  does not describe the change.
+  sha256 51a5c8e4...0a51c.
+- f64861f, e9a6a3c add lean/:
+  - TLP.lean = tlp.lean + source.patch (471 lines), 7,361 lines,
+    sha256 3d393ee2...7bfb0;
+  - lakefile.toml, lean-toolchain (v4.33.0), Audit.lean, build.ps1,
+    README.md, SHA256.txt.
+  The README's status line reads "STATIC REPAIR ONLY. NOT COMPILED."
+- SHA256.txt lists tlp_repair_candidate.lean, which is not in the repo.
+  Its hash equals that of lean/TLP.lean.
+
+
+L1 — First build (11 December 2026; X)
+
+Environment: Linux x86_64, 2 cores.
+- elan installed with no default toolchain.
+- Lean 4.33.0 (commit d8b18978).
+- Mathlib v4.33.0 (db584cd6); the full resolved list is in
+  lake-manifest.json.
+- The Mathlib cache was fetched and complete, so no failure below is an
+  environment failure.
+Input: lean/TLP.lean at e9a6a3c (sha256 3d393ee2...7bfb0).
+
+Commands:
+  lake update && lake exe cache get && lake build      -> build.log
+  lake env lean -DmaxErrors=100000 TLP.lean           -> build_full.log
+
+Result: BUILD FAILS.
+- lake build stops at its limit of 100 errors (line 2151).
+- With the limit removed: 671 errors, 233 warnings.
+- 136 of 430 declarations have errors; 110 of 204 theorems/lemmas do.
+
+Errors by section:
+  Core 39, Syntax 6, Semantics 46, ModelPhi 409, ActualWorld 28,
+  Compiler 30, Independence 113.
+
+Errors by kind:
+- tactic failures 156;
+- unsolved goals 87;
+- failed type-class synthesis 45 (e.g. OfNat (PhiFrame.Slot _) 0);
+- function expected 19;
+- free variables in expected type 18;
+- type or application mismatch 31;
+- omega 12, linarith 5;
+- dependent elimination 10;
+- other.
+
+Root blocker:
+- Π is reserved notation in Lean 4. The field `Π : Set (Picture M F)` of
+  TLPStructure (line 335) does not parse.
+- The same parse error recurs at lines 346, 418 and 6372.
+- So TLPStructure and IsTLPModel do not exist as written, and every
+  statement over them fails.
+- A rename of the field would remove the parse error. Not applied.
+
+First error (line 110):
+- `cases` on an equation between non-variable terms (formOf a = formOf b)
+  fails by dependent elimination.
+- The same pattern drives the rewrite/generalize motive failures through
+  Core (lines 110–307).
+
+Also: a parse error at line 5589 (Compiler, rcases pattern).
+
+Headline declarations:
+- Error inside the declaration:
+  D1, D2, D3, D9, D10, D12, D15, D20s, D21;
+  phi_A13, phi_A14, phi_A7_A6s, phi_A17_reconstruct, phi_A18, phi_A19;
+  truthSet_isBorel, compileExpr_preserves, realizable_of_world,
+  world_of_realizable;
+  B5, B7, B8, B12, B13.
+- No error inside the declaration (#print axioms, appended to a copy of
+  TLP.lean):
+  - A11_of_computable_decider: [propext, Classical.choice, Quot.sound]
+  - B4_A4_fails: [propext]
+  - B6_A6a_fails: [propext, Classical.choice, Quot.sound]
+  - B9_A8_fails: [propext, Classical.choice, Quot.sound]
+  - B11_A13_fails: [propext]
+  - B10_A11_fails: [..., sorryAx, ...]  (inherited from broken dependencies)
+  - B15_A18_fails: [..., sorryAx, ...]
+  - B16_A19_fails: [..., sorryAx, ...]
+- Kernel-checked without sorry: only the five trivial ones above. None of
+  them is a model, consistency or independence result.
+
+Audit.lean: not run. It needs a clean build.
+
+Artifacts in lean/: build.log, build_full.log, lake-manifest.json.
+
+Static observations (X's reading, 11 December 2026; not compiler-checked;
+they stand independently of L1):
+1. Consistency is not stated. No TLPStructure is ever instantiated, and
+   there is no LangInterface instance, so IsTLPModel is never asserted of
+   Φ. Φ's axioms appear only as separate lemmas.
+2. A11 is assumed, not proved. A11_of_computable_decider takes a
+   computable, correct decider as a hypothesis. compileExpr_preserves runs
+   over the abstract RecordAlgebra/PreservationSpec and is never
+   instantiated.
+3. Independence is not stated. Each B-theorem asserts only that the target
+   axiom fails; none shows the other twelve hold (B5 excepted, via
+   transfer_actualFree).
+   - B10 is a generic non-recursiveness fact that is not tied to
+     PhiPLFrame.
+   - B15 and B16 use meta-level Props (evalQB15, zetaH, zetaU), not
+     object-language formulas.
+4. A8 is an uninterpreted field, LangInterface.wellFoundedDefs : Prop.
+   DefTable/expandDef are not used by HasSense or refEval. The README's
+   expandDef fuel defect is real but inert: go 1 (.jNeg [.raw e]) reaches
+   go 0, which returns none.
+5. A11's Primcodable encodings are fields of S.lang, so the notation is
+   fixed inside S. The paper's A11 instead quantifies existentially over
+   notations ("there is an adequate notation"). With trivial DefData, a
+   free encoding can carry the tautology bit and trivialize A11.
+6. IsTLPModel has 14 fields, not 13. A11_finTokenSlots supplies finite
+   token slots for D20s, because the Partrec clause alone does not yield
+   finite signs. This agrees with TLP MR.md §5, which re-sources D20s to
+   C.1, A7, S3.
+7. Coverage is v0.1 only. Nothing of v0.2 (S12, E34–E36, Z) is present.
