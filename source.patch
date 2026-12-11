@@ -1,0 +1,471 @@
+--- tlp.lean
++++ tlp_repair_candidate.lean
+@@ -715,6 +715,37 @@
+   | []      => []
+   | e :: es => e.renameVar old fresh :: renameVarList old fresh es
+ 
++/-- Constructor count, including list cells, independent of all word IDs. -/
++def Expr.shapeSize : Expr → Nat
++  | .atom _ _ => 1
++  | .jointNeg es => shapeList es + 1
++  | .absNeg _ body => body.shapeSize + 1
++  | .hole _ _ => 1
++  | .series b _ c => b.shapeSize + c.shapeSize + 1
++where
++  shapeList : List Expr → Nat
++  | [] => 0
++  | e :: es => e.shapeSize + shapeList es + 1
++
++@[simp] lemma Expr.shapeSize_renameVar (old fresh : Var) :
++    ∀ e : Expr, (e.renameVar old fresh).shapeSize = e.shapeSize
++  | .atom _ _ => rfl
++  | .jointNeg es => by
++      simp [Expr.renameVar, Expr.shapeSize, shapeList_renameVar old fresh es]
++  | .absNeg z body => by
++      simp only [Expr.renameVar]
++      split_ifs <;> simp [Expr.shapeSize, Expr.shapeSize_renameVar]
++  | .hole _ _ => rfl
++  | .series b x c => by simp [Expr.renameVar, Expr.shapeSize, Expr.shapeSize_renameVar]
++where
++  shapeList_renameVar (old fresh : Var) : ∀ es : List Expr,
++      Expr.shapeSize.shapeList (Expr.renameVar.renameVarList old fresh es) =
++        Expr.shapeSize.shapeList es
++  | [] => rfl
++  | e :: es => by
++      simp [Expr.renameVar.renameVarList, Expr.shapeSize.shapeList,
++        Expr.shapeSize_renameVar, shapeList_renameVar]
++
+ /-- Shift every private binder ID by `offset` so binders avoid any forbidden pool. -/
+ def Expr.freshenBinders (offset : Nat) : Expr → Expr
+   | .atom f args   => .atom f args
+@@ -724,10 +755,20 @@
+       .absNeg z' ((body.renameVar z z').freshenBinders offset)
+   | .hole x μ      => .hole x μ
+   | .series b x c  => .series (b.freshenBinders offset) x (c.freshenBinders offset)
++termination_by e => e.shapeSize
++decreasing_by
++  all_goals simp_wf
++  all_goals simp [Expr.shapeSize]
++  all_goals omega
+ where
+   freshenList (offset : Nat) : List Expr → List Expr
+   | []      => []
+   | e :: es => e.freshenBinders offset :: freshenList offset es
++  termination_by es => Expr.shapeSize.shapeList es
++  decreasing_by
++    all_goals simp_wf
++    all_goals simp [Expr.shapeSize.shapeList]
++    all_goals omega
+ 
+ /-! ### 2.3 Least Word Closures and Closure Transport (Appendix C.0, C.1, C.7 Case 5) -/
+ 
+@@ -954,6 +995,18 @@
+   | ser     (base : DefExpr) (x : HoleId) (step : DefExpr)
+   deriving DecidableEq, Repr
+ 
++/-- Symbols referenced in a definition expression. -/
++def DefTable.defSyms : DefExpr → Finset Nat
++  | .raw _       => ∅
++  | .defSym id   => {id}
++  | .jNeg es     => defSymsList es
++  | .aNeg _ body => DefTable.defSyms body
++  | .ser b _ c   => DefTable.defSyms b ∪ DefTable.defSyms c
++where
++  defSymsList : List DefExpr → Finset Nat
++  | []      => ∅
++  | e :: es => DefTable.defSyms e ∪ defSymsList es
++
+ /-- Finite definition table: one definition per symbol, with well-founded rank (A8). -/
+ structure DefTable where
+   entries : List (Nat × DefExpr)
+@@ -961,17 +1014,7 @@
+   unique  : (entries.map Prod.fst).Nodup
+   /-- Well-foundedness witness: every symbol referenced in `rhs` has strictly smaller rank. -/
+   rank    : Nat → Nat
+-  wf      : ∀ id rhs, (id, rhs) ∈ entries → ∀ id', id' ∈ defSyms rhs → rank id' < rank id
+-where
+-  defSyms : DefExpr → Finset Nat
+-  | .raw _       => ∅
+-  | .defSym id   => {id}
+-  | .jNeg es     => defSymsList es
+-  | .aNeg _ body => defSyms body
+-  | .ser b _ c   => defSyms b ∪ defSyms c
+-  defSymsList : List DefExpr → Finset Nat
+-  | []      => ∅
+-  | e :: es => defSyms e ∪ defSymsList es
++  wf      : ∀ id rhs, (id, rhs) ∈ entries → ∀ id', id' ∈ DefTable.defSyms rhs → rank id' < rank id
+ 
+ /-- Hygienic expansion of a defined expression under a well-founded `DefTable` (A8). -/
+ def expandDef (Δ : DefTable) : DefExpr → Option Expr :=
+@@ -1126,7 +1169,7 @@
+     p.1.isName = true → (∀ a ∈ p.2, a.isName = true) →
+     ∃ f : F.Form, ∃ os : List F.Obj, ∃ st : F.State,
+       (match p.1 with | .name n => NF.denoteForm n = some f | .var _ => False) ∧
+-      p.2.length = os.length ∧
++      ∃ hlen : p.2.length = os.length,
+       (∀ i : Fin p.2.length,
+         match p.2[i] with
+         | .name n => NF.denoteObj n = some (os[i.1]'(by omega))
+@@ -1152,7 +1195,7 @@
+   | τ, .atom f args =>
+       ∃ mf : M.Form, ∃ mos : List M.Obj, ∃ d : M.State,
+         τ.form f = some mf ∧
+-        args.length = mos.length ∧
++        ∃ hlen : args.length = mos.length,
+         (∀ i : Fin args.length, τ.obj args[i] = some (mos[i.1]'(by omega))) ∧
+         HasAtomicState NM mf mos d
+   | τ, .jointNeg es =>
+@@ -1347,13 +1390,13 @@
+ 
+ lemma exprRank_freshenBinders (ρ : HoleId → Ordinal.{0}) (offset : Nat) :
+     ∀ e : Expr, exprRank ρ (e.freshenBinders offset) = exprRank ρ e
+-  | .atom _ _ => rfl
++  | .atom _ _ => by simp [Expr.freshenBinders, exprRank]
+   | .jointNeg es => by
+       simp only [Expr.freshenBinders, exprRank]
+       exact congrArg (· + 1) (freshenList_rank ρ offset es)
+   | .absNeg z body => by
+       simp only [Expr.freshenBinders, exprRank, exprRank_freshenBinders, exprRank_renameVar]
+-  | .hole _ _ => rfl
++  | .hole _ _ => by simp [Expr.freshenBinders, exprRank]
+   | .series b x c => by
+       simp only [Expr.freshenBinders, exprRank]
+       congr 1
+@@ -1362,15 +1405,25 @@
+       induction m with
+       | zero => rfl
+       | succ m ih => simp only [Function.iterate_succ_apply', ih, exprRank_freshenBinders]
++termination_by e => e.shapeSize
++decreasing_by
++  all_goals simp_wf
++  all_goals simp [Expr.shapeSize]
++  all_goals omega
+ where
+   freshenList_rank (ρ : HoleId → Ordinal.{0}) (offset : Nat) :
+       ∀ es : List Expr,
+         exprRank.listMaxRank ρ (Expr.freshenBinders.freshenList offset es) =
+           exprRank.listMaxRank ρ es
+-  | []      => rfl
++  | []      => by simp [Expr.freshenBinders.freshenList, exprRank.listMaxRank]
+   | e :: es => by
+       simp only [Expr.freshenBinders.freshenList, exprRank.listMaxRank,
+         exprRank_freshenBinders, freshenList_rank]
++  termination_by es => Expr.shapeSize.shapeList es
++  decreasing_by
++    all_goals simp_wf
++    all_goals simp [Expr.shapeSize.shapeList]
++    all_goals omega
+ 
+ lemma exprRank_applyWordMap (ρ : HoleId → Ordinal.{0}) :
+     ∀ (e : Expr) (rw : Word → Word) (e' : Expr),
+@@ -1573,6 +1626,10 @@
+         · simp [hzx]
+   exact lt_of_le_of_lt (hLe m tm htm) (Ordinal.lt_lsub _ m)
+ 
++/-- Successor arithmetic in the notation used by `exprRank`. -/
++lemma ordinal_lt_add_one (a : Ordinal.{0}) : a < a + 1 := by
++  simpa only [Order.succ_eq_add_one] using (Order.lt_succ a)
++
+ /-- Closed reference truth evaluation by well-founded transfinite recursion on `exprRank` (C.8).
+     Implements total valuation on map-admissible signs with C-nv and N+ filtering. -/
+ noncomputable def refEval {M F : Frame} (NM : FrameNotation M) (NF : FrameNotation F)
+@@ -1586,7 +1643,7 @@
+       | .atom f args =>
+           decide (∃ (fm : F.Form) (os : List F.Obj) (st : F.State),
+             (match f with | .name n => NF.denoteForm n = some fm | .var _ => False) ∧
+-            args.length = os.length ∧
++            ∃ hlen : args.length = os.length,
+             (∀ i : Fin args.length,
+               match args[i] with
+               | .name n => NF.denoteObj n = some (os[i.1]'(by omega))
+@@ -1594,13 +1651,13 @@
+             HasAtomicState NF fm os st ∧
+             χ st = true)
+       | .jointNeg es =>
+-          decide (∀ e' ∈ es,
++          decide (∀ (e' : Expr) (he' : e' ∈ es),
+             rec (exprRank (fun _ => 0) e')
+                 (lt_of_le_of_lt
+                   (by
+-                    have := exprRank_le_listMaxRank (fun _ => 0) ‹e' ∈ es›
++                    have := exprRank_le_listMaxRank (fun _ => 0) he'
+                     exact this)
+-                  (lt_of_lt_of_le (Order.lt_succ _) hle))
++                  (lt_of_lt_of_le (ordinal_lt_add_one _) hle))
+                 ⟨e', le_refl _⟩ = false)
+       | .absNeg z body =>
+           if .var z ∈ body.freeWords then
+@@ -1609,28 +1666,28 @@
+                 decide (∀ o : F.Obj,
+                   -- N+ exclusion: `o` is not denoted by any name in `body`
+                   (∀ n ∈ namesOf body, NF.denoteObj n ≠ some o) →
+-                  ∀ inst, instVar z (NF.nameOfObj o) body = some inst →
++                  ∀ (inst : Expr) (hInst : instVar z (NF.nameOfObj o) body = some inst),
+                   -- C-nv: own-instance sense filter
+                   HasSense NM NF inst →
+                   rec (exprRank (fun _ => 0) inst)
+                       (by
+-                        rw [exprRank_instVar (fun _ => 0) ‹instVar _ _ _ = some inst›]
+-                        exact lt_of_lt_of_le (Order.lt_succ _) hle)
++                        rw [exprRank_instVar (fun _ => 0) hInst]
++                        exact lt_of_lt_of_le (ordinal_lt_add_one _) hle)
+                       ⟨inst, le_refl _⟩ = false)
+             | .form k =>
+                 decide (∀ fm : F.Form, NF.arity fm = k →
+                   (∀ n ∈ namesOf body, NF.denoteForm n ≠ some fm) →
+-                  ∀ inst, instVar z (NF.nameOfForm fm) body = some inst →
++                  ∀ (inst : Expr) (hInst : instVar z (NF.nameOfForm fm) body = some inst),
+                   HasSense NM NF inst →
+                   rec (exprRank (fun _ => 0) inst)
+                       (by
+-                        rw [exprRank_instVar (fun _ => 0) ‹instVar _ _ _ = some inst›]
+-                        exact lt_of_lt_of_le (Order.lt_succ _) hle)
++                        rw [exprRank_instVar (fun _ => 0) hInst]
++                        exact lt_of_lt_of_le (ordinal_lt_add_one _) hle)
+                       ⟨inst, le_refl _⟩ = false)
+           else
+             -- Vacuous abstraction: N over singleton {body} = ¬body (C.1, C.6)
+             !(rec (exprRank (fun _ => 0) body)
+-                (lt_of_lt_of_le (Order.lt_succ _) hle)
++                (lt_of_lt_of_le (ordinal_lt_add_one _) hle)
+                 ⟨body, le_refl _⟩)
+       | .hole _ _ => false
+       | .series base x stepExpr =>
+@@ -1805,10 +1862,8 @@
+               ((P.τSlot f') ((emb.mapSlot f'.1).symm (h3 ▸ u))))) =
+               (emb.mapSlot fe.1).symm (h4 ▸ u) := by
+           intro f' hEqF h1 h2 h3 h4 u
+-          subst hEqF
+-          have : h1 = h2 := rfl
+-          have : h3 = h4 := rfl
+-          subst ‹h1 = h2›; subst ‹h3 = h4›
++          subst f'
++          -- Proof irrelevance identifies the two transports at the same indices.
+           simp
+         exact hEqSub (ψForm fd) hfd (hψForm fd).symm hf hFormGoal hFormE q
+       rw [hSlotEq] at hStep
+@@ -3275,6 +3330,30 @@
+ lemma actWorld_swapAut_allFalse :
+     Frame.actWorld swapAut allFalseWorld = allFalseWorld := rfl
+ 
++/-- Injective maps preserve first-occurrence deduplication. -/
++private lemma eraseDups_map_injective {α β : Type*} [BEq α] [LawfulBEq α]
++    [BEq β] [LawfulBEq β] (f : α → β) (hf : Function.Injective f) :
++    ∀ l : List α, (l.map f).eraseDups = l.eraseDups.map f
++  | [] => rfl
++  | a :: l => by
++      have hfilter : ((l.map f).filter fun b => !(b == f a)) =
++          (l.filter fun b => !(b == a)).map f := by
++        induction l with
++        | nil => rfl
++        | cons b tl ih =>
++            by_cases h : b = a
++            · subst b; simp [List.filter_cons, ih]
++            · have h' : f b ≠ f a := fun he => h (hf he)
++              simp [List.filter_cons, h, h', ih]
++      simp only [List.map_cons, List.eraseDups_cons]
++      rw [hfilter, eraseDups_map_injective f hf]
++termination_by l => l.length
++decreasing_by
++  simp_wf
++  have h := List.length_filter_le (fun b : α => !(b == a)) l
++  simp only [List.length_cons]
++  omega
++
+ lemma applyWordMap_mapNames (g : PhiFrame.Aut) :
+     ∀ (t : Expr) (σ₁ σ₂ : Word → Word),
+       (∀ w, σ₁ (mapWordName (autNameMap g) w) = mapWordName (autNameMap g) (σ₂ w)) →
+@@ -3314,7 +3393,7 @@
+         have hPairInj : Function.Injective (fun p : Word × Word =>
+             (mapWordName (autNameMap g) p.1, mapWordName (autNameMap g) p.2)) :=
+           fun p₁ p₂ h => Prod.ext (hInjW (congrArg Prod.fst h)) (hInjW (congrArg Prod.snd h))
+-        exact List.eraseDups_map_of_injective _ hPairInj
++        exact eraseDups_map_injective _ hPairInj _
+       · rfl
+   | .jointNeg es, σ₁, σ₂, hσ => by
+       simp only [Expr.mapNames, applyWordMap]
+@@ -3429,15 +3508,11 @@
+ 
+ lemma freshenBinders_mapNames (φ : Name → Name) (offset : Nat) :
+     ∀ e : Expr, (e.mapNames φ).freshenBinders offset = (e.freshenBinders offset).mapNames φ
+-  | .atom _ _ => rfl
+-  | .hole _ _ => rfl
++  | .atom _ _ => by simp [Expr.freshenBinders, Expr.mapNames]
++  | .hole _ _ => by simp [Expr.freshenBinders, Expr.mapNames]
+   | .jointNeg es => by
+       simp only [Expr.mapNames, Expr.freshenBinders]; congr 1
+-      induction es with
+-      | nil => rfl
+-      | cons a tl ih =>
+-          simp [Expr.mapNames.mapNamesList, Expr.freshenBinders.freshenList,
+-            freshenBinders_mapNames, ih]
++      exact freshenList_mapNames φ offset es
+   | .absNeg z body => by
+       have hRen : ∀ old fresh (t : Expr),
+           (t.mapNames φ).renameVar old fresh = (t.renameVar old fresh).mapNames φ := by
+@@ -3472,6 +3547,24 @@
+       simp [Expr.mapNames, Expr.freshenBinders, hRen, freshenBinders_mapNames]
+   | .series b x c => by
+       simp [Expr.mapNames, Expr.freshenBinders, freshenBinders_mapNames]
++termination_by e => e.shapeSize
++decreasing_by
++  all_goals simp_wf
++  all_goals simp [Expr.shapeSize]
++  all_goals omega
++where
++  freshenList_mapNames (φ : Name → Name) (offset : Nat) : ∀ es : List Expr,
++      Expr.freshenBinders.freshenList offset (Expr.mapNames.mapNamesList φ es) =
++        Expr.mapNames.mapNamesList φ (Expr.freshenBinders.freshenList offset es)
++  | [] => by simp [Expr.freshenBinders.freshenList, Expr.mapNames.mapNamesList]
++  | e :: es => by
++      simp [Expr.mapNames.mapNamesList, Expr.freshenBinders.freshenList,
++        freshenBinders_mapNames, freshenList_mapNames]
++  termination_by es => Expr.shapeSize.shapeList es
++  decreasing_by
++    all_goals simp_wf
++    all_goals simp [Expr.shapeSize.shapeList]
++    all_goals omega
+ 
+ lemma seriesTerm_mapNames_aut (g : PhiFrame.Aut) (b : Expr) (x : HoleId) (c : Expr) (m : Nat) :
+     seriesTerm (b.mapNames (autNameMap g)) x (c.mapNames (autNameMap g)) m =
+@@ -3567,7 +3660,7 @@
+             | .atom f args =>
+                 decide (∃ (fm : PhiForm) (os : List PhiObj) (st : PhiState),
+                   (match f with | .name n => denotePhiForm n = some fm | .var _ => False) ∧
+-                  args.length = os.length ∧
++                  ∃ hlen : args.length = os.length,
+                   (∀ i : Fin args.length,
+                     match args[i] with
+                     | .name n => denotePhiObj n = some (os[i.1]'(by omega))
+@@ -3656,14 +3749,14 @@
+           · intro h e' he'
+             have hlt : exprRank (fun _ => 0) e' < r :=
+               lt_of_le_of_lt (exprRank_le_listMaxRank (fun _ => 0) he')
+-                (lt_of_lt_of_le (Order.lt_succ _) ht)
++                (lt_of_lt_of_le (ordinal_lt_add_one _) ht)
+             rw [← ih _ hlt e' (le_refl _)]
+             exact h _ ((hMemList _).mpr ⟨e', he', rfl⟩)
+           · intro h u hu
+             rcases (hMemList u).mp hu with ⟨e', he', rfl⟩
+             have hlt : exprRank (fun _ => 0) e' < r :=
+               lt_of_le_of_lt (exprRank_le_listMaxRank (fun _ => 0) he')
+-                (lt_of_lt_of_le (Order.lt_succ _) ht)
++                (lt_of_lt_of_le (ordinal_lt_add_one _) ht)
+             rw [ih _ hlt e' (le_refl _)]
+             exact h e' he'
+       | absNeg z body =>
+@@ -3685,7 +3778,7 @@
+                 · intro h o hNPlus inst hInst hSen
+                   have hlt : exprRank (fun _ => 0) inst < r := by
+                     rw [exprRank_instVar (fun _ => 0) hInst]
+-                    exact lt_of_lt_of_le (Order.lt_succ _) ht
++                    exact lt_of_lt_of_le (ordinal_lt_add_one _) ht
+                   rw [← ih _ hlt inst (le_refl _)]
+                   have hInst' : instVar z (nameOfPhiObj (g.permObj o))
+                       (body.mapNames (autNameMap g)) = some (inst.mapNames (autNameMap g)) := by
+@@ -3710,7 +3803,7 @@
+                   rcases hInst' with ⟨inst, hInst, rfl⟩
+                   have hlt : exprRank (fun _ => 0) inst < r := by
+                     rw [exprRank_instVar (fun _ => 0) hInst]
+-                    exact lt_of_lt_of_le (Order.lt_succ _) ht
++                    exact lt_of_lt_of_le (ordinal_lt_add_one _) ht
+                   rw [ih _ hlt inst (le_refl _)]
+                   have hNPlus : ∀ n ∈ namesOf body, denotePhiObj n ≠ some o := by
+                     intro n hn hEq
+@@ -3725,7 +3818,7 @@
+                 · intro h fm har hNPlus inst hInst hSen
+                   have hlt : exprRank (fun _ => 0) inst < r := by
+                     rw [exprRank_instVar (fun _ => 0) hInst]
+-                    exact lt_of_lt_of_le (Order.lt_succ _) ht
++                    exact lt_of_lt_of_le (ordinal_lt_add_one _) ht
+                   rw [← ih _ hlt inst (le_refl _)]
+                   have hNm : autNameMap g (nameOfPhiForm fm) = nameOfPhiForm (g.permForm fm) := by
+                     have hNoObj : denotePhiObj (nameOfPhiForm fm) = none := by cases fm <;> rfl
+@@ -3752,7 +3845,7 @@
+                   rcases hInst' with ⟨inst, hInst, rfl⟩
+                   have hlt : exprRank (fun _ => 0) inst < r := by
+                     rw [exprRank_instVar (fun _ => 0) hInst]
+-                    exact lt_of_lt_of_le (Order.lt_succ _) ht
++                    exact lt_of_lt_of_le (ordinal_lt_add_one _) ht
+                   rw [ih _ hlt inst (le_refl _)]
+                   have hNPlus : ∀ n ∈ namesOf body, denotePhiForm n ≠ some fm := by
+                     intro n hn hEq
+@@ -3762,7 +3855,7 @@
+                     exact h1 (by simp [fm])
+                   exact h fm har' hNPlus inst hInst ((hasSense_aut g inst).mp hSen')
+           · simp only [hz, ↓reduceIte]
+-            have hlt : exprRank (fun _ => 0) body < r := lt_of_lt_of_le (Order.lt_succ _) ht
++            have hlt : exprRank (fun _ => 0) body < r := lt_of_lt_of_le (ordinal_lt_add_one _) ht
+             rw [ih _ hlt body (le_refl _)]
+       | series b x c =>
+           simp only [Expr.mapNames, decide_eq_decide]
+@@ -4248,7 +4341,7 @@
+       ⟨.h, .rHO i₀, (hasAtomicState_phi_iff _ _ _ _).mpr (Or.inr (Or.inr (Or.inl ⟨i₀, rfl, rfl, rfl, rfl⟩)))⟩,
+       .a, .rBA i₀, .rAB i₀,
+       (hasAtomicState_phi_iff _ _ _ _).mpr (Or.inr (Or.inl ⟨i₀, rfl, rfl, rfl, rfl⟩)),
+-      (hasAtomicState_phi_iff _ _ _ _).mpr (Or.inl ⟨i₀, rfl, rfl, rfl, rfl⟩)),
++      (hasAtomicState_phi_iff _ _ _ _).mpr (Or.inl ⟨i₀, rfl, rfl, rfl, rfl⟩),
+       hBA, hAB⟩
+ 
+ /-- **D.1 Key Token-Fitting Witness**: `M_k(n)` fits under M+ at any named object `n`
+@@ -4843,7 +4936,7 @@
+           open Classical in
+           decide (∃ (fm : PhiForm) (os : List PhiObj) (st : PhiState),
+             (match f with | .name n => denotePhiForm n = some fm | .var _ => False) ∧
+-            args.length = os.length ∧
++            ∃ hlen : args.length = os.length,
+             (∀ i : Fin args.length,
+               match args[i] with
+               | .name n => denotePhiObj n = some (os[i.1]'(by omega))
+@@ -4902,7 +4995,7 @@
+           -- Every atom's truth set is either ∅, univ, or a clopen single-coordinate cylinder
+           by_cases hSt : ∃ (fm : PhiForm) (os : List PhiObj) (st : PhiState),
+               (match f with | .name n => denotePhiForm n = some fm | .var _ => False) ∧
+-              args.length = os.length ∧
++              ∃ hlen : args.length = os.length,
+               (∀ i : Fin args.length,
+                 match args[i] with
+                 | .name n => denotePhiObj n = some (os[i.1]'(by omega))
+@@ -4961,7 +5054,7 @@
+           refine isBorel_iInter_countable fun ⟨e', he'⟩ => .compl ?_
+           have hlt : exprRank (fun _ => 0) e' < r :=
+             lt_of_le_of_lt (exprRank_le_listMaxRank (fun _ => 0) he')
+-              (lt_of_lt_of_le (Order.lt_succ _) ht)
++              (lt_of_lt_of_le (ordinal_lt_add_one _) ht)
+           exact ih _ hlt e' (le_refl _)
+       | absNeg z body =>
+           by_cases hz : .var z ∈ body.freeWords
+@@ -4984,7 +5077,7 @@
+                         isBorel_iInter_prop fun _ => .compl ?_
+                 have hlt : exprRank (fun _ => 0) inst < r := by
+                   rw [exprRank_instVar (fun _ => 0) hInst]
+-                  exact lt_of_lt_of_le (Order.lt_succ _) ht
++                  exact lt_of_lt_of_le (ordinal_lt_add_one _) ht
+                 exact ih _ hlt inst (le_refl _)
+             | form k =>
+                 have hEq : truthSet (.absNeg z body) =
+@@ -5006,13 +5099,13 @@
+                           isBorel_iInter_prop fun _ => .compl ?_
+                 have hlt : exprRank (fun _ => 0) inst < r := by
+                   rw [exprRank_instVar (fun _ => 0) hInst]
+-                  exact lt_of_lt_of_le (Order.lt_succ _) ht
++                  exact lt_of_lt_of_le (ordinal_lt_add_one _) ht
+                 exact ih _ hlt inst (le_refl _)
+           · have hEq : truthSet (.absNeg z body) = (truthSet body)ᶜ := by
+               ext x
+               simp [truthSet, refEval_unfold_phi, hz]
+             rw [hEq]
+-            exact .compl (ih _ (lt_of_lt_of_le (Order.lt_succ _) ht) body (le_refl _))
++            exact .compl (ih _ (lt_of_lt_of_le (ordinal_lt_add_one _) ht) body (le_refl _))
+       | series b x c =>
+           have hEq : truthSet (.series b x c) =
+               ⋂ (_ : ∀ m tm, seriesTerm b x c m = some tm → tm.freeHoles = ∅),
+@@ -6525,7 +6618,7 @@
+   rintro ⟨rank, hwf⟩
+   have hMem : (0, DefExpr.jNeg [.defSym 0]) ∈ circularDefEntries := by simp [circularDefEntries]
+   have hSym : 0 ∈ DefTable.defSyms (.jNeg [.defSym 0]) := by
+-    simp [DefTable.defSyms, DefTable.defSymsList]
++    simp [DefTable.defSyms, DefTable.defSyms.defSymsList]
+   exact Nat.lt_irrefl (rank 0) (hwf 0 _ hMem 0 hSym)
+ 
+ /-! ### 7.4 B.10: Countermodel for A11 (`Φ ⊔ P_L` for infinite non-recursive `L ⊆ ℕ≥2`) -/
