@@ -1,6 +1,24 @@
 # TLP compilation baseline — repair candidate (2026-12-11)
 
-**Status: STATIC REPAIR ONLY. NOT COMPILED.** The execution container has neither Lean nor Lake nor elan; installation via GitHub failed at DNS resolution. No theorem has been independently kernel-checked by this pass.
+**Ambition** Obtain a reproducible Lean build of the reconstruction while preserving the statements under review.
+
+**State · 2026-12-28** The [L1 build record](ledger.txt) supersedes the original static assessment. Under Lean and Mathlib v4.33.0 the uncapped run reported 671 errors and 233 warnings. The original source remains at the repository root.
+
+## Steps
+
+Proposed responsibilities follow the project strategy.
+
+| Owner | Step | State |
+|---|---|---|
+| Builder | Resolve the reserved Π field name and the first dependent elimination failure. | Open |
+| Builder | Rebuild the candidate and record the log with the pinned versions. | After repair |
+| Independent reviewer | Inspect axioms, theorem parameters and correspondence with the written claims. | After a clean build |
+
+[Build log](build_full.log) · [Manifest](lake-manifest.json) · [Strategy](../strategy.txt)
+
+---
+
+**Original static assessment** The initial repair pass could not run Lean. The subsequent L1 result is summarized above.
 
 ## Build on Windows (PowerShell)
 
@@ -46,6 +64,6 @@ The `IsTLPModel` axiom declaration and the entire abstract compiler/Preservation
 - `RecordAlgebra` and `PreservationSpec` are abstract. `A11_of_computable_decider` remains conditional on computability and correctness. A successful build would not establish A11 or model existence.
 - `Audit.lean` lists selected dependency checks and the conditional A11 statement. This script is also untested. `#print axioms` does not expose ordinary theorem parameters as extra axioms; inspecting the statement is necessary as well.
 
-## Next deliverable
+## Verification after repairs
 
-Return the complete build log, preferably beginning with the first real Lean error, together with the version and resolved manifest. Do not repair by adding `sorry` or weakening statements. First obtain a clean build; then inspect axiomatic dependencies and audit semantic fidelity.
+Record a fresh build log, version and resolved manifest after repairs. Do not repair by adding `sorry` or weakening statements. First obtain a clean build; then inspect axiomatic dependencies and audit semantic fidelity.
